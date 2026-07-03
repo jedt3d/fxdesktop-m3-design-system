@@ -1,0 +1,31 @@
+<!-- @dsCard group="Colors" viewport="700x150" name="Table & grid tokens" subtitle="Header, alternating row, selection and gridline — from FxTheme" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin:0; padding:16px; background:var(--md-sys-color-surface); font-family:var(--fx-font-ui); color:var(--md-sys-color-on-surface); }
+  .mono { font-family:var(--fx-font-mono); }
+  
+  .tbl{border:1px solid var(--fx-grid-line);border-radius:var(--fx-radius-control);overflow:hidden;font-size:12px}
+  .tr{display:grid;grid-template-columns:90px 1fr 110px;border-bottom:1px solid var(--fx-grid-line)}
+  .tr:last-child{border-bottom:none}
+  .td{padding:6px 10px;border-right:1px solid var(--fx-grid-line)}
+  .td:last-child{border-right:none}
+  .hd{background:var(--fx-grid-header-bg);font-weight:600}
+  .alt{background:var(--fx-grid-row-alt-bg)}
+  .sel{background:var(--fx-grid-selection-bg);color:var(--fx-grid-selection-fg)}
+  .cap{font-size:10.5px;color:var(--md-sys-color-on-surface-variant);margin-top:8px}
+
+</style>
+</head>
+<body>
+  <div class="tbl">
+    <div class="tr"><div class="td hd">Order</div><div class="td hd">Customer</div><div class="td hd">Status</div></div>
+    <div class="tr"><div class="td mono">1001</div><div class="td">Omega SA</div><div class="td">Open</div></div>
+    <div class="tr sel"><div class="td mono">1002</div><div class="td">Gepard</div><div class="td">Confirmed</div></div>
+    <div class="tr alt"><div class="td mono">1003</div><div class="td">Cindy Crawford</div><div class="td">Draft</div></div>
+  </div>
+  <div class="cap mono">header #F3F4F6 · alt-row #F9FAFB · selection #DBEAFE · gridline #D1D5DB</div></body>
+</html>

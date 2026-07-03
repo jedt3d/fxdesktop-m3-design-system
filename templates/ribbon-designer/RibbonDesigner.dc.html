@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<!-- @template name="Ribbon Designer" description="Embeddable ribbon designer — structure tree, live preview, inspector, JSON" -->
+<helmet>
+<script src="./ds-base.js"></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+<style>
+  html, body { margin: 0; height: 100%; }
+  body { background: var(--md-sys-color-background); font-family: var(--md-sys-typescale-font-plain); color: var(--md-sys-color-on-surface); }
+</style>
+</helmet>
+<div style="padding:16px; height:100vh; box-sizing:border-box; display:flex; flex-direction:column">
+  <div style="display:flex; align-items:center; gap:10px; margin-bottom:12px">
+    <x-import component-from-global-scope="FxDesktopDS_cede2f.FxIcon" name="dashboard_customize" size="20" color="var(--md-sys-color-primary)" hint-size="20px,20px"></x-import>
+    <span style="font-size:16px; font-weight:600">Ribbon Designer</span>
+    <span style="font-size:12px; color:var(--md-sys-color-on-surface-variant)">Explorer Ribbon</span>
+    <div style="flex:1"></div>
+    <x-import component-from-global-scope="FxDesktopDS_cede2f.FxButton" label="{{ themeLabel }}" icon="{{ themeIcon }}" prominence="quiet" size="compact" on-click="{{ onToggleTheme }}" hint-size="90px,28px"></x-import>
+    <x-import component-from-global-scope="FxDesktopDS_cede2f.FxButton" label="Import" icon="upload" prominence="quiet" size="compact" hint-size="90px,28px"></x-import>
+    <x-import component-from-global-scope="FxDesktopDS_cede2f.FxButton" label="Export JSON" icon="download" prominence="primary" size="compact" hint-size="130px,28px"></x-import>
+  </div>
+  <x-import component-from-global-scope="FxDesktopDS_cede2f.FxRibbonDesigner" hint-size="100%,440px" style="width:100%; height:calc(100vh - 84px)"></x-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { dark: false };
+  renderVals() {
+    return {
+      themeLabel: this.state.dark ? 'Light' : 'Dark',
+      themeIcon: this.state.dark ? 'light_mode' : 'dark_mode',
+      onToggleTheme: () => {
+        const dark = !this.state.dark;
+        document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+        this.setState({ dark });
+      },
+    };
+  }
+}
+</script>
+</body>
+</html>

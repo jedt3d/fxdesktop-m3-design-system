@@ -1,0 +1,27 @@
+/* FxDesktop DS — Elevation
+   M3 communicates depth mainly through tonal surface color; desktop adds crisp,
+   low-spread shadows for overlays (menus, popovers, dialogs, dragged rows) so
+   they read against busy dense backgrounds. Shadows are subtle and tight —
+   never the soft mobile "card float". */
+
+:root {
+  --md-sys-elevation-0: none;
+  --md-sys-elevation-1: 0 1px 2px rgba(15, 23, 42, 0.06), 0 1px 1px rgba(15, 23, 42, 0.04);
+  --md-sys-elevation-2: 0 2px 6px rgba(15, 23, 42, 0.10), 0 1px 2px rgba(15, 23, 42, 0.06);
+  --md-sys-elevation-3: 0 6px 16px rgba(15, 23, 42, 0.14), 0 2px 6px rgba(15, 23, 42, 0.08);
+  --md-sys-elevation-4: 0 10px 28px rgba(15, 23, 42, 0.18), 0 4px 10px rgba(15, 23, 42, 0.10);
+  --md-sys-elevation-5: 0 18px 48px rgba(15, 23, 42, 0.24), 0 6px 16px rgba(15, 23, 42, 0.12);
+
+  /* Semantic */
+  --fx-shadow-popover: var(--md-sys-elevation-2); /* menus, dropdowns, tooltips */
+  --fx-shadow-dialog: var(--md-sys-elevation-4);  /* modal dialogs */
+  --fx-shadow-drag: var(--md-sys-elevation-3);    /* dragged rows / reorder */
+}
+
+[data-theme="dark"] {
+  --md-sys-elevation-1: 0 1px 2px rgba(0, 0, 0, 0.45);
+  --md-sys-elevation-2: 0 2px 6px rgba(0, 0, 0, 0.55), 0 1px 2px rgba(0, 0, 0, 0.4);
+  --md-sys-elevation-3: 0 6px 16px rgba(0, 0, 0, 0.6), 0 2px 6px rgba(0, 0, 0, 0.45);
+  --md-sys-elevation-4: 0 10px 28px rgba(0, 0, 0, 0.66), 0 4px 10px rgba(0, 0, 0, 0.5);
+  --md-sys-elevation-5: 0 18px 48px rgba(0, 0, 0, 0.72), 0 6px 16px rgba(0, 0, 0, 0.55);
+}

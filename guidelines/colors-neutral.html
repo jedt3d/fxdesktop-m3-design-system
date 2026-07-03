@@ -1,0 +1,27 @@
+<!-- @dsCard group="Colors" viewport="700x140" name="Surfaces — tonal ladder" subtitle="Background through five container tiers + outlines" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin:0; padding:16px; background:var(--md-sys-color-surface); font-family:var(--fx-font-ui); color:var(--md-sys-color-on-surface); }
+  .mono { font-family:var(--fx-font-mono); }
+  
+  .row{display:flex;gap:0;border:var(--fx-border);border-radius:var(--fx-radius-control);overflow:hidden}
+  .sw{flex:1;height:88px;display:flex;flex-direction:column;justify-content:flex-end;padding:6px 7px;font-size:10px;font-weight:600;border-right:1px solid var(--md-sys-color-outline-variant)}
+  .sw span{font-size:9px;font-weight:400;opacity:.7}
+
+</style>
+</head>
+<body>
+  <div class="row">
+    <div class="sw" style="background:var(--md-sys-color-background)">background<span>#F6F7F9</span></div>
+    <div class="sw" style="background:var(--md-sys-color-surface-container-lowest)">c-lowest<span>#FFFFFF</span></div>
+    <div class="sw" style="background:var(--md-sys-color-surface-container-low)">c-low<span>#F3F4F6</span></div>
+    <div class="sw" style="background:var(--md-sys-color-surface-container)">container<span>#EEF0F2</span></div>
+    <div class="sw" style="background:var(--md-sys-color-surface-container-high)">c-high<span>#E8EAED</span></div>
+    <div class="sw" style="background:var(--md-sys-color-surface-container-highest)">c-highest<span>#E2E4E8</span></div>
+    <div class="sw" style="background:var(--md-sys-color-outline-variant)">outline-var<span>#D1D5DB</span></div>
+  </div></body>
+</html>

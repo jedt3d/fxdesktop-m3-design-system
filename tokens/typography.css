@@ -1,0 +1,121 @@
+/* FxDesktop DS — Typography
+   Primary UI face: IBM Plex Sans Thai (Latin + Thai glyphs).
+   Data / numeric / code face: IBM Plex Mono.
+   M3 type scale, retuned tighter and smaller for desktop information density.
+   Desktop bodies run 13–14px (vs mobile M3 16px) because rows, inspectors, and
+   dense forms need more content per viewport. */
+
+:root {
+  --md-sys-typescale-font-brand: "IBM Plex Sans Thai", "Segoe UI", system-ui, sans-serif;
+  --md-sys-typescale-font-plain: "IBM Plex Sans Thai", "Segoe UI", system-ui, sans-serif;
+  --fx-font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+
+  /* Convenience aliases */
+  --fx-font-ui: var(--md-sys-typescale-font-plain);
+
+  /* ---- Weights ---- */
+  --fx-weight-light: 300;
+  --fx-weight-regular: 400;
+  --fx-weight-medium: 500;
+  --fx-weight-semibold: 600;
+  --fx-weight-bold: 700;
+
+  /* =====================================================
+     M3 type scale (desktop-tuned)
+     token: -size / -line-height / -weight / -tracking
+     ===================================================== */
+
+  /* Display — hero numbers / splash */
+  --md-sys-typescale-display-large-size: 44px;
+  --md-sys-typescale-display-large-line-height: 52px;
+  --md-sys-typescale-display-large-weight: 400;
+  --md-sys-typescale-display-large-tracking: -0.25px;
+
+  --md-sys-typescale-display-medium-size: 34px;
+  --md-sys-typescale-display-medium-line-height: 42px;
+  --md-sys-typescale-display-medium-weight: 400;
+  --md-sys-typescale-display-medium-tracking: 0;
+
+  --md-sys-typescale-display-small-size: 28px;
+  --md-sys-typescale-display-small-line-height: 36px;
+  --md-sys-typescale-display-small-weight: 400;
+  --md-sys-typescale-display-small-tracking: 0;
+
+  /* Headline — window / page titles */
+  --md-sys-typescale-headline-large-size: 24px;
+  --md-sys-typescale-headline-large-line-height: 30px;
+  --md-sys-typescale-headline-large-weight: 600;
+  --md-sys-typescale-headline-large-tracking: 0;
+
+  --md-sys-typescale-headline-medium-size: 20px;
+  --md-sys-typescale-headline-medium-line-height: 26px;
+  --md-sys-typescale-headline-medium-weight: 600;
+  --md-sys-typescale-headline-medium-tracking: 0;
+
+  --md-sys-typescale-headline-small-size: 17px;
+  --md-sys-typescale-headline-small-line-height: 24px;
+  --md-sys-typescale-headline-small-weight: 600;
+  --md-sys-typescale-headline-small-tracking: 0;
+
+  /* Title — group boxes, card headers, dialog titles */
+  --md-sys-typescale-title-large-size: 16px;
+  --md-sys-typescale-title-large-line-height: 22px;
+  --md-sys-typescale-title-large-weight: 600;
+  --md-sys-typescale-title-large-tracking: 0;
+
+  --md-sys-typescale-title-medium-size: 14px;
+  --md-sys-typescale-title-medium-line-height: 20px;
+  --md-sys-typescale-title-medium-weight: 600;
+  --md-sys-typescale-title-medium-tracking: 0.1px;
+
+  --md-sys-typescale-title-small-size: 13px;
+  --md-sys-typescale-title-small-line-height: 18px;
+  --md-sys-typescale-title-small-weight: 600;
+  --md-sys-typescale-title-small-tracking: 0.1px;
+
+  /* Body — form values, paragraphs, cell text */
+  --md-sys-typescale-body-large-size: 14px;
+  --md-sys-typescale-body-large-line-height: 20px;
+  --md-sys-typescale-body-large-weight: 400;
+  --md-sys-typescale-body-large-tracking: 0.1px;
+
+  --md-sys-typescale-body-medium-size: 13px;
+  --md-sys-typescale-body-medium-line-height: 18px;
+  --md-sys-typescale-body-medium-weight: 400;
+  --md-sys-typescale-body-medium-tracking: 0.15px;
+
+  --md-sys-typescale-body-small-size: 12px;
+  --md-sys-typescale-body-small-line-height: 16px;
+  --md-sys-typescale-body-small-weight: 400;
+  --md-sys-typescale-body-small-tracking: 0.2px;
+
+  /* Label — buttons, tabs, captions, keytips, column headers */
+  --md-sys-typescale-label-large-size: 13px;
+  --md-sys-typescale-label-large-line-height: 18px;
+  --md-sys-typescale-label-large-weight: 500;
+  --md-sys-typescale-label-large-tracking: 0.1px;
+
+  --md-sys-typescale-label-medium-size: 12px;
+  --md-sys-typescale-label-medium-line-height: 16px;
+  --md-sys-typescale-label-medium-weight: 500;
+  --md-sys-typescale-label-medium-tracking: 0.4px;
+
+  --md-sys-typescale-label-small-size: 11px;
+  --md-sys-typescale-label-small-line-height: 15px;
+  --md-sys-typescale-label-small-weight: 500;
+  --md-sys-typescale-label-small-tracking: 0.5px;
+
+  /* Mono — numeric cells, hex, JSON, code, keyboard shortcuts */
+  --fx-mono-size: 12.5px;
+  --fx-mono-line-height: 18px;
+}
+
+/* Global default so consumer pages render in the brand face immediately. */
+body {
+  font-family: var(--md-sys-typescale-font-plain);
+  font-size: var(--md-sys-typescale-body-medium-size);
+  line-height: var(--md-sys-typescale-body-medium-line-height);
+  color: var(--md-sys-color-on-surface);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}

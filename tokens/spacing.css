@@ -1,0 +1,27 @@
+/* FxDesktop DS — Spacing
+   Base rhythm is M3's 8dp system, but desktop density uses a 4px sub-grid
+   heavily (dense forms, table cells, ribbon padding). Steps below 8 are the
+   desktop workhorses. */
+
+:root {
+  --fx-space-0: 0px;
+  --fx-space-1: 2px;   /* hairline gaps, keytip padding */
+  --fx-space-2: 4px;   /* dense cell padding, icon gaps */
+  --fx-space-3: 6px;   /* compact control inner padding */
+  --fx-space-4: 8px;   /* default control gap (M3 base unit) */
+  --fx-space-5: 10px;  /* FxTheme controlPadding horizontal */
+  --fx-space-6: 12px;  /* form row gap, group padding */
+  --fx-space-7: 16px;  /* section padding, card padding */
+  --fx-space-8: 20px;  /* panel padding */
+  --fx-space-9: 24px;  /* between major regions */
+  --fx-space-10: 32px; /* window gutters */
+  --fx-space-12: 48px;
+
+  /* Semantic spacing */
+  --fx-gap-control: var(--fx-space-4);
+  --fx-gap-form-row: var(--fx-space-6);
+  --fx-pad-control-x: var(--fx-space-5);
+  --fx-pad-cell-x: var(--fx-space-3);
+  --fx-pad-cell-y: var(--fx-space-2);
+  --fx-pad-panel: var(--fx-space-7);
+}

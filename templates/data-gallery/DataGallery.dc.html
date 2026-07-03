@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<!-- @template name="ListBox & Grid Data Gallery" description="Dense record table + editable cell grid + multi-column lookup" -->
+<helmet>
+<script src="./ds-base.js"></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+<style>
+  html, body { margin: 0; }
+  body { background: var(--md-sys-color-background); font-family: var(--md-sys-typescale-font-plain); color: var(--md-sys-color-on-surface); }
+</style>
+</helmet>
+<div style="max-width:1000px; margin:0 auto; padding:20px; display:flex; flex-direction:column; gap:22px">
+
+  <div>
+    <div style="display:flex; align-items:center; gap:8px; margin-bottom:8px">
+      <x-import component-from-global-scope="FxDesktopDS_cede2f.FxIcon" name="table_rows" size="18" color="var(--md-sys-color-primary)" hint-size="18px,18px"></x-import>
+      <span style="font-size:14px; font-weight:600">FxListBox</span>
+      <span style="font-size:12px; color:var(--md-sys-color-on-surface-variant)">record selection · click headers to sort · arrow keys to traverse</span>
+    </div>
+    <div style="display:flex; gap:10px; align-items:center; margin-bottom:10px">
+      <x-import component-from-global-scope="FxDesktopDS_cede2f.FxSegmentedButton" options="{{ modeOptions }}" value="{{ mode }}" on-change="{{ onMode }}" hint-size="220px,34px"></x-import>
+    </div>
+    <x-import component-from-global-scope="FxDesktopDS_cede2f.FxListBox" columns="{{ listColumns }}" rows="{{ listRows }}" selected-ids="{{ selectedIds }}" selection-mode="{{ mode }}" on-selection-change="{{ onSelect }}" height="210" hint-size="100%,210px"></x-import>
+  </div>
+
+  <div>
+    <div style="display:flex; align-items:center; gap:8px; margin-bottom:8px">
+      <x-import component-from-global-scope="FxDesktopDS_cede2f.FxIcon" name="grid_on" size="18" color="var(--md-sys-color-primary)" hint-size="18px,18px"></x-import>
+      <span style="font-size:14px; font-weight:600">FxGrid</span>
+      <span style="font-size:12px; color:var(--md-sys-color-on-surface-variant)">cell editing · double-click a text/number cell · click a checkbox to toggle</span>
+    </div>
+    <x-import component-from-global-scope="FxDesktopDS_cede2f.FxGrid" columns="{{ gridColumns }}" rows="{{ gridRows }}" height="168" hint-size="100%,168px"></x-import>
+  </div>
+
+  <div style="max-width:360px">
+    <div style="display:flex; align-items:center; gap:8px; margin-bottom:8px">
+      <x-import component-from-global-scope="FxDesktopDS_cede2f.FxIcon" name="manage_search" size="18" color="var(--md-sys-color-primary)" hint-size="18px,18px"></x-import>
+      <span style="font-size:14px; font-weight:600">FxLookupComboBox</span>
+    </div>
+    <x-import component-from-global-scope="FxDesktopDS_cede2f.FxLookupComboBox" label="Customer" value="{{ lookupValue }}" columns="{{ lookupColumns }}" rows="{{ lookupRows }}" display-column="name" on-select="{{ onLookup }}" hint-size="100%,56px"></x-import>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { mode: 'single', selId: 'o1', lookupValue: 'Omega SA' };
+
+  renderVals() {
+    const listColumns = [
+      { id:'number', caption:'Order', width:80, mono:true },
+      { id:'customer', caption:'Customer' },
+      { id:'city', caption:'City', width:110 },
+      { id:'status', caption:'Status', width:110 },
+      { id:'total', caption:'Total', width:100, align:'right' },
+      { id:'approved', caption:'✓', width:46 },
+    ];
+    const listRows = [
+      { id:'o1', cells:{ number:'1001', customer:'Omega SA', city:'Bangkok', status:'Open', total:'12,400', approved:true } },
+      { id:'o2', cells:{ number:'1002', customer:'Gepard GmbH', city:'Berlin', status:'Confirmed', total:'8,900', approved:false } },
+      { id:'o3', cells:{ number:'1003', customer:'Initech', city:'Boston', status:'Draft', total:'3,150', approved:false }, enabled:false },
+      { id:'o4', cells:{ number:'1004', customer:'Wayne Ent.', city:'Zurich', status:'Open', total:'24,720', approved:true } },
+      { id:'o5', cells:{ number:'1005', customer:'Soylent Co', city:'Boston', status:'Shipped', total:'5,600', approved:true } },
+      { id:'o6', cells:{ number:'1006', customer:'Hooli', city:'Bangkok', status:'Confirmed', total:'18,050', approved:false } },
+      { id:'o7', cells:{ number:'1007', customer:'Stark Ind.', city:'Berlin', status:'Open', total:'42,000', approved:true } },
+    ];
+    const gridColumns = [
+      { id:'sku', caption:'SKU', width:96, mono:true, editable:false },
+      { id:'item', caption:'Item', editable:true },
+      { id:'qty', caption:'Qty', type:'number', width:74, align:'right', editable:true },
+      { id:'price', caption:'Unit ฿', type:'number', width:90, align:'right', editable:true },
+      { id:'taxable', caption:'Tax', type:'boolean', width:60, editable:true },
+    ];
+    const gridRows = [
+      { id:'l1', cells:{ sku:'FX-100', item:'Flex layout license', qty:3, price:1200, taxable:true } },
+      { id:'l2', cells:{ sku:'FX-220', item:'ListBox add-on', qty:1, price:3400, taxable:true } },
+      { id:'l3', cells:{ sku:'FX-500', item:'Ribbon designer', qty:2, price:2600, taxable:false } },
+      { id:'l4', cells:{ sku:'FX-900', item:'Support, annual', qty:1, price:8900, taxable:false } },
+    ];
+    const lookupColumns = [
+      { id:'code', caption:'Code', width:84, mono:true },
+      { id:'name', caption:'Customer' },
+      { id:'city', caption:'City', width:96 },
+    ];
+    const lookupRows = listRows.map((r, i) => ({ id: r.id, cells: { code: 'C-' + r.cells.number, name: r.cells.customer, city: r.cells.city } }));
+
+    return {
+      listColumns, listRows, gridColumns, gridRows, lookupColumns, lookupRows,
+      mode: this.state.mode,
+      selectedIds: [this.state.selId],
+      lookupValue: this.state.lookupValue,
+      modeOptions: [{ value: 'single', label: 'Single' }, { value: 'multi', label: 'Multi (⌘-click)' }],
+      onMode: (v) => this.setState({ mode: v }),
+      onSelect: (ids) => { if (ids && ids[0]) this.setState({ selId: ids[0] }); },
+      onLookup: (row) => this.setState({ lookupValue: row.cells.name }),
+    };
+  }
+}
+</script>
+</body>
+</html>

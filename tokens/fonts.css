@@ -1,0 +1,60 @@
+/* FxDesktop DS — webfonts. IBM Plex Sans Thai covers Latin + Thai UI text;
+   IBM Plex Mono is the data/number/code face used in tables and the ribbon designer. */
+
+@font-face {
+  font-family: "IBM Plex Sans Thai";
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+  src: url("../fonts/IBMPlexSansThai-Light.ttf") format("truetype");
+}
+@font-face {
+  font-family: "IBM Plex Sans Thai";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("../fonts/IBMPlexSansThai-Regular.ttf") format("truetype");
+}
+@font-face {
+  font-family: "IBM Plex Sans Thai";
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  src: url("../fonts/IBMPlexSansThai-Medium.ttf") format("truetype");
+}
+@font-face {
+  font-family: "IBM Plex Sans Thai";
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  src: url("../fonts/IBMPlexSansThai-SemiBold.ttf") format("truetype");
+}
+@font-face {
+  font-family: "IBM Plex Sans Thai";
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  src: url("../fonts/IBMPlexSansThai-Bold.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("../fonts/IBMPlexMono-Regular.ttf") format("truetype");
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  src: url("../fonts/IBMPlexMono-Medium.ttf") format("truetype");
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  src: url("../fonts/IBMPlexMono-SemiBold.ttf") format("truetype");
+}

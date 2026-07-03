@@ -1,0 +1,154 @@
+/* FxDesktop DS — Color system
+   Material 3 color roles generated around the FxDesktop seed #2563eb.
+   Namespaced as --md-sys-color-* (M3 spec) with FxDesktop --fx-* semantic aliases
+   for the dense desktop surfaces (tables, ribbon, inspectors).
+   Default scope = light. [data-theme="dark"] overrides for dark. */
+
+:root {
+  /* ---- Primary (FxDesktop brand blue) ---- */
+  --md-sys-color-primary: #2563eb;
+  --md-sys-color-on-primary: #ffffff;
+  --md-sys-color-primary-container: #dbeafe;
+  --md-sys-color-on-primary-container: #0f2d6b;
+
+  /* ---- Secondary (slate neutrals) ---- */
+  --md-sys-color-secondary: #475569;
+  --md-sys-color-on-secondary: #ffffff;
+  --md-sys-color-secondary-container: #e2e8f0;
+  --md-sys-color-on-secondary-container: #1e293b;
+
+  /* ---- Tertiary (teal accent) ---- */
+  --md-sys-color-tertiary: #0f766e;
+  --md-sys-color-on-tertiary: #ffffff;
+  --md-sys-color-tertiary-container: #ccfbf1;
+  --md-sys-color-on-tertiary-container: #134e4a;
+
+  /* ---- Error ---- */
+  --md-sys-color-error: #dc2626;
+  --md-sys-color-on-error: #ffffff;
+  --md-sys-color-error-container: #fee2e2;
+  --md-sys-color-on-error-container: #7f1d1d;
+
+  /* ---- Semantic status (desktop apps) ---- */
+  --md-sys-color-success: #16a34a;
+  --md-sys-color-on-success: #ffffff;
+  --md-sys-color-warning: #b45309;
+  --md-sys-color-on-warning: #ffffff;
+
+  /* ---- Surfaces (tonal, near-neutral) ---- */
+  --md-sys-color-background: #f6f7f9;
+  --md-sys-color-on-background: #1a1c1e;
+  --md-sys-color-surface: #fbfcfd;
+  --md-sys-color-on-surface: #1a1c1e;
+  --md-sys-color-on-surface-variant: #43474e;
+  --md-sys-color-surface-container-lowest: #ffffff;
+  --md-sys-color-surface-container-low: #f3f4f6;
+  --md-sys-color-surface-container: #eef0f2;
+  --md-sys-color-surface-container-high: #e8eaed;
+  --md-sys-color-surface-container-highest: #e2e4e8;
+  --md-sys-color-surface-dim: #dadce0;
+  --md-sys-color-surface-bright: #fbfcfd;
+
+  /* ---- Outlines ---- */
+  --md-sys-color-outline: #9aa2ad;
+  --md-sys-color-outline-variant: #d1d5db;
+
+  /* ---- Inverse (snackbars, tooltips) ---- */
+  --md-sys-color-inverse-surface: #2e3135;
+  --md-sys-color-inverse-on-surface: #f0f1f4;
+  --md-sys-color-inverse-primary: #a9c7ff;
+
+  /* ---- Scrim / shadow ---- */
+  --md-sys-color-scrim: #000000;
+  --md-sys-color-shadow: #000000;
+
+  /* =========================================================
+     FxDesktop semantic aliases (from lib/src/fx_theme.dart)
+     ========================================================= */
+  --fx-control-bg: var(--md-sys-color-surface-container-lowest);
+  --fx-control-border: var(--md-sys-color-outline);
+  --fx-control-fg: var(--md-sys-color-on-surface);
+  --fx-control-placeholder: var(--md-sys-color-on-surface-variant);
+  --fx-control-disabled-fg: color-mix(in srgb, var(--md-sys-color-on-surface) 38%, transparent);
+  --fx-control-disabled-bg: color-mix(in srgb, var(--md-sys-color-on-surface) 4%, transparent);
+
+  /* Table / grid (exact values from FxTheme) */
+  --fx-grid-line: #d1d5db;
+  --fx-grid-header-bg: #f3f4f6;
+  --fx-grid-row-alt-bg: #f9fafb;
+  --fx-grid-selection-bg: #dbeafe;
+  --fx-grid-selection-fg: #0f2d6b;
+
+  /* Focus ring (keyboard-first desktop affordance) */
+  --fx-focus-ring: var(--md-sys-color-primary);
+  --fx-focus-ring-width: 2px;
+
+  /* Interaction state layers */
+  --fx-state-hover: color-mix(in srgb, var(--md-sys-color-primary) 8%, transparent);
+  --fx-state-pressed: color-mix(in srgb, var(--md-sys-color-primary) 14%, transparent);
+  --fx-state-selected: color-mix(in srgb, var(--md-sys-color-primary) 12%, transparent);
+
+  /* Ribbon */
+  --fx-ribbon-bg: var(--md-sys-color-surface);
+  --fx-ribbon-tabstrip-bg: var(--md-sys-color-surface-container-highest);
+  --fx-ribbon-group-bg: var(--md-sys-color-surface-container-low);
+  --fx-ribbon-divider: var(--md-sys-color-outline-variant);
+  --fx-keytip-bg: var(--md-sys-color-inverse-surface);
+  --fx-keytip-fg: var(--md-sys-color-inverse-on-surface);
+}
+
+/* Dark theme — GitHub-style: lower contrast, bluish-dark canvas, muted borders,
+   softened foreground (#c9d1d9 not pure white). Requested variant; if it doesn't
+   work out, revert this block to the M3-standard dark scheme. */
+[data-theme="dark"] {
+  --md-sys-color-primary: #388bfd;
+  --md-sys-color-on-primary: #ffffff;
+  --md-sys-color-primary-container: #1f2f4d;
+  --md-sys-color-on-primary-container: #cae1ff;
+
+  --md-sys-color-secondary: #8b949e;
+  --md-sys-color-on-secondary: #0d1117;
+  --md-sys-color-secondary-container: #21262d;
+  --md-sys-color-on-secondary-container: #c9d1d9;
+
+  --md-sys-color-tertiary: #39c5cf;
+  --md-sys-color-on-tertiary: #04191b;
+  --md-sys-color-tertiary-container: #0f3538;
+  --md-sys-color-on-tertiary-container: #7ce0e6;
+
+  --md-sys-color-error: #f85149;
+  --md-sys-color-on-error: #ffffff;
+  --md-sys-color-error-container: #40201f;
+  --md-sys-color-on-error-container: #ffb3ad;
+
+  --md-sys-color-success: #3fb950;
+  --md-sys-color-on-success: #04160a;
+  --md-sys-color-warning: #d29922;
+  --md-sys-color-on-warning: #1c1401;
+
+  --md-sys-color-background: #0d1117;
+  --md-sys-color-on-background: #c9d1d9;
+  --md-sys-color-surface: #0d1117;
+  --md-sys-color-on-surface: #c9d1d9;
+  --md-sys-color-on-surface-variant: #8b949e;
+  --md-sys-color-surface-container-lowest: #0d1117;
+  --md-sys-color-surface-container-low: #161b22;
+  --md-sys-color-surface-container: #161b22;
+  --md-sys-color-surface-container-high: #21262d;
+  --md-sys-color-surface-container-highest: #30363d;
+  --md-sys-color-surface-dim: #010409;
+  --md-sys-color-surface-bright: #21262d;
+
+  --md-sys-color-outline: #484f58;
+  --md-sys-color-outline-variant: #30363d;
+
+  --md-sys-color-inverse-surface: #c9d1d9;
+  --md-sys-color-inverse-on-surface: #0d1117;
+  --md-sys-color-inverse-primary: #388bfd;
+
+  --fx-grid-line: #21262d;
+  --fx-grid-header-bg: #161b22;
+  --fx-grid-row-alt-bg: #12171f;
+  --fx-grid-selection-bg: #17233b;
+  --fx-grid-selection-fg: #cae1ff;
+}

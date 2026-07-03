@@ -1,0 +1,17 @@
+/* ============================================================
+   FxDesktop DS — global entry point
+   A Material 3 design system tuned for desktop / web-desktop:
+   dense controls, mouse + keyboard affordances, ribbon toolbars,
+   and data-grid surfaces. Built on the FxDesktop Flutter library.
+
+   Consumers link THIS file only. It is an @import manifest —
+   no rules live here directly.
+   ============================================================ */
+
+@import "tokens/fonts.css";
+@import "tokens/colors.css";
+@import "tokens/typography.css";
+@import "tokens/spacing.css";
+@import "tokens/shape.css";
+@import "tokens/elevation.css";
+@import "tokens/density.css";

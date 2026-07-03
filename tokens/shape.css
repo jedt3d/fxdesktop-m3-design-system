@@ -1,0 +1,23 @@
+/* FxDesktop DS — Shape (corner radii)
+   FxDesktop is deliberately tighter than mobile M3. Framed controls use 4px
+   (FxTheme.borderRadius), the ribbon uses 2px (FxRibbonThemeData.borderRadius).
+   Full-round pills are reserved for chips/badges, not primary buttons — desktop
+   convention keeps rectangular, dense controls. */
+
+:root {
+  --md-sys-shape-corner-none: 0px;
+  --md-sys-shape-corner-extra-small: 2px;  /* ribbon controls */
+  --md-sys-shape-corner-small: 4px;         /* FxDesktop control default */
+  --md-sys-shape-corner-medium: 6px;        /* cards, menus, popovers */
+  --md-sys-shape-corner-large: 8px;         /* dialogs, group boxes */
+  --md-sys-shape-corner-extra-large: 12px;  /* large surfaces */
+  --md-sys-shape-corner-full: 9999px;       /* chips, badges, swatches */
+
+  /* Semantic aliases */
+  --fx-radius-control: var(--md-sys-shape-corner-small);   /* 4px */
+  --fx-radius-ribbon: var(--md-sys-shape-corner-extra-small); /* 2px */
+  --fx-radius-card: var(--md-sys-shape-corner-large);      /* 8px */
+  --fx-radius-menu: var(--md-sys-shape-corner-medium);     /* 6px */
+  --fx-radius-swatch: 3px;
+  --fx-radius-pill: var(--md-sys-shape-corner-full);
+}

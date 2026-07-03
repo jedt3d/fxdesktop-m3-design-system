@@ -1,0 +1,26 @@
+<!-- @dsCard group="Colors" viewport="700x140" name="Status & accents" subtitle="Success, warning, error, tertiary — for validation and cell state" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin:0; padding:16px; background:var(--md-sys-color-surface); font-family:var(--fx-font-ui); color:var(--md-sys-color-on-surface); }
+  .mono { font-family:var(--fx-font-mono); }
+  
+  .row{display:flex;gap:10px}
+  .sw{flex:1;border-radius:var(--fx-radius-control);overflow:hidden;border:var(--fx-border)}
+  .chip{height:56px;display:flex;align-items:flex-end;padding:6px 8px;font-size:11px;font-weight:600}
+  .meta{padding:4px 8px;font-size:10px;background:var(--md-sys-color-surface-container-low);color:var(--md-sys-color-on-surface-variant)}
+
+</style>
+</head>
+<body>
+  <div class="row">
+    <div class="sw"><div class="chip" style="background:var(--md-sys-color-success);color:var(--md-sys-color-on-success)">success</div><div class="meta mono">#16A34A</div></div>
+    <div class="sw"><div class="chip" style="background:var(--md-sys-color-warning);color:var(--md-sys-color-on-warning)">warning</div><div class="meta mono">#B45309</div></div>
+    <div class="sw"><div class="chip" style="background:var(--md-sys-color-error);color:var(--md-sys-color-on-error)">error</div><div class="meta mono">#DC2626</div></div>
+    <div class="sw"><div class="chip" style="background:var(--md-sys-color-tertiary);color:var(--md-sys-color-on-tertiary)">tertiary</div><div class="meta mono">#0F766E</div></div>
+    <div class="sw"><div class="chip" style="background:var(--md-sys-color-secondary);color:var(--md-sys-color-on-secondary)">secondary</div><div class="meta mono">#475569</div></div>
+  </div></body>
+</html>

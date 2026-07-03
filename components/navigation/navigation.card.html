@@ -1,0 +1,51 @@
+<!-- @dsCard group="Components" viewport="700x300" name="Navigation" subtitle="Segmented button, tab panel, page panel, disclosure" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../styles.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+<style>
+  body { margin:0; padding:18px; background:var(--md-sys-color-surface); font-family:var(--fx-font-ui); color:var(--md-sys-color-on-surface); }
+  .row { display:flex; gap:20px; flex-wrap:wrap; align-items:flex-start; margin-bottom:16px; }
+  .stack { display:flex; flex-direction:column; gap:8px; }
+  .lbl { font-size:10px; text-transform:uppercase; letter-spacing:.4px; color:var(--md-sys-color-on-surface-variant); margin-bottom:2px; }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script>
+<script type="text/babel">
+const { FxSegmentedButton, FxTabPanel, FxPagePanel, FxDisclosureTriangle } = window.FxDesktopDS_cede2f;
+const Panel = ({title,body,c}) => (<div style={{padding:14,border:'1px solid var(--md-sys-color-outline-variant)',borderRadius:'var(--fx-radius-card)',borderLeft:'3px solid '+c}}><div style={{fontWeight:600,marginBottom:4}}>{title}</div><div style={{fontSize:13,color:'var(--md-sys-color-on-surface-variant)'}}>{body}</div></div>);
+function Demo(){
+  const [seg,setSeg]=React.useState('list');
+  const [tab,setTab]=React.useState(0);
+  const [pg,setPg]=React.useState(0);
+  const [open,setOpen]=React.useState(true);
+  return (<div>
+    <div className="row">
+      <div className="stack"><span className="lbl">Segmented</span>
+        <FxSegmentedButton value={seg} onChange={setSeg} options={[{value:'list',label:'List',icon:'view_list'},{value:'grid',label:'Grid',icon:'grid_view'},{value:'cols',label:'Columns',icon:'view_column'}]} /></div>
+    </div>
+    <div className="row"><div style={{width:'100%',maxWidth:640}}><span className="lbl">Tab panel</span>
+      <FxTabPanel tabs={['Summary','Pricing','Audit']} selectedIndex={tab} onChange={setTab}>
+        <Panel title="Summary" body="Order overview and customer." c="#2563eb"/>
+        <Panel title="Pricing" body="Line items and totals." c="#16a34a"/>
+        <Panel title="Audit" body="Change history log." c="#b45309"/>
+      </FxTabPanel></div></div>
+    <div className="row">
+      <div className="stack"><span className="lbl">Disclosure</span>
+        <FxDisclosureTriangle title="Advanced options" expanded={open} onChange={setOpen}>
+          <div style={{fontSize:13,color:'var(--md-sys-color-on-surface-variant)'}}>Hidden settings revealed on expand.</div>
+        </FxDisclosureTriangle></div>
+    </div>
+  </div>);
+}
+ReactDOM.createRoot(document.getElementById('root')).render(<Demo/>);
+</script>
+</body>
+</html>

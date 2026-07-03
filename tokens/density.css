@@ -1,0 +1,60 @@
+/* FxDesktop DS — Density & Motion
+   The defining desktop layer. FxControlSize heights come straight from
+   lib/src/fx_theme.dart (compact 28 / regular 34 / large 42) and the ribbon
+   density metrics from fx_ribbon_theme.dart. Mobile M3's 40–56px targets are
+   too tall for dense desktop forms, inspectors, and tables. */
+
+:root {
+  /* ---- Control heights (FxControlSize) ---- */
+  --fx-control-h-compact: 28px;  /* toolbars, inspectors */
+  --fx-control-h-regular: 34px;  /* default desktop form control */
+  --fx-control-h-large: 42px;    /* prominent commands, relaxed forms */
+  --fx-control-h: var(--fx-control-h-regular);
+
+  /* ---- Table / grid metrics ---- */
+  --fx-row-h-compact: 26px;
+  --fx-row-h-regular: 30px;
+  --fx-row-h: var(--fx-row-h-regular);
+  --fx-header-h: 30px;
+
+  /* ---- Ribbon metrics (FxRibbonDensity.regular) ---- */
+  --fx-ribbon-expanded-h: 118px;
+  --fx-ribbon-collapsed-h: 25px;
+  --fx-ribbon-tabstrip-h: 28px;
+  --fx-ribbon-icon-large: 32px;
+  --fx-ribbon-icon-small: 16px;
+  --fx-ribbon-min-target: 24px;
+
+  /* ---- Icon sizes ---- */
+  --fx-icon-sm: 16px;
+  --fx-icon-md: 18px;  /* FxDesktop default in-control icon */
+  --fx-icon-lg: 20px;
+  --fx-icon-xl: 24px;
+
+  /* ---- Hit target (accessibility floor even in dense mode) ---- */
+  --fx-min-hit: 24px;
+
+  /* ---- Borders ---- */
+  --fx-border-width: 1px;
+  --fx-border: var(--fx-border-width) solid var(--md-sys-color-outline-variant);
+  --fx-border-strong: var(--fx-border-width) solid var(--md-sys-color-outline);
+
+  /* =====================================================
+     Motion (M3 easing/duration — used for transitions)
+     Desktop leans on fast, utility motion; no bouncy springs
+     on data-dense controls.
+     ===================================================== */
+  --md-sys-motion-easing-emphasized: cubic-bezier(0.2, 0, 0, 1); /* @kind other */
+  --md-sys-motion-easing-emphasized-decelerate: cubic-bezier(0.05, 0.7, 0.1, 1); /* @kind other */
+  --md-sys-motion-easing-emphasized-accelerate: cubic-bezier(0.3, 0, 0.8, 0.15); /* @kind other */
+  --md-sys-motion-easing-standard: cubic-bezier(0.2, 0, 0, 1); /* @kind other */
+  --md-sys-motion-easing-standard-decelerate: cubic-bezier(0, 0, 0, 1); /* @kind other */
+  --md-sys-motion-easing-standard-accelerate: cubic-bezier(0.3, 0, 1, 1); /* @kind other */
+
+  --md-sys-motion-duration-short: 120ms; /* @kind other */
+  --md-sys-motion-duration-medium: 200ms; /* @kind other */
+  --md-sys-motion-duration-long: 300ms; /* @kind other */
+
+  --fx-transition-control: 120ms var(--md-sys-motion-easing-standard);
+  --fx-transition-overlay: 160ms var(--md-sys-motion-easing-emphasized-decelerate);
+}

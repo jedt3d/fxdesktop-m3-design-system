@@ -1,0 +1,25 @@
+<!-- @dsCard group="Spacing" viewport="700x160" name="Control density" subtitle="FxControlSize — 28 / 34 / 42px, from fx_theme.dart" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin:0; padding:16px; background:var(--md-sys-color-surface); font-family:var(--fx-font-ui); color:var(--md-sys-color-on-surface); }
+  .mono { font-family:var(--fx-font-mono); }
+  
+  .row{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  .ctl{display:flex;align-items:center;padding:0 var(--fx-pad-control-x);border:var(--fx-border-strong);border-radius:var(--fx-radius-control);background:var(--fx-control-bg);font-size:13px}
+  .n{font-size:10px;font-family:var(--fx-font-mono);color:var(--md-sys-color-on-surface-variant);display:block;margin-top:6px}
+  .col{text-align:center}
+
+</style>
+</head>
+<body>
+  <div class="row">
+    <div class="col"><div class="ctl" style="height:var(--fx-control-h-compact)">Compact</div><span class="n">28px</span></div>
+    <div class="col"><div class="ctl" style="height:var(--fx-control-h-regular)">Regular</div><span class="n">34px</span></div>
+    <div class="col"><div class="ctl" style="height:var(--fx-control-h-large)">Large</div><span class="n">42px</span></div>
+    <div class="col"><div class="ctl" style="height:var(--fx-row-h);background:var(--fx-grid-header-bg)">Table row</div><span class="n">30px</span></div>
+  </div></body>
+</html>

@@ -1,0 +1,25 @@
+<!-- @dsCard group="Shape" viewport="700x160" name="Elevation" subtitle="Tight, low-spread shadows for overlays only" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin:0; padding:16px; background:var(--md-sys-color-surface); font-family:var(--fx-font-ui); color:var(--md-sys-color-on-surface); }
+  .mono { font-family:var(--fx-font-mono); }
+  
+  .row{display:flex;gap:20px;align-items:center;padding:10px 4px}
+  .col{text-align:center}
+  .box{width:96px;height:64px;background:var(--md-sys-color-surface-container-lowest);border-radius:var(--fx-radius-card);border:var(--fx-border)}
+  .n{font-size:10px;font-family:var(--fx-font-mono);color:var(--md-sys-color-on-surface-variant);margin-top:8px}
+
+</style>
+</head>
+<body>
+  <div class="row">
+    <div class="col"><div class="box" style="box-shadow:var(--md-sys-elevation-1)"></div><div class="n">1</div></div>
+    <div class="col"><div class="box" style="box-shadow:var(--md-sys-elevation-2)"></div><div class="n">2 · popover</div></div>
+    <div class="col"><div class="box" style="box-shadow:var(--md-sys-elevation-3)"></div><div class="n">3 · drag</div></div>
+    <div class="col"><div class="box" style="box-shadow:var(--md-sys-elevation-4)"></div><div class="n">4 · dialog</div></div>
+  </div></body>
+</html>

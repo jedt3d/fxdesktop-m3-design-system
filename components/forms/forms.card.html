@@ -1,0 +1,62 @@
+<!-- @dsCard group="Components" viewport="700x300" name="Forms" subtitle="Button, text field, text area, checkbox, labels" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../styles.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+<style>
+  body { margin: 0; padding: 18px; background: var(--md-sys-color-surface); font-family: var(--fx-font-ui); color: var(--md-sys-color-on-surface); }
+  .row { display: flex; gap: 20px; flex-wrap: wrap; align-items: flex-start; margin-bottom: 18px; }
+  .stack { display: flex; flex-direction: column; gap: 8px; }
+  .lbl { font-size: 10px; text-transform: uppercase; letter-spacing: .4px; color: var(--md-sys-color-on-surface-variant); margin-bottom: 2px; }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script>
+<script type="text/babel">
+const { FxButton, FxTextField, FxTextArea, FxCheckBox, FxLabel } = window.FxDesktopDS_cede2f;
+function Demo() {
+  const [name, setName] = React.useState('Omega SA');
+  const [note, setNote] = React.useState('');
+  const [a, setA] = React.useState(true);
+  const [b, setB] = React.useState(false);
+  const [c, setC] = React.useState(null);
+  return (
+    <div>
+      <div class="row">
+        <div class="stack"><span class="lbl">Primary</span><FxButton label="Save order" icon="save" prominence="primary" onClick={()=>{}} /></div>
+        <div class="stack"><span class="lbl">Normal</span><FxButton label="Cancel" onClick={()=>{}} /></div>
+        <div class="stack"><span class="lbl">Quiet</span><FxButton label="Reset" prominence="quiet" onClick={()=>{}} /></div>
+        <div class="stack"><span class="lbl">Disabled</span><FxButton label="Save" prominence="primary" disabled /></div>
+        <div class="stack"><span class="lbl">Compact</span><FxButton label="Add" icon="add" size="compact" onClick={()=>{}} /></div>
+      </div>
+      <div class="row">
+        <div style={{width:230}}><span class="lbl">Text field · required + counter</span>
+          <FxTextField label="Customer" value={name} requiredInput maxLength={24} showCharacterCount onChange={setName} /></div>
+        <div style={{width:230}}><span class="lbl">Error</span>
+          <FxTextField label="Order No" errorText="Order number is required." reserveSupportingTextSpace /></div>
+        <div style={{width:210}}><span class="lbl">Password + icons</span>
+          <FxTextField label="Password" value="temporary" obscureText prefixIcon="lock" suffixIcon="visibility" reserveSupportingTextSpace /></div>
+      </div>
+      <div class="row">
+        <div style={{width:300}}><span class="lbl">Text area</span>
+          <FxTextArea label="Notes" value={note} helpText="Visible to operations." minLines={2} maxLines={4} onChange={setNote} /></div>
+        <div class="stack"><span class="lbl">Checkbox states</span>
+          <FxCheckBox label="Approved" value={a} onChange={setA} />
+          <FxCheckBox label="Archived" value={b} onChange={setB} />
+          <FxCheckBox label="Mixed" value={c} tristate onChange={setC} />
+          <FxCheckBox label="Disabled" value={true} enabled={false} />
+        </div>
+      </div>
+    </div>
+  );
+}
+ReactDOM.createRoot(document.getElementById('root')).render(<Demo/>);
+</script>
+</body>
+</html>

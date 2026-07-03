@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<!-- @template name="Explorer App Shell" description="Ribbon toolbar + dense orders table + inspector — the FxDesktop desktop app layout" -->
+<helmet>
+<script src="./ds-base.js"></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+<style>
+  html, body { margin: 0; height: 100%; }
+  body { background: var(--md-sys-color-background); font-family: var(--md-sys-typescale-font-plain); color: var(--md-sys-color-on-surface); }
+</style>
+</helmet>
+<div style="display:flex; flex-direction:column; height:100vh; background:var(--md-sys-color-background)">
+
+  <div style="display:flex; align-items:center; gap:10px; height:38px; padding:0 12px; background:var(--md-sys-color-surface-container-low); border-bottom:1px solid var(--md-sys-color-outline-variant); flex:none">
+    <x-import component-from-global-scope="FxDesktopDS_cede2f.FxIcon" name="folder_open" size="18" color="var(--md-sys-color-primary)" hint-size="18px,18px"></x-import>
+    <span style="font-weight:600; font-size:13px">FxDesktop</span>
+    <span style="color:var(--md-sys-color-on-surface-variant); font-size:13px">— Orders</span>
+    <div style="flex:1"></div>
+    <x-import component-from-global-scope="FxDesktopDS_cede2f.FxButton" label="{{ themeLabel }}" icon="{{ themeIcon }}" prominence="quiet" size="compact" on-click="{{ onToggleTheme }}" hint-size="90px,28px"></x-import>
+  </div>
+
+  <div style="padding:8px 12px 0; flex:none">
+    <x-import component-from-global-scope="FxDesktopDS_cede2f.FxRibbonToolbar" hint-size="100%,150px"></x-import>
+  </div>
+
+  <div style="display:flex; gap:12px; flex:1; min-height:0; padding:12px">
+    <div style="flex:1; min-width:0; display:flex; flex-direction:column; gap:8px">
+      <div style="display:flex; align-items:center; gap:8px">
+        <x-import component-from-global-scope="FxDesktopDS_cede2f.FxIcon" name="receipt_long" size="18" color="var(--md-sys-color-on-surface-variant)" hint-size="18px,18px"></x-import>
+        <span style="font-size:14px; font-weight:600">Orders</span>
+        <span style="font-size:12px; color:var(--md-sys-color-on-surface-variant)">{{ count }} records</span>
+      </div>
+      <div style="flex:1; min-height:0">
+        <x-import component-from-global-scope="FxDesktopDS_cede2f.FxListBox" columns="{{ columns }}" rows="{{ rows }}" selected-ids="{{ selectedIds }}" on-selection-change="{{ onSelect }}" height="100%" hint-size="100%,300px"></x-import>
+      </div>
+    </div>
+
+    <div style="width:320px; flex:none; display:flex; flex-direction:column; gap:12px; overflow-y:auto">
+      <x-import component-from-global-scope="FxDesktopDS_cede2f.FxGroupBox" title="Order details" hint-size="100%,300px">
+        <div style="display:flex; flex-direction:column; gap:12px">
+          <span style="font-family:var(--fx-font-mono); font-size:18px; font-weight:600">#{{ number }}</span>
+          <x-import component-from-global-scope="FxDesktopDS_cede2f.FxTextField" label="Customer" value="{{ customer }}" required-input="true" reserve-supporting-text-space="true" hint-size="100%,56px"></x-import>
+          <x-import component-from-global-scope="FxDesktopDS_cede2f.FxPopupMenu" label="Status" options="{{ statusOptions }}" selected-value="{{ status }}" on-change="{{ onStatus }}" reserve-supporting-text-space="true" hint-size="100%,56px"></x-import>
+          <x-import component-from-global-scope="FxDesktopDS_cede2f.FxTextField" label="Total" value="{{ total }}" reserve-supporting-text-space="true" hint-size="100%,56px"></x-import>
+          <x-import component-from-global-scope="FxDesktopDS_cede2f.FxCheckBox" label="Approved for fulfillment" value="{{ approved }}" on-change="{{ onApprove }}" hint-size="100%,24px"></x-import>
+        </div>
+      </x-import>
+      <div style="display:flex; gap:8px; justify-content:flex-end">
+        <x-import component-from-global-scope="FxDesktopDS_cede2f.FxButton" label="Discard" prominence="quiet" hint-size="90px,34px"></x-import>
+        <x-import component-from-global-scope="FxDesktopDS_cede2f.FxButton" label="Save changes" prominence="primary" icon="save" hint-size="140px,34px"></x-import>
+      </div>
+    </div>
+  </div>
+
+  <div style="display:flex; align-items:center; gap:14px; height:26px; padding:0 12px; background:var(--md-sys-color-surface-container-low); border-top:1px solid var(--md-sys-color-outline-variant); font-size:11.5px; color:var(--md-sys-color-on-surface-variant); flex:none">
+    <span>Ready</span><span>·</span><span>Selected: #{{ number }}</span>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = {
+    dark: false,
+    selId: 'o1',
+    rows: [
+      { id:'o1', cells:{ number:'1001', customer:'Omega SA', status:'Open', total:'฿12,400', approved:true } },
+      { id:'o2', cells:{ number:'1002', customer:'Gepard GmbH', status:'Confirmed', total:'฿ 8,900', approved:false } },
+      { id:'o3', cells:{ number:'1003', customer:'Initech', status:'Draft', total:'฿ 3,150', approved:false } },
+      { id:'o4', cells:{ number:'1004', customer:'Wayne Ent.', status:'Open', total:'฿24,720', approved:true } },
+      { id:'o5', cells:{ number:'1005', customer:'Soylent Co', status:'Shipped', total:'฿ 5,600', approved:true } },
+      { id:'o6', cells:{ number:'1006', customer:'Hooli', status:'Confirmed', total:'฿18,050', approved:false } },
+    ],
+  };
+
+  renderVals() {
+    const columns = [
+      { id:'number', caption:'Order', width:88, mono:true },
+      { id:'customer', caption:'Customer' },
+      { id:'status', caption:'Status', width:118 },
+      { id:'total', caption:'Total', width:100, align:'right' },
+      { id:'approved', caption:'✓', width:46 },
+    ];
+    const row = this.state.rows.find(r => r.id === this.state.selId) || this.state.rows[0];
+    return {
+      columns,
+      rows: this.state.rows,
+      count: this.state.rows.length,
+      selectedIds: [this.state.selId],
+      statusOptions: ['Open', 'Confirmed', 'Draft', 'Shipped'],
+      themeLabel: this.state.dark ? 'Light' : 'Dark',
+      themeIcon: this.state.dark ? 'light_mode' : 'dark_mode',
+      onToggleTheme: () => {
+        const dark = !this.state.dark;
+        document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+        this.setState({ dark });
+      },
+      number: row.cells.number,
+      customer: row.cells.customer,
+      status: row.cells.status,
+      total: row.cells.total,
+      approved: row.cells.approved,
+      onSelect: (ids) => { if (ids && ids[0]) this.setState({ selId: ids[0] }); },
+      onStatus: (v) => this.setState(s => ({ rows: s.rows.map(r => r.id === s.selId ? { ...r, cells: { ...r.cells, status: v } } : r) })),
+      onApprove: (v) => this.setState(s => ({ rows: s.rows.map(r => r.id === s.selId ? { ...r, cells: { ...r.cells, approved: v } } : r) })),
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!-- @dsCard group="Components" viewport="700x320" name="Choice & selection" subtitle="Radio, popup menu, combo box, slider, color picker" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../styles.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+<style>
+  body { margin:0; padding:18px; background:var(--md-sys-color-surface); font-family:var(--fx-font-ui); color:var(--md-sys-color-on-surface); }
+  .row { display:flex; gap:20px; flex-wrap:wrap; align-items:flex-start; margin-bottom:16px; }
+  .stack { display:flex; flex-direction:column; gap:8px; }
+  .lbl { font-size:10px; text-transform:uppercase; letter-spacing:.4px; color:var(--md-sys-color-on-surface-variant); margin-bottom:2px; }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script>
+<script type="text/babel">
+const { FxRadioGroup, FxPopupMenu, FxComboBox, FxSlider, FxColorPicker } = window.FxDesktopDS_cede2f;
+function Demo(){
+  const [r,setR]=React.useState('standard');
+  const [s,setS]=React.useState('Open');
+  const [city,setCity]=React.useState('Bangkok');
+  const [p,setP]=React.useState(40);
+  const [col,setCol]=React.useState('#2563eb');
+  return (<div>
+    <div className="row">
+      <div className="stack"><span className="lbl">Radio group</span>
+        <FxRadioGroup value={r} onChange={setR} options={[{value:'standard',label:'Standard'},{value:'express',label:'Express'},{value:'pickup',label:'Pickup',enabled:false}]} /></div>
+      <div style={{width:220}}><span className="lbl">Popup menu (fixed choice)</span>
+        <FxPopupMenu label="Status" options={['Open','Pending','Closed']} selectedValue={s} onChange={setS} /></div>
+      <div style={{width:220}}><span className="lbl">Combo box (editable)</span>
+        <FxComboBox label="City" value={city} options={['Bangkok','Boston','Berlin','Zurich']} onOptionSelected={setCity} onChange={setCity} /></div>
+    </div>
+    <div className="row">
+      <div style={{width:260}}><span className="lbl">Slider · discrete</span>
+        <FxSlider value={p} min={0} max={100} divisions={10} valueLabel={p+'%'} onChange={setP} /></div>
+      <div className="stack"><span className="lbl">Color picker · nullable</span>
+        <FxColorPicker label="Accent" value={col} onChange={setCol} />
+        <FxColorPicker label="Optional" value={null} onChange={()=>{}} /></div>
+    </div>
+  </div>);
+}
+ReactDOM.createRoot(document.getElementById('root')).render(<Demo/>);
+</script>
+</body>
+</html>

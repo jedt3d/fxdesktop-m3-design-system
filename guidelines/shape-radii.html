@@ -1,0 +1,27 @@
+<!-- @dsCard group="Shape" viewport="700x150" name="Corner radii" subtitle="Tight desktop shapes — 2px ribbon, 4px controls" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin:0; padding:16px; background:var(--md-sys-color-surface); font-family:var(--fx-font-ui); color:var(--md-sys-color-on-surface); }
+  .mono { font-family:var(--fx-font-mono); }
+  
+  .row{display:flex;gap:14px;align-items:flex-end}
+  .col{text-align:center}
+  .box{width:78px;height:60px;background:var(--md-sys-color-primary-container);border:1px solid var(--md-sys-color-primary)}
+  .n{font-size:10px;font-family:var(--fx-font-mono);color:var(--md-sys-color-on-surface-variant);margin-top:5px}
+
+</style>
+</head>
+<body>
+  <div class="row">
+    <div class="col"><div class="box" style="border-radius:var(--md-sys-shape-corner-extra-small)"></div><div class="n">xs 2 · ribbon</div></div>
+    <div class="col"><div class="box" style="border-radius:var(--md-sys-shape-corner-small)"></div><div class="n">sm 4 · control</div></div>
+    <div class="col"><div class="box" style="border-radius:var(--md-sys-shape-corner-medium)"></div><div class="n">md 6 · menu</div></div>
+    <div class="col"><div class="box" style="border-radius:var(--md-sys-shape-corner-large)"></div><div class="n">lg 8 · card</div></div>
+    <div class="col"><div class="box" style="border-radius:var(--md-sys-shape-corner-extra-large)"></div><div class="n">xl 12</div></div>
+    <div class="col"><div class="box" style="border-radius:var(--md-sys-shape-corner-full);width:60px"></div><div class="n">full · chip</div></div>
+  </div></body>
+</html>
