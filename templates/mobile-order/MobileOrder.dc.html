@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<!-- @template name="Mobile Order (touch)" description="Responsive mobile Material 3 order screen — comfortable density, chips, bottom nav, FAB" -->
+<helmet>
+<script src="./ds-base.js"></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+<style>
+  html, body { margin: 0; }
+  body { background: var(--md-sys-color-surface-container-low); font-family: var(--md-sys-typescale-font-plain); color: var(--md-sys-color-on-surface); }
+</style>
+</helmet>
+<div data-density="comfortable" style="min-height:100vh; width:100%; max-width:460px; margin:0 auto; background:var(--md-sys-color-surface); display:flex; flex-direction:column; box-shadow:0 0 0 1px var(--md-sys-color-outline-variant)">
+
+  <div style="display:flex; align-items:center; gap:8px; height:64px; padding:0 8px 0 12px; flex:none; border-bottom:1px solid var(--md-sys-color-outline-variant); position:sticky; top:0; z-index:5; background:var(--md-sys-color-surface)">
+    <x-import component-from-global-scope="FxDesktopDS_cede2f.FxIcon" name="arrow_back" size="24" hint-size="24px,24px"></x-import>
+    <div style="flex:1; font-size:20px; font-weight:600">New order</div>
+    <x-import component-from-global-scope="FxDesktopDS_cede2f.FxIcon" name="more_vert" size="24" color="var(--md-sys-color-on-surface-variant)" hint-size="24px,24px"></x-import>
+  </div>
+
+  <div style="flex:1; overflow-y:auto; padding:16px; display:flex; flex-direction:column; gap:18px">
+    <div style="display:flex; gap:8px; flex-wrap:wrap">
+      <x-import component-from-global-scope="FxDesktopDS_cede2f.FxChip" kind="filter" label="Open" selected="true" hint-size="72px,32px"></x-import>
+      <x-import component-from-global-scope="FxDesktopDS_cede2f.FxChip" kind="filter" label="Mine" hint-size="72px,32px"></x-import>
+      <x-import component-from-global-scope="FxDesktopDS_cede2f.FxChip" kind="assist" icon="event" label="Today" hint-size="92px,32px"></x-import>
+    </div>
+
+    <x-import component-from-global-scope="FxDesktopDS_cede2f.FxTextField" label="Customer" value="Omega SA" required-input="true" reserve-supporting-text-space="true" hint-size="100%,56px"></x-import>
+    <x-import component-from-global-scope="FxDesktopDS_cede2f.FxPopupMenu" label="Status" options="{{ statusOptions }}" selected-value="Open" reserve-supporting-text-space="true" hint-size="100%,56px"></x-import>
+
+    <div>
+      <div style="font-size:12px; color:var(--md-sys-color-on-surface-variant); margin-bottom:8px">Delivery</div>
+      <x-import component-from-global-scope="FxDesktopDS_cede2f.FxSegmentedButton" value="standard" options="{{ shipOptions }}" hint-size="260px,48px"></x-import>
+    </div>
+
+    <x-import component-from-global-scope="FxDesktopDS_cede2f.FxTextArea" label="Notes" min-lines="3" max-lines="5" help-text="Visible to operations." hint-size="100%,120px"></x-import>
+
+    <div style="display:flex; flex-direction:column; gap:12px">
+      <x-import component-from-global-scope="FxDesktopDS_cede2f.FxCheckBox" label="Rush processing" value="true" hint-size="100%,24px"></x-import>
+      <x-import component-from-global-scope="FxDesktopDS_cede2f.FxCheckBox" label="Gift wrap" hint-size="100%,24px"></x-import>
+    </div>
+
+    <div style="display:flex; gap:10px; margin-top:4px">
+      <x-import component-from-global-scope="FxDesktopDS_cede2f.FxButton" label="Cancel" size="large" style="flex:1" hint-size="100px,42px"></x-import>
+      <x-import component-from-global-scope="FxDesktopDS_cede2f.FxButton" label="Create order" prominence="primary" size="large" style="flex:2" hint-size="180px,42px"></x-import>
+    </div>
+  </div>
+
+  <x-import component-from-global-scope="FxDesktopDS_cede2f.FxBottomNav" value="new" items="{{ navItems }}" hint-size="100%,80px"></x-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:460,&quot;height&quot;:820}}">
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      statusOptions: ['Open', 'Confirmed', 'Shipped', 'Draft'],
+      shipOptions: [
+        { value: 'standard', label: 'Standard' },
+        { value: 'express', label: 'Express' },
+        { value: 'pickup', label: 'Pickup' },
+      ],
+      navItems: [
+        { value: 'home', label: 'Home', icon: 'home' },
+        { value: 'new', label: 'Orders', icon: 'receipt_long' },
+        { value: 'me', label: 'Profile', icon: 'person' },
+      ],
+    };
+  }
+}
+</script>
+</body>
+</html>
