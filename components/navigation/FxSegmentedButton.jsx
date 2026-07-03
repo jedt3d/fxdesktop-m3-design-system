@@ -9,7 +9,7 @@ export function FxSegmentedButton({ options = [], value, enabled = true, onChang
   const disabled = !enabled;
   return (
     <div role="group" style={{
-      display: 'inline-flex', height: 'var(--fx-control-h)',
+      display: 'inline-flex', width: 'fit-content', height: 'var(--fx-control-h)',
       border: '1px solid var(--md-sys-color-outline)', borderRadius: 'var(--fx-radius-control)',
       overflow: 'hidden', fontFamily: 'var(--md-sys-typescale-font-plain)', ...style,
     }} {...rest}>

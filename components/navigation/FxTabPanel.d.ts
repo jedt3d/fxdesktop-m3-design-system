@@ -3,7 +3,6 @@ import * as React from 'react';
 /**
  * Visible tabbed container comparable to Xojo DesktopTabPanel.
  *
- * @startingPoint section="Navigation" subtitle="Tabbed container with underline indicator" viewport="480x180"
  */
 export interface FxTabPanelProps {
   /** tabs */

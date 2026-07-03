@@ -3,7 +3,6 @@ import * as React from 'react';
 /**
  * Single-line text input comparable to Xojo DesktopTextField. M3 outlined, dense 34px, floating label.
  *
- * @startingPoint section="Forms" subtitle="Outlined text field with validation" viewport="360x120"
  */
 export interface FxTextFieldProps {
   /** label */

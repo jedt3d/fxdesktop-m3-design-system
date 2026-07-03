@@ -3,7 +3,6 @@ import * as React from 'react';
 /**
  * Desktop button comparable to Xojo DesktopButton. Filled / outlined / text prominence at three densities.
  *
- * @startingPoint section="Forms" subtitle="Filled, outlined and text buttons" viewport="360x120"
  */
 export interface FxButtonProps {
   /** Button text */

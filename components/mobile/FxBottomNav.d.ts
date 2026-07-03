@@ -2,7 +2,6 @@ import * as React from 'react';
 
 /**
  * Material 3 bottom navigation bar (mobile-only; desktop uses ribbon/rail).
- * @startingPoint section="Mobile" subtitle="M3 bottom navigation" viewport="380x80"
  */
 export interface FxBottomNavProps {
   /** Destinations: { value, label, icon }. */

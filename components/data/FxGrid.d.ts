@@ -22,7 +22,6 @@ export interface FxGridRow {
  * none | cell | row | range (drag or Shift-click a rectangle); double-click to
  * inline-edit text/number cells; click a boolean cell to toggle.
  *
- * @startingPoint section="Data" subtitle="Editable cell grid with range select" viewport="640x300"
  */
 export interface FxGridProps {
   columns?: FxGridColumn[];

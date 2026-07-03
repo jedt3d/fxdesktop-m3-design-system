@@ -2,7 +2,6 @@ import * as React from 'react';
 
 /**
  * Material 3 floating action button (mobile-only pattern; desktop uses FxButton).
- * @startingPoint section="Mobile" subtitle="M3 floating action button" viewport="200x160"
  */
 export interface FxFabProps {
   /** Material Symbols icon name. */

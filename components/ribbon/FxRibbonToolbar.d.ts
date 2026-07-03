@@ -3,7 +3,6 @@ import * as React from 'react';
 /**
  * Office/Explorer-style ribbon comparable to FxRibbonToolbar. Application button, tab strip, flat command band with large/medium/small commands, split/dropdown affordances, column breaks and divider-separated groups.
  *
- * @startingPoint section="Ribbon" subtitle="Explorer-style command ribbon" viewport="900x150"
  */
 export interface FxRibbonToolbarProps {
   /** Defaults to the Explorer sample */

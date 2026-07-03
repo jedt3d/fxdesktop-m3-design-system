@@ -5,7 +5,6 @@ import * as React from 'react';
  * cell editor. Field opens a searchable mini record table; picking a row fills the
  * display value and returns the whole row.
  *
- * @startingPoint section="Forms" subtitle="Multi-column lookup field" viewport="360x120"
  */
 export interface FxLookupComboBoxProps {
   /** Field label */

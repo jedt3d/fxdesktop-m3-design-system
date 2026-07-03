@@ -55,7 +55,6 @@ export interface FxListBoxRow {
  * percentage bars, implicit checkboxes, smart numeric alignment, styled cell
  * text, and loading/empty/error states.
  *
- * @startingPoint section="Data" subtitle="Line-of-business record table" viewport="640x300"
  */
 export interface FxListBoxProps {
   columns?: FxListBoxColumn[];

@@ -2,7 +2,6 @@ import * as React from 'react';
 
 /**
  * Material 3 chip: assist / filter (selectable) / input (removable). Both platforms.
- * @startingPoint section="Mobile" subtitle="M3 chips" viewport="360x120"
  */
 export interface FxChipProps {
   label?: string;

@@ -113,6 +113,8 @@ Everything else maps 1:1 to the `fxComponentRegistry`. Two additions, both flagg
 - `components/` — React primitives (see below)
 - `ui_kits/` — full-screen product recreations
 - `SKILL.md` — Agent-Skills-compatible entry
+- `references/` — implementation guide: `desktop-profile.md`, `component-behavior.md` (per-platform), `crosswalk.md` (Flutter/Jaspr/Web)
+- `research/` — source-derived framework knowledge: `fxdesktop-knowledge-map.md`, `fxdesktop-source-analysis.md`, `multiscript-typography.md`
 - `AGENTS.md` — how coding agents (Codex / Claude Code) apply this system per platform (Flutter → Jaspr → Web), with a full token crosswalk
 - `readme.md` — this file
 
@@ -139,7 +141,7 @@ Everything else maps 1:1 to the `fxComponentRegistry`. Two additions, both flagg
 - `explorer_shell/` — Explorer ribbon app shell (ribbon + orders table + inspector) — *Starting Point*
 - `data_gallery/` — ListBox & Grid gallery (sort, select, inline edit, lookup)
 - `ribbon_designer/` — Ribbon Designer (tree + preview + inspector + JSON)
-- `component_harness/` — every component family, one per row with state variants (mirrors fx-desktop-example)
+- `mobile_demo/ (responsive touch demo) · component_harness/` — every component family, one per row with state variants (mirrors fx-desktop-example)
 
 ---
 

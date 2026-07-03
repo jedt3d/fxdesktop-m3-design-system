@@ -13,6 +13,7 @@
 </style>
 </head>
 <body>
+<template id="__bundler_thumbnail"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" rx="14" fill="#2563eb"/><g fill="#fff"><rect x="26" y="30" width="48" height="9" rx="2"/><rect x="26" y="45" width="48" height="9" rx="2" opacity="0.75"/><rect x="26" y="60" width="48" height="9" rx="2" opacity="0.5"/></g></svg></template>
 <div id="root"></div>
 <script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
 <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
@@ -63,9 +64,10 @@ const listCols = [
   { id: 'approved', caption: '✓', width: 46 },
 ];
 const listRows = [
-  { id: 'o1', cells: { number: '1001', customer: 'Omega SA', status: 'Open', approved: true } },
-  { id: 'o2', cells: { number: '1002', customer: 'Gepard', status: 'Confirmed', approved: false } },
-  { id: 'o3', cells: { number: '1003', customer: 'Cindy Crawford', status: 'Draft', approved: false }, enabled: false },
+  { id: 'o1', cells: { number: '1001', customer: 'Omega SA', status: 'Open', progress: '62%', total: '12,400', approved: true, note: '**Rush** delivery' } },
+  { id: 'o2', cells: { number: '1002', customer: 'Gepard GmbH', status: 'Confirmed', progress: '100%', total: '8,900', approved: false, note: 'Standard' } },
+  { id: 'o3', cells: { number: '1003', customer: 'Cindy Crawford', status: 'Draft', progress: '20%', total: '', approved: false, note: '~check~ pricing' }, enabled: false },
+  { id: 'o4', cells: { number: '1004', customer: 'Wayne Ent.', status: 'Shipped', progress: '100%', total: '24,720', approved: true, note: 'Left dock, gate 3 — call ahead' } },
 ];
 const gridCols = [
   { id: 'field', caption: 'Field', width: 110 },
@@ -133,7 +135,7 @@ function Harness() {
         </div>
       </div>
 
-      <Row name="FxRibbonToolbar" note="Explorer sample">
+      <Row name="FxRibbonToolbar" note="12 item types · contextual Picture Tools tab · split/dropdown menus">
         <div style={{ width: '100%', overflowX: 'auto' }}><FxRibbonToolbar style={{ width: 'max-content' }} /></div>
       </Row>
 
@@ -242,8 +244,19 @@ function Harness() {
         <Sample label="Wheel"><FxProgressWheel /></Sample>
       </Row>
 
-      <Row name="FxListBox" note="record table · sort · select">
-        <div style={{ width: '100%', maxWidth: 560 }}><FxListBox columns={listCols} rows={listRows} selectedIds={['o1']} height={140} /></div>
+      <Row name="FxListBox" note="crosshair · resize/auto-fit · inline edit · %-bars · validation · states">
+        <div style={{ width: '100%', maxWidth: 640 }}><FxListBox
+          columns={[
+            { id: 'number', caption: 'Order', width: 74, mono: true, editable: false },
+            { id: 'customer', caption: 'Customer', width: 130, editable: true },
+            { id: 'status', caption: 'Status', width: 112, type: 'choice', options: ['Open', 'Confirmed', 'Shipped', 'Draft'], editable: true },
+            { id: 'progress', caption: 'Progress', width: 92, editable: true },
+            { id: 'total', caption: 'Total ฿', width: 84, align: 'right', editable: true },
+            { id: 'approved', caption: '✓', width: 42, type: 'boolean', editable: true },
+            { id: 'note', caption: 'Note', width: 130, supportStyledText: true, lineWrap: true },
+          ]}
+          rows={listRows} selectedIds={['o1']} selectionMode="multi" height={160}
+          validationErrors={{ o3: { total: 'Required' } }} /></div>
       </Row>
 
       <Row name="FxGrid" note="cell edit · double-click">

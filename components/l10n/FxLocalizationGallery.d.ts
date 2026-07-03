@@ -5,7 +5,6 @@ import * as React from 'react';
  * Locale switcher (EN / TH / JA / NE) + a key × locale matrix with the active locale
  * column highlighted. Proves Thai and other scripts render in Noto Sans Thai.
  *
- * @startingPoint section="Localization" subtitle="Locale proof matrix (EN/TH/JA/NE)" viewport="720x360"
  */
 export interface FxLocalizationGalleryProps {
   /** Rows of { key, en, th, ja, ne } */
