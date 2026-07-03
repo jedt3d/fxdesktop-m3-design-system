@@ -2,23 +2,37 @@ import React from 'react';
 import { FxIcon } from '../core/FxIcon.jsx';
 
 /**
- * FxGrid — dense, cell-oriented data grid comparable to Xojo DesktopGrid.
- * columns: [{id, caption, width, align, editable, type}]. rows: [{id, cells}].
- * Cell selection, double-click inline editing (text/number), boolean toggle
- * cells, alternating rows, gridlines. Distinct from the CSS-like FxGridLayout.
+ * FxGrid — dense, cell-oriented data grid (Xojo DesktopGrid). Selection modes:
+ * none | cell | row | range (drag or Shift-click a rectangle). Double-click to
+ * inline-edit (text/number), click a boolean cell to toggle. Alternating rows,
+ * gridlines, mono numerics. Distinct from the CSS-like FxGridLayout.
  */
 export function FxGrid({
   columns = [],
   rows = [],
   height = 220,
+  selectionMode = 'cell',
   onCellChange,
+  onSelectionChange,
   style = {},
   ...rest
 }) {
   const [data, setData] = React.useState(rows);
-  const [selCell, setSelCell] = React.useState(null); // {r,c}
+  const [anchor, setAnchor] = React.useState(null); // {r,c}
+  const [focus, setFocus] = React.useState(null);   // {r,c}
   const [editing, setEditing] = React.useState(null);
+  const dragging = React.useRef(false);
   React.useEffect(() => setData(rows), [rows]);
+  React.useEffect(() => {
+    const up = () => {
+      if (dragging.current && onSelectionChange && anchor && focus) {
+        onSelectionChange({ mode: selectionMode, anchor, focus });
+      }
+      dragging.current = false;
+    };
+    window.addEventListener('mouseup', up);
+    return () => window.removeEventListener('mouseup', up);
+  }, [anchor, focus, selectionMode, onSelectionChange]);
 
   const gridCols = columns.map((c) => (c.width ? c.width + 'px' : 'minmax(90px,1fr)')).join(' ');
 
@@ -27,9 +41,32 @@ export function FxGrid({
     onCellChange && onCellChange({ rowId: data[ri].id, columnId: colId, value });
   };
 
+  const rangeOf = () => {
+    if (!anchor || !focus) return null;
+    return { r0: Math.min(anchor.r, focus.r), r1: Math.max(anchor.r, focus.r), c0: Math.min(anchor.c, focus.c), c1: Math.max(anchor.c, focus.c) };
+  };
+  const inSel = (ri, ci) => {
+    if (selectionMode === 'none' || !focus) return false;
+    if (selectionMode === 'cell') return focus.r === ri && focus.c === ci;
+    const g = rangeOf(); if (!g) return false;
+    if (selectionMode === 'row') return ri >= g.r0 && ri <= g.r1;
+    return ri >= g.r0 && ri <= g.r1 && ci >= g.c0 && ci <= g.c1; // range
+  };
+  const isFocus = (ri, ci) => focus && focus.r === ri && focus.c === ci;
+
+  const startSel = (ri, ci, shift) => {
+    if (selectionMode === 'none') return;
+    dragging.current = true;
+    if (shift && anchor) setFocus({ r: ri, c: ci });
+    else { setAnchor({ r: ri, c: ci }); setFocus({ r: ri, c: ci }); }
+  };
+  const extendSel = (ri, ci) => {
+    if (dragging.current && selectionMode !== 'cell' && selectionMode !== 'none') setFocus({ r: ri, c: ci });
+  };
+
   return (
     <div style={{
-      height, display: 'flex', flexDirection: 'column',
+      height, display: 'flex', flexDirection: 'column', userSelect: 'none',
       border: '1px solid var(--fx-grid-line)', borderRadius: 'var(--fx-radius-control)', overflow: 'hidden',
       fontFamily: 'var(--md-sys-typescale-font-plain)', fontSize: 'var(--md-sys-typescale-body-medium-size)',
       background: 'var(--md-sys-color-surface-container-lowest)', ...style,
@@ -51,19 +88,22 @@ export function FxGrid({
             {columns.map((c, ci) => {
               const v = row.cells[c.id];
               const isBool = c.type === 'boolean' || typeof v === 'boolean';
-              const isSel = selCell && selCell.r === ri && selCell.c === ci;
+              const sel = inSel(ri, ci);
+              const focused = isFocus(ri, ci);
               const isEditing = editing && editing.r === ri && editing.c === ci;
               return (
                 <div key={c.id}
-                  onClick={() => { setSelCell({ r: ri, c: ci }); if (isBool && c.editable !== false) setCell(ri, c.id, !v); }}
+                  onMouseDown={(e) => { startSel(ri, ci, e.shiftKey); }}
+                  onMouseEnter={() => extendSel(ri, ci)}
+                  onClick={() => { if (isBool && c.editable !== false) setCell(ri, c.id, !v); }}
                   onDoubleClick={() => { if (!isBool && c.editable !== false) setEditing({ r: ri, c: ci }); }}
                   style={{
                     position: 'relative', padding: isEditing ? 0 : '0 10px', height: 'var(--fx-row-h)',
                     display: 'flex', alignItems: 'center', justifyContent: isBool ? 'center' : c.align === 'right' ? 'flex-end' : 'flex-start',
                     borderRight: '1px solid var(--fx-grid-line)', cursor: c.editable === false ? 'default' : 'cell',
-                    background: isSel ? 'var(--fx-grid-selection-bg)' : 'transparent',
-                    color: isSel ? 'var(--fx-grid-selection-fg)' : 'var(--md-sys-color-on-surface)',
-                    boxShadow: isSel ? 'inset 0 0 0 1px var(--md-sys-color-primary)' : 'none',
+                    background: sel ? 'var(--fx-grid-selection-bg)' : 'transparent',
+                    color: sel ? 'var(--fx-grid-selection-fg)' : 'var(--md-sys-color-on-surface)',
+                    boxShadow: focused ? 'inset 0 0 0 1px var(--md-sys-color-primary)' : 'none',
                     whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis',
                     fontFamily: (typeof v === 'number' || c.type === 'number' || c.mono) ? 'var(--fx-font-mono)' : 'inherit',
                   }}>

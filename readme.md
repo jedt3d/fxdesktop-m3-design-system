@@ -122,6 +122,7 @@ Everything else maps 1:1 to the `fxComponentRegistry`. Two additions, both flagg
 - `choice/` — FxRadioButton, FxRadioGroup, FxPopupMenu, FxComboBox, FxLookupComboBox, FxSlider, FxColorPicker
 - `datetime/` — FxDateTimePicker
 - `navigation/` — FxSegmentedButton, FxTabPanel, FxPagePanel, FxCardContainer, FxDisclosureTriangle
+- `mobile/` — FxFab, FxBottomNav, FxChip (Material 3 touch patterns; desktop uses ribbon/rail instead)
 - `containers/` — FxGroupBox, FxSeparator
 - `feedback/` — FxProgressBar, FxProgressWheel
 - `data/` — FxListBox, FxGrid

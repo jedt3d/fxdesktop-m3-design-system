@@ -1,4 +1,4 @@
-/* @ds-bundle: {"format":4,"namespace":"FxDesktopDS_cede2f","components":[{"name":"FxColorPicker","sourcePath":"components/choice/FxColorPicker.jsx"},{"name":"FxComboBox","sourcePath":"components/choice/FxComboBox.jsx"},{"name":"FxLookupComboBox","sourcePath":"components/choice/FxLookupComboBox.jsx"},{"name":"FxPopupMenu","sourcePath":"components/choice/FxPopupMenu.jsx"},{"name":"FxRadioButton","sourcePath":"components/choice/FxRadioButton.jsx"},{"name":"FxRadioGroup","sourcePath":"components/choice/FxRadioGroup.jsx"},{"name":"FxSlider","sourcePath":"components/choice/FxSlider.jsx"},{"name":"FxGroupBox","sourcePath":"components/containers/FxGroupBox.jsx"},{"name":"FxSeparator","sourcePath":"components/containers/FxSeparator.jsx"},{"name":"FxIcon","sourcePath":"components/core/FxIcon.jsx"},{"name":"FxGrid","sourcePath":"components/data/FxGrid.jsx"},{"name":"FxListBox","sourcePath":"components/data/FxListBox.jsx"},{"name":"FxDateTimePicker","sourcePath":"components/datetime/FxDateTimePicker.jsx"},{"name":"FxProgressBar","sourcePath":"components/feedback/FxProgressBar.jsx"},{"name":"FxProgressWheel","sourcePath":"components/feedback/FxProgressWheel.jsx"},{"name":"FxButton","sourcePath":"components/forms/FxButton.jsx"},{"name":"FxCheckBox","sourcePath":"components/forms/FxCheckBox.jsx"},{"name":"FxLabel","sourcePath":"components/forms/FxLabel.jsx"},{"name":"FxStyledLabel","sourcePath":"components/forms/FxStyledLabel.jsx"},{"name":"FxTextArea","sourcePath":"components/forms/FxTextArea.jsx"},{"name":"FxTextField","sourcePath":"components/forms/FxTextField.jsx"},{"name":"FxLocalizationGallery","sourcePath":"components/l10n/FxLocalizationGallery.jsx"},{"name":"FxFlexLayout","sourcePath":"components/layout/FxFlexLayout.jsx"},{"name":"FxFlexItem","sourcePath":"components/layout/FxFlexLayout.jsx"},{"name":"FxGridLayout","sourcePath":"components/layout/FxGridLayout.jsx"},{"name":"FxGridItem","sourcePath":"components/layout/FxGridLayout.jsx"},{"name":"FxCardContainer","sourcePath":"components/navigation/FxCardContainer.jsx"},{"name":"FxDisclosureTriangle","sourcePath":"components/navigation/FxDisclosureTriangle.jsx"},{"name":"FxPagePanel","sourcePath":"components/navigation/FxPagePanel.jsx"},{"name":"FxSegmentedButton","sourcePath":"components/navigation/FxSegmentedButton.jsx"},{"name":"FxTabPanel","sourcePath":"components/navigation/FxTabPanel.jsx"},{"name":"FxRibbonDesigner","sourcePath":"components/ribbon/FxRibbonDesigner.jsx"},{"name":"FxRibbonIconView","sourcePath":"components/ribbon/FxRibbonIconView.jsx"},{"name":"FxRibbonToolbar","sourcePath":"components/ribbon/FxRibbonToolbar.jsx"},{"name":"RIBBON_ICONS","sourcePath":"components/ribbon/samples.js"}],"sourceHashes":{"components/choice/FxColorPicker.jsx":"5bf9b8962e46","components/choice/FxComboBox.jsx":"101363bed497","components/choice/FxLookupComboBox.jsx":"d418d7c0a98d","components/choice/FxPopupMenu.jsx":"2ec25b7522b9","components/choice/FxRadioButton.jsx":"2d8740042c92","components/choice/FxRadioGroup.jsx":"267152f26c1c","components/choice/FxSlider.jsx":"9993af716c8c","components/containers/FxGroupBox.jsx":"c2a98ec93433","components/containers/FxSeparator.jsx":"20206fc2b5e5","components/core/FxIcon.jsx":"7f667ac29d86","components/data/FxGrid.jsx":"e6aba20435de","components/data/FxListBox.jsx":"056c2331adba","components/datetime/FxDateTimePicker.jsx":"5b77df834249","components/feedback/FxProgressBar.jsx":"dffdad1c1691","components/feedback/FxProgressWheel.jsx":"b1426f7b7f89","components/forms/FxButton.jsx":"6e04f7ff804e","components/forms/FxCheckBox.jsx":"561dae79d8d2","components/forms/FxLabel.jsx":"fbbb946f2684","components/forms/FxStyledLabel.jsx":"e7d0cf047889","components/forms/FxTextArea.jsx":"f180e19a4b2e","components/forms/FxTextField.jsx":"8574bbf4fe18","components/l10n/FxLocalizationGallery.jsx":"966411b58f9f","components/layout/FxFlexLayout.jsx":"cfdda5605c14","components/layout/FxGridLayout.jsx":"94232d7d5b12","components/navigation/FxCardContainer.jsx":"35a51c90434c","components/navigation/FxDisclosureTriangle.jsx":"00ad97c84de3","components/navigation/FxPagePanel.jsx":"b2ac35efa4e6","components/navigation/FxSegmentedButton.jsx":"c7d8254af211","components/navigation/FxTabPanel.jsx":"8c7a27deb12e","components/ribbon/FxRibbonDesigner.jsx":"fcb78d2cec43","components/ribbon/FxRibbonIconView.jsx":"9ccff0260626","components/ribbon/FxRibbonToolbar.jsx":"1a847eb784ed","components/ribbon/samples.js":"652a9ecff4fc"},"inlinedExternals":[],"unexposedExports":[{"name":"explorerRibbon","sourcePath":"components/ribbon/samples.js"}]} */
+/* @ds-bundle: {"format":4,"namespace":"FxDesktopDS_cede2f","components":[{"name":"FxColorPicker","sourcePath":"components/choice/FxColorPicker.jsx"},{"name":"FxComboBox","sourcePath":"components/choice/FxComboBox.jsx"},{"name":"FxLookupComboBox","sourcePath":"components/choice/FxLookupComboBox.jsx"},{"name":"FxPopupMenu","sourcePath":"components/choice/FxPopupMenu.jsx"},{"name":"FxRadioButton","sourcePath":"components/choice/FxRadioButton.jsx"},{"name":"FxRadioGroup","sourcePath":"components/choice/FxRadioGroup.jsx"},{"name":"FxSlider","sourcePath":"components/choice/FxSlider.jsx"},{"name":"FxGroupBox","sourcePath":"components/containers/FxGroupBox.jsx"},{"name":"FxSeparator","sourcePath":"components/containers/FxSeparator.jsx"},{"name":"FxIcon","sourcePath":"components/core/FxIcon.jsx"},{"name":"FxGrid","sourcePath":"components/data/FxGrid.jsx"},{"name":"FxListBox","sourcePath":"components/data/FxListBox.jsx"},{"name":"FxDateTimePicker","sourcePath":"components/datetime/FxDateTimePicker.jsx"},{"name":"FxProgressBar","sourcePath":"components/feedback/FxProgressBar.jsx"},{"name":"FxProgressWheel","sourcePath":"components/feedback/FxProgressWheel.jsx"},{"name":"FxButton","sourcePath":"components/forms/FxButton.jsx"},{"name":"FxCheckBox","sourcePath":"components/forms/FxCheckBox.jsx"},{"name":"FxLabel","sourcePath":"components/forms/FxLabel.jsx"},{"name":"FxStyledLabel","sourcePath":"components/forms/FxStyledLabel.jsx"},{"name":"FxTextArea","sourcePath":"components/forms/FxTextArea.jsx"},{"name":"FxTextField","sourcePath":"components/forms/FxTextField.jsx"},{"name":"FxLocalizationGallery","sourcePath":"components/l10n/FxLocalizationGallery.jsx"},{"name":"FxFlexLayout","sourcePath":"components/layout/FxFlexLayout.jsx"},{"name":"FxFlexItem","sourcePath":"components/layout/FxFlexLayout.jsx"},{"name":"FxGridLayout","sourcePath":"components/layout/FxGridLayout.jsx"},{"name":"FxGridItem","sourcePath":"components/layout/FxGridLayout.jsx"},{"name":"FxBottomNav","sourcePath":"components/mobile/FxBottomNav.jsx"},{"name":"FxChip","sourcePath":"components/mobile/FxChip.jsx"},{"name":"FxFab","sourcePath":"components/mobile/FxFab.jsx"},{"name":"FxCardContainer","sourcePath":"components/navigation/FxCardContainer.jsx"},{"name":"FxDisclosureTriangle","sourcePath":"components/navigation/FxDisclosureTriangle.jsx"},{"name":"FxPagePanel","sourcePath":"components/navigation/FxPagePanel.jsx"},{"name":"FxSegmentedButton","sourcePath":"components/navigation/FxSegmentedButton.jsx"},{"name":"FxTabPanel","sourcePath":"components/navigation/FxTabPanel.jsx"},{"name":"FxRibbonDesigner","sourcePath":"components/ribbon/FxRibbonDesigner.jsx"},{"name":"FxRibbonIconView","sourcePath":"components/ribbon/FxRibbonIconView.jsx"},{"name":"FxRibbonToolbar","sourcePath":"components/ribbon/FxRibbonToolbar.jsx"},{"name":"RIBBON_ICONS","sourcePath":"components/ribbon/samples.js"}],"sourceHashes":{"components/choice/FxColorPicker.jsx":"5bf9b8962e46","components/choice/FxComboBox.jsx":"101363bed497","components/choice/FxLookupComboBox.jsx":"d418d7c0a98d","components/choice/FxPopupMenu.jsx":"2ec25b7522b9","components/choice/FxRadioButton.jsx":"2d8740042c92","components/choice/FxRadioGroup.jsx":"267152f26c1c","components/choice/FxSlider.jsx":"9993af716c8c","components/containers/FxGroupBox.jsx":"c2a98ec93433","components/containers/FxSeparator.jsx":"20206fc2b5e5","components/core/FxIcon.jsx":"7f667ac29d86","components/data/FxGrid.jsx":"2e681f88bc0c","components/data/FxListBox.jsx":"056c2331adba","components/datetime/FxDateTimePicker.jsx":"5b77df834249","components/feedback/FxProgressBar.jsx":"dffdad1c1691","components/feedback/FxProgressWheel.jsx":"b1426f7b7f89","components/forms/FxButton.jsx":"6e04f7ff804e","components/forms/FxCheckBox.jsx":"561dae79d8d2","components/forms/FxLabel.jsx":"fbbb946f2684","components/forms/FxStyledLabel.jsx":"e7d0cf047889","components/forms/FxTextArea.jsx":"f180e19a4b2e","components/forms/FxTextField.jsx":"8574bbf4fe18","components/l10n/FxLocalizationGallery.jsx":"966411b58f9f","components/layout/FxFlexLayout.jsx":"cfdda5605c14","components/layout/FxGridLayout.jsx":"94232d7d5b12","components/mobile/FxBottomNav.jsx":"6326e5c525c7","components/mobile/FxChip.jsx":"eb879d05dacc","components/mobile/FxFab.jsx":"091d2010298a","components/navigation/FxCardContainer.jsx":"35a51c90434c","components/navigation/FxDisclosureTriangle.jsx":"00ad97c84de3","components/navigation/FxPagePanel.jsx":"b2ac35efa4e6","components/navigation/FxSegmentedButton.jsx":"c7d8254af211","components/navigation/FxTabPanel.jsx":"8c7a27deb12e","components/ribbon/FxRibbonDesigner.jsx":"fcb78d2cec43","components/ribbon/FxRibbonIconView.jsx":"9ccff0260626","components/ribbon/FxRibbonToolbar.jsx":"1a847eb784ed","components/ribbon/samples.js":"652a9ecff4fc"},"inlinedExternals":[],"unexposedExports":[{"name":"explorerRibbon","sourcePath":"components/ribbon/samples.js"}]} */
 
 (() => {
 
@@ -1299,23 +1299,41 @@ Object.assign(__ds_scope, { FxPopupMenu });
 try { (() => {
 function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
 /**
- * FxGrid — dense, cell-oriented data grid comparable to Xojo DesktopGrid.
- * columns: [{id, caption, width, align, editable, type}]. rows: [{id, cells}].
- * Cell selection, double-click inline editing (text/number), boolean toggle
- * cells, alternating rows, gridlines. Distinct from the CSS-like FxGridLayout.
+ * FxGrid — dense, cell-oriented data grid (Xojo DesktopGrid). Selection modes:
+ * none | cell | row | range (drag or Shift-click a rectangle). Double-click to
+ * inline-edit (text/number), click a boolean cell to toggle. Alternating rows,
+ * gridlines, mono numerics. Distinct from the CSS-like FxGridLayout.
  */
 function FxGrid({
   columns = [],
   rows = [],
   height = 220,
+  selectionMode = 'cell',
   onCellChange,
+  onSelectionChange,
   style = {},
   ...rest
 }) {
   const [data, setData] = React.useState(rows);
-  const [selCell, setSelCell] = React.useState(null); // {r,c}
+  const [anchor, setAnchor] = React.useState(null); // {r,c}
+  const [focus, setFocus] = React.useState(null); // {r,c}
   const [editing, setEditing] = React.useState(null);
+  const dragging = React.useRef(false);
   React.useEffect(() => setData(rows), [rows]);
+  React.useEffect(() => {
+    const up = () => {
+      if (dragging.current && onSelectionChange && anchor && focus) {
+        onSelectionChange({
+          mode: selectionMode,
+          anchor,
+          focus
+        });
+      }
+      dragging.current = false;
+    };
+    window.addEventListener('mouseup', up);
+    return () => window.removeEventListener('mouseup', up);
+  }, [anchor, focus, selectionMode, onSelectionChange]);
   const gridCols = columns.map(c => c.width ? c.width + 'px' : 'minmax(90px,1fr)').join(' ');
   const setCell = (ri, colId, value) => {
     setData(d => d.map((row, i) => i === ri ? {
@@ -1331,11 +1349,53 @@ function FxGrid({
       value
     });
   };
+  const rangeOf = () => {
+    if (!anchor || !focus) return null;
+    return {
+      r0: Math.min(anchor.r, focus.r),
+      r1: Math.max(anchor.r, focus.r),
+      c0: Math.min(anchor.c, focus.c),
+      c1: Math.max(anchor.c, focus.c)
+    };
+  };
+  const inSel = (ri, ci) => {
+    if (selectionMode === 'none' || !focus) return false;
+    if (selectionMode === 'cell') return focus.r === ri && focus.c === ci;
+    const g = rangeOf();
+    if (!g) return false;
+    if (selectionMode === 'row') return ri >= g.r0 && ri <= g.r1;
+    return ri >= g.r0 && ri <= g.r1 && ci >= g.c0 && ci <= g.c1; // range
+  };
+  const isFocus = (ri, ci) => focus && focus.r === ri && focus.c === ci;
+  const startSel = (ri, ci, shift) => {
+    if (selectionMode === 'none') return;
+    dragging.current = true;
+    if (shift && anchor) setFocus({
+      r: ri,
+      c: ci
+    });else {
+      setAnchor({
+        r: ri,
+        c: ci
+      });
+      setFocus({
+        r: ri,
+        c: ci
+      });
+    }
+  };
+  const extendSel = (ri, ci) => {
+    if (dragging.current && selectionMode !== 'cell' && selectionMode !== 'none') setFocus({
+      r: ri,
+      c: ci
+    });
+  };
   return /*#__PURE__*/React.createElement("div", _extends({
     style: {
       height,
       display: 'flex',
       flexDirection: 'column',
+      userSelect: 'none',
       border: '1px solid var(--fx-grid-line)',
       borderRadius: 'var(--fx-radius-control)',
       overflow: 'hidden',
@@ -1386,15 +1446,16 @@ function FxGrid({
   }, columns.map((c, ci) => {
     const v = row.cells[c.id];
     const isBool = c.type === 'boolean' || typeof v === 'boolean';
-    const isSel = selCell && selCell.r === ri && selCell.c === ci;
+    const sel = inSel(ri, ci);
+    const focused = isFocus(ri, ci);
     const isEditing = editing && editing.r === ri && editing.c === ci;
     return /*#__PURE__*/React.createElement("div", {
       key: c.id,
+      onMouseDown: e => {
+        startSel(ri, ci, e.shiftKey);
+      },
+      onMouseEnter: () => extendSel(ri, ci),
       onClick: () => {
-        setSelCell({
-          r: ri,
-          c: ci
-        });
         if (isBool && c.editable !== false) setCell(ri, c.id, !v);
       },
       onDoubleClick: () => {
@@ -1412,9 +1473,9 @@ function FxGrid({
         justifyContent: isBool ? 'center' : c.align === 'right' ? 'flex-end' : 'flex-start',
         borderRight: '1px solid var(--fx-grid-line)',
         cursor: c.editable === false ? 'default' : 'cell',
-        background: isSel ? 'var(--fx-grid-selection-bg)' : 'transparent',
-        color: isSel ? 'var(--fx-grid-selection-fg)' : 'var(--md-sys-color-on-surface)',
-        boxShadow: isSel ? 'inset 0 0 0 1px var(--md-sys-color-primary)' : 'none',
+        background: sel ? 'var(--fx-grid-selection-bg)' : 'transparent',
+        color: sel ? 'var(--fx-grid-selection-fg)' : 'var(--md-sys-color-on-surface)',
+        boxShadow: focused ? 'inset 0 0 0 1px var(--md-sys-color-primary)' : 'none',
         whiteSpace: 'nowrap',
         overflow: 'hidden',
         textOverflow: 'ellipsis',
@@ -3132,6 +3193,201 @@ function FxGridItem({
 }
 Object.assign(__ds_scope, { FxGridLayout, FxGridItem });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/layout/FxGridLayout.jsx", error: String((e && e.message) || e) }); }
+
+// components/mobile/FxBottomNav.jsx
+try { (() => {
+function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
+/**
+ * FxBottomNav — Material 3 bottom navigation bar (MOBILE). 3–5 destinations with
+ * a pill active-indicator. On desktop use the ribbon or a navigation rail instead.
+ */
+function FxBottomNav({
+  items = [],
+  value,
+  onChange,
+  style = {},
+  ...rest
+}) {
+  return /*#__PURE__*/React.createElement("div", _extends({
+    style: {
+      display: 'flex',
+      height: 80,
+      background: 'var(--md-sys-color-surface-container)',
+      borderTop: '1px solid var(--md-sys-color-outline-variant)',
+      fontFamily: 'var(--md-sys-typescale-font-plain)',
+      ...style
+    }
+  }, rest), items.map(it => {
+    const sel = it.value === value;
+    return /*#__PURE__*/React.createElement("button", {
+      key: it.value,
+      type: "button",
+      onClick: () => onChange && onChange(it.value),
+      style: {
+        flex: 1,
+        display: 'flex',
+        flexDirection: 'column',
+        alignItems: 'center',
+        justifyContent: 'center',
+        gap: 4,
+        border: 'none',
+        background: 'transparent',
+        cursor: 'pointer',
+        color: sel ? 'var(--md-sys-color-on-surface)' : 'var(--md-sys-color-on-surface-variant)'
+      }
+    }, /*#__PURE__*/React.createElement("span", {
+      style: {
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'center',
+        width: 64,
+        height: 32,
+        borderRadius: 16,
+        background: sel ? 'var(--md-sys-color-secondary-container)' : 'transparent',
+        transition: 'background var(--fx-transition-control)'
+      }
+    }, /*#__PURE__*/React.createElement(__ds_scope.FxIcon, {
+      name: it.icon,
+      size: 24,
+      filled: sel,
+      color: sel ? 'var(--md-sys-color-on-secondary-container)' : 'var(--md-sys-color-on-surface-variant)'
+    })), /*#__PURE__*/React.createElement("span", {
+      style: {
+        fontSize: 12,
+        fontWeight: sel ? 600 : 500
+      }
+    }, it.label));
+  }));
+}
+Object.assign(__ds_scope, { FxBottomNav });
+})(); } catch (e) { __ds_ns.__errors.push({ path: "components/mobile/FxBottomNav.jsx", error: String((e && e.message) || e) }); }
+
+// components/mobile/FxChip.jsx
+try { (() => {
+function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
+/**
+ * FxChip — Material 3 chip: assist / filter (selectable) / input (removable).
+ * Works on both platforms; renders at touch size in comfortable density.
+ */
+function FxChip({
+  label,
+  icon,
+  selected = false,
+  kind = 'assist',
+  enabled = true,
+  onClick,
+  onRemove,
+  style = {},
+  ...rest
+}) {
+  const [h, setH] = React.useState(false);
+  const on = kind === 'filter' && selected;
+  return /*#__PURE__*/React.createElement("button", _extends({
+    type: "button",
+    disabled: !enabled,
+    onClick: onClick,
+    onMouseEnter: () => setH(true),
+    onMouseLeave: () => setH(false),
+    style: {
+      display: 'inline-flex',
+      alignItems: 'center',
+      gap: 6,
+      height: 32,
+      padding: '0 12px',
+      borderRadius: 8,
+      border: on ? 'none' : `1px solid ${enabled ? 'var(--md-sys-color-outline)' : 'var(--md-sys-color-outline-variant)'}`,
+      background: on ? 'var(--md-sys-color-secondary-container)' : h && enabled ? 'var(--fx-state-hover)' : 'transparent',
+      color: !enabled ? 'var(--fx-control-disabled-fg)' : on ? 'var(--md-sys-color-on-secondary-container)' : 'var(--md-sys-color-on-surface)',
+      cursor: enabled ? 'pointer' : 'default',
+      font: 'inherit',
+      fontFamily: 'var(--md-sys-typescale-font-plain)',
+      fontSize: 13,
+      fontWeight: 500,
+      transition: 'background var(--fx-transition-control)',
+      ...style
+    }
+  }, rest), on && /*#__PURE__*/React.createElement(__ds_scope.FxIcon, {
+    name: "check",
+    size: 16
+  }), icon && !on && /*#__PURE__*/React.createElement(__ds_scope.FxIcon, {
+    name: icon,
+    size: 16
+  }), label, onRemove && /*#__PURE__*/React.createElement(__ds_scope.FxIcon, {
+    name: "close",
+    size: 16,
+    color: "currentColor",
+    onClick: e => {
+      e.stopPropagation();
+      onRemove();
+    },
+    style: {
+      cursor: 'pointer',
+      marginLeft: 2
+    }
+  }));
+}
+Object.assign(__ds_scope, { FxChip });
+})(); } catch (e) { __ds_ns.__errors.push({ path: "components/mobile/FxChip.jsx", error: String((e && e.message) || e) }); }
+
+// components/mobile/FxFab.jsx
+try { (() => {
+function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
+/**
+ * FxFab — Material 3 floating action button (MOBILE). On desktop use FxButton
+ * (primary) instead; a FAB is a touch/mobile pattern.
+ */
+function FxFab({
+  icon = 'add',
+  label,
+  size = 'regular',
+  color = 'primary',
+  onClick,
+  style = {},
+  ...rest
+}) {
+  const [h, setH] = React.useState(false);
+  const dims = {
+    small: 40,
+    regular: 56,
+    large: 96
+  }[size] || 56;
+  const bg = color === 'secondary' ? 'var(--md-sys-color-secondary-container)' : color === 'tertiary' ? 'var(--md-sys-color-tertiary-container)' : 'var(--md-sys-color-primary-container)';
+  const fg = color === 'secondary' ? 'var(--md-sys-color-on-secondary-container)' : color === 'tertiary' ? 'var(--md-sys-color-on-tertiary-container)' : 'var(--md-sys-color-on-primary-container)';
+  const extended = !!label;
+  return /*#__PURE__*/React.createElement("button", _extends({
+    type: "button",
+    onClick: onClick,
+    onMouseEnter: () => setH(true),
+    onMouseLeave: () => setH(false),
+    style: {
+      display: 'inline-flex',
+      alignItems: 'center',
+      justifyContent: 'center',
+      gap: 12,
+      height: dims,
+      width: extended ? 'auto' : dims,
+      minWidth: dims,
+      padding: extended ? '0 20px' : 0,
+      borderRadius: size === 'large' ? 28 : 16,
+      border: 'none',
+      background: bg,
+      color: fg,
+      cursor: 'pointer',
+      boxShadow: h ? 'var(--md-sys-elevation-4)' : 'var(--md-sys-elevation-3)',
+      fontFamily: 'var(--md-sys-typescale-font-plain)',
+      fontSize: 14,
+      fontWeight: 600,
+      transition: 'box-shadow var(--fx-transition-control)',
+      ...style
+    }
+  }, rest), /*#__PURE__*/React.createElement(__ds_scope.FxIcon, {
+    name: icon,
+    size: size === 'large' ? 36 : 24,
+    color: fg
+  }), extended && /*#__PURE__*/React.createElement("span", null, label));
+}
+Object.assign(__ds_scope, { FxFab });
+})(); } catch (e) { __ds_ns.__errors.push({ path: "components/mobile/FxFab.jsx", error: String((e && e.message) || e) }); }
 
 // components/navigation/FxCardContainer.jsx
 try { (() => {
@@ -4927,6 +5183,12 @@ __ds_ns.FxFlexItem = __ds_scope.FxFlexItem;
 __ds_ns.FxGridLayout = __ds_scope.FxGridLayout;
 
 __ds_ns.FxGridItem = __ds_scope.FxGridItem;
+
+__ds_ns.FxBottomNav = __ds_scope.FxBottomNav;
+
+__ds_ns.FxChip = __ds_scope.FxChip;
+
+__ds_ns.FxFab = __ds_scope.FxFab;
 
 __ds_ns.FxCardContainer = __ds_scope.FxCardContainer;
 
