@@ -1,0 +1,10 @@
+{
+  "name": "fxdesktop",
+  "description": "Generate well-branded Material 3 interfaces and assets for FxDesktop — desktop-first (mouse + keyboard), Thai-first, multi-script. For production (Flutter mobile -> FxDesktop desktop -> Jaspr -> Web) or throwaway prototypes/mocks. Carries full framework knowledge, tokens, typography, components, a live harness, and a per-platform implementation guide. Builds on the material-3 skill.",
+  "version": "0.1.0",
+  "author": {
+    "name": "jedt3d",
+    "url": "https://github.com/jedt3d"
+  },
+  "homepage": "https://github.com/jedt3d/fxdesktop-m3-design-system"
+}
