@@ -1,3 +1,5 @@
+**English** · [ภาษาไทย](multiscript-typography.th.md)
+
 # Multi-script typography for UI — the commonly-missing knowledge
 
 _A foundation pillar for FxDesktop DS + the skill. Most design systems tune line

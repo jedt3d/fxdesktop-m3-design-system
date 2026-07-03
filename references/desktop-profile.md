@@ -1,3 +1,5 @@
+**English** · [ภาษาไทย](desktop-profile.th.md)
+
 # Desktop profile — why Material 3 works on desktop, and how
 
 FxDesktop DS is Material 3, retuned for mouse + keyboard. This doc is the spec for the

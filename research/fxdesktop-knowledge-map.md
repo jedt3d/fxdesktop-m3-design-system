@@ -1,3 +1,5 @@
+**English** · [ภาษาไทย](fxdesktop-knowledge-map.th.md)
+
 # FxDesktop — complete knowledge map
 
 _Authoritative structural map of the FxDesktop Flutter framework (`FxDesktop/lib/src/`),

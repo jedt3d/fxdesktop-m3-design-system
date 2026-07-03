@@ -29,7 +29,10 @@ If invoked with no other guidance, ask what to build, ask a few questions, then 
    - `AGENTS.md` — the short agent-facing crosswalk (compatible summary of the above).
 4. **Foundations & components** — `styles.css` (link this one file), `tokens/`, `components/<group>/*` (each with `.jsx` + `.d.ts` + `.prompt.md`).
 5. **Harness** (the hard proof) — `ui_kits/component_harness/` is the **Kitchen Sink**: every component family with a **desktop↔touch density toggle**, light/dark, and a dynamic-color seed picker. Open it to see and verify the system live. Other kits: `explorer_shell`, `data_gallery`, `ribbon_designer`.
-6. **readme.md** — the design guide (context, content + visual foundations, iconography).
+6. **readme.md** — the design guide (context, content + visual foundations, iconography). **`readme.th.md`** is the Thai parallel.
+
+## Bilingual documentation
+English files are canonical; Thai parallels use a `.th.md` suffix (`readme.th.md`). When writing or updating Thai docs — or Thai UI copy — follow **`references/thai-voice.md`**: keep code identifiers, tokens, hex, sizes, and proper nouns in English; translate prose into natural, professional Thai; render long-form Thai in the **reading** face (Noto Sans Thai Looped) with `--fx-lh-reading`, UI Thai in the **headless** face. Mirror the English section order so the two read side by side.
 
 ## Platform priority & routing
 Order of importance: **Flutter Mobile → Flutter FxDesktop → Jaspr → Web/CSS-JS.** When guidance conflicts, the higher-priority platform's idiom wins.

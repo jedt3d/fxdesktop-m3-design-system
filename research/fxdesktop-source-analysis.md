@@ -1,3 +1,5 @@
+**English** · [ภาษาไทย](fxdesktop-source-analysis.th.md)
+
 # FxDesktop source analysis — the "why" behind the redesign
 
 _Read directly from `FxDesktop/lib/src/` (Flutter). This is the ground truth that the

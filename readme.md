@@ -1,3 +1,5 @@
+**English** · [ภาษาไทย](readme.th.md)
+
 # FxDesktop DS
 
 A **Material 3 design system tuned for the desktop** — dense controls, mouse + keyboard affordances, ribbon toolbars, and data-grid surfaces. It is the web/HTML companion to the [**FxDesktop**](https://github.com/jedt3d/FxDesktop) Flutter component library, and it adapts Google's Material 3 from a mobile-first system into one that fits real desktop windows, inspectors, dense forms, and Xojo-style desktop tooling.
@@ -109,14 +111,18 @@ Everything else maps 1:1 to the `fxComponentRegistry`. Two additions, both flagg
 - `styles.css` — global entry (`@import` manifest; link this)
 - `tokens/` — `fonts.css` (Noto CDN), `palettes.css` (tonal ramps), `colors.css`, `typography.css`, `spacing.css`, `shape.css`, `elevation.css`, `density.css` (compact/comfortable metric layers)
 - `fonts/` — original IBM Plex TTFs (superseded by Noto CDN; kept for optional offline bundling)
-- `guidelines/` — 16+ foundation specimen cards (Colors / Type / Spacing / Shape / Brand)
+- `guidelines/` — 16+ foundation specimen cards (Colors / Type / Spacing / Shape / Brand) + `foundations.md`/`.th.md`
+- `guides/` — human-facing bilingual guides: `quickstart`, `principles`, `do-and-dont`, `composition-patterns`, `accessibility`
+- `LICENSE` (MIT) · `CHANGELOG.md` · `CONTRIBUTING.md` (bilingual)
 - `components/` — React primitives (see below)
 - `ui_kits/` — full-screen product recreations
 - `SKILL.md` — Agent-Skills-compatible entry
-- `references/` — implementation guide: `desktop-profile.md`, `component-behavior.md` (per-platform), `crosswalk.md` (Flutter/Jaspr/Web)
+- `references/` — implementation guide: `desktop-profile.md`, `component-behavior.md` (per-platform), `crosswalk.md` (Flutter/Jaspr/Web), `thai-voice.md` (Thai translation & terminology guide)
 - `research/` — source-derived framework knowledge: `fxdesktop-knowledge-map.md`, `fxdesktop-source-analysis.md`, `multiscript-typography.md`
 - `AGENTS.md` — how coding agents (Codex / Claude Code) apply this system per platform (Flutter → Jaspr → Web), with a full token crosswalk
 - `readme.md` — this file
+
+> **Bilingual docs:** English is canonical; **`readme.th.md`** is the Thai parallel. New Thai docs follow `references/thai-voice.md` (voice + terminology; code identifiers, tokens, hex, and proper nouns stay in English).
 
 **Components** (`components/<group>/`, each with `.jsx` + `.d.ts` + `.prompt.md` + a group card)
 - `core/` — FxIcon
@@ -136,6 +142,7 @@ Everything else maps 1:1 to the `fxComponentRegistry`. Two additions, both flagg
 - `explorer-shell/` — Explorer ribbon app shell with light/dark toggle
 - `data-gallery/` — ListBox + Grid + lookup
 - `ribbon-designer/` — the ribbon designer surface
+- `mobile-order/` — responsive touch order screen (comfortable density)
 
 **UI kits** (`ui_kits/<product>/index.html` + `README.md`)
 - `explorer_shell/` — Explorer ribbon app shell (ribbon + orders table + inspector) — *Starting Point*

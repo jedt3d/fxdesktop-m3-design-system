@@ -1,3 +1,5 @@
+**English** · [ภาษาไทย](component-behavior.th.md)
+
 # Component behavior — per platform
 
 For every component family: what it does, how it behaves, and the design expectation on
