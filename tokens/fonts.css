@@ -1,60 +1,14 @@
-/* FxDesktop DS — webfonts. IBM Plex Sans Thai covers Latin + Thai UI text;
-   IBM Plex Mono is the data/number/code face used in tables and the ribbon designer. */
+/* FxDesktop DS — webfonts (Noto, Thai-first, multi-script)
+   Loaded from Google Fonts CDN (no local binaries needed).
 
-@font-face {
-  font-family: "IBM Plex Sans Thai";
-  font-weight: 300;
-  font-style: normal;
-  font-display: swap;
-  src: url("../fonts/IBMPlexSansThai-Light.ttf") format("truetype");
-}
-@font-face {
-  font-family: "IBM Plex Sans Thai";
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-  src: url("../fonts/IBMPlexSansThai-Regular.ttf") format("truetype");
-}
-@font-face {
-  font-family: "IBM Plex Sans Thai";
-  font-weight: 500;
-  font-style: normal;
-  font-display: swap;
-  src: url("../fonts/IBMPlexSansThai-Medium.ttf") format("truetype");
-}
-@font-face {
-  font-family: "IBM Plex Sans Thai";
-  font-weight: 600;
-  font-style: normal;
-  font-display: swap;
-  src: url("../fonts/IBMPlexSansThai-SemiBold.ttf") format("truetype");
-}
-@font-face {
-  font-family: "IBM Plex Sans Thai";
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-  src: url("../fonts/IBMPlexSansThai-Bold.ttf") format("truetype");
-}
+   Role split (see research/multiscript-typography.md):
+   - Noto Sans Thai Looped  → READING / long text (the Thai "head" aids reading, like a Latin serif)
+   - Noto Sans Thai         → UI / headers / display / dense GUI (headless, geometric)
+   - Noto Sans              → Latin (Vietnamese-capable)
+   - Roboto Mono            → numbers / accounting / code (never complex-script body)
 
-@font-face {
-  font-family: "IBM Plex Mono";
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-  src: url("../fonts/IBMPlexMono-Regular.ttf") format("truetype");
-}
-@font-face {
-  font-family: "IBM Plex Mono";
-  font-weight: 500;
-  font-style: normal;
-  font-display: swap;
-  src: url("../fonts/IBMPlexMono-Medium.ttf") format("truetype");
-}
-@font-face {
-  font-family: "IBM Plex Mono";
-  font-weight: 600;
-  font-style: normal;
-  font-display: swap;
-  src: url("../fonts/IBMPlexMono-SemiBold.ttf") format("truetype");
-}
+   Documented fallbacks for other complex scripts (add to the @import when a
+   product needs them): Noto Sans JP, Noto Sans Devanagari, Noto Sans Arabic (RTL),
+   Noto Sans Tamil. */
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Thai:wght@400;500;600;700&family=Noto+Sans+Thai+Looped:wght@400;500;600;700&family=Roboto+Mono:wght@400;500;600&display=swap');

@@ -1,0 +1,30 @@
+<!-- @dsCard group="Colors" viewport="700x150" name="Tonal palette — primary" subtitle="Seed #2563EB → M3 tones (dynamic-color foundation)" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; padding: 16px; background: var(--md-sys-color-surface); color: var(--md-sys-color-on-surface); font-family: var(--fx-font-ui); }
+  .ramp { display: flex; border-radius: var(--fx-radius-control); overflow: hidden; border: var(--fx-border); }
+  .t { flex: 1; height: 64px; display: flex; align-items: flex-end; justify-content: center; padding-bottom: 5px; font-family: var(--fx-font-mono); font-size: 10px; }
+  .cap { font-size: 10.5px; color: var(--md-sys-color-on-surface-variant); margin-top: 8px; }
+  .cap b { color: var(--md-sys-color-primary); }
+</style>
+</head>
+<body>
+  <div class="ramp">
+    <div class="t" style="background:var(--fx-tone-primary-10);color:#fff">10</div>
+    <div class="t" style="background:var(--fx-tone-primary-20);color:#fff">20</div>
+    <div class="t" style="background:var(--fx-tone-primary-30);color:#fff">30</div>
+    <div class="t" style="background:var(--fx-tone-primary-40);color:#fff">40</div>
+    <div class="t" style="background:var(--fx-tone-primary-50);color:#fff">50</div>
+    <div class="t" style="background:var(--fx-tone-primary-60);color:#000">60</div>
+    <div class="t" style="background:var(--fx-tone-primary-70);color:#000">70</div>
+    <div class="t" style="background:var(--fx-tone-primary-80);color:#000">80</div>
+    <div class="t" style="background:var(--fx-tone-primary-90);color:#000">90</div>
+    <div class="t" style="background:var(--fx-tone-primary-95);color:#000">95</div>
+  </div>
+  <div class="cap">Light roles map to tones — <b>primary</b>=40, on-primary=100, primary-container=90, on-primary-container=20. Dark flips: primary=80, container=30. Re-seed = swap the ramp.</div>
+</body>
+</html>

@@ -25,6 +25,7 @@ function Demo(){
   const [s,setS]=React.useState('Open');
   const [city,setCity]=React.useState('Bangkok');
   const [p,setP]=React.useState(40);
+  const [rng,setRng]=React.useState([25,70]);
   const [col,setCol]=React.useState('#2563eb');
   return (<div>
     <div className="row">
@@ -36,10 +37,12 @@ function Demo(){
         <FxComboBox label="City" value={city} options={['Bangkok','Boston','Berlin','Zurich']} onOptionSelected={setCity} onChange={setCity} /></div>
     </div>
     <div className="row">
-      <div style={{width:260}}><span className="lbl">Slider · discrete</span>
+      <div style={{width:240}}><span className="lbl">Slider · discrete</span>
         <FxSlider value={p} min={0} max={100} divisions={10} valueLabel={p+'%'} onChange={setP} /></div>
-      <div className="stack"><span className="lbl">Color picker · nullable</span>
-        <FxColorPicker label="Accent" value={col} onChange={setCol} />
+      <div style={{width:240}}><span className="lbl">Slider · range (two thumbs)</span>
+        <FxSlider range rangeValue={rng} min={0} max={100} onRangeChange={setRng} /></div>
+      <div className="stack"><span className="lbl">Color picker · HSV dialog</span>
+        <FxColorPicker label="Accent" value={col} onChange={setCol} onCommit={setCol} />
         <FxColorPicker label="Optional" value={null} onChange={()=>{}} /></div>
     </div>
   </div>);

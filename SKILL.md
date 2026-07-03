@@ -13,7 +13,7 @@ If creating visual artifacts (slides, mocks, throwaway prototypes, etc), copy as
 Key facts to load first:
 - **styles.css** is the single entry point (an `@import` manifest). Link it; everything downstream (tokens, fonts) comes with it.
 - **Density is the point.** FxDesktop is desktop Material 3: control heights 28/34/42px, radii 2px (ribbon) / 4px (controls), body text 13–14px. Do not use mobile 48dp targets or fully-rounded buttons.
-- **Type:** IBM Plex Sans Thai (Latin + Thai UI text), IBM Plex Mono (data/numbers/code).
+- **Type (Thai-first, Noto):** Noto Sans Thai (UI/headless) + Noto Sans (Latin) for UI; **Noto Sans Thai Looped** (reading/"head") for paragraphs with +~25% line-height; Roboto Mono for data/code. Never tune line-height for Latin alone — complex scripts stack marks. See `research/multiscript-typography.md`.
 - **Color:** seed `#2563eb`. Use `--md-sys-color-*` roles and `--fx-*` semantic aliases (grid/ribbon/state) — never hardcode hex. Light + dark via `[data-theme="dark"]`.
 - **Icons:** Material Symbols Outlined from CDN via `FxIcon`.
 - **Components** mount from the compiled bundle (`_ds_bundle.js`) under the `window` namespace reported by the design-system compiler; see any card in `components/*/` for the exact scaffold (React 18 + Babel pinned tags, then destructure the namespace).

@@ -1,4 +1,4 @@
-<!-- @dsCard group="Components" viewport="700x320" name="Data tables" subtitle="ListBox (record selection) and Grid (cell editing)" -->
+<!-- @dsCard group="Components" viewport="700x360" name="Data tables" subtitle="FxListBox — crosshair, resize/auto-fit, inline edit, %-bars, validation, states" -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,10 +6,10 @@
 <link rel="stylesheet" href="../../styles.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
 <style>
-  body { margin:0; padding:18px; background:var(--md-sys-color-surface); font-family:var(--fx-font-ui); color:var(--md-sys-color-on-surface); }
-  .row { display:flex; gap:20px; flex-wrap:wrap; align-items:flex-start; margin-bottom:16px; }
-  .stack { display:flex; flex-direction:column; gap:8px; }
-  .lbl { font-size:10px; text-transform:uppercase; letter-spacing:.4px; color:var(--md-sys-color-on-surface-variant); margin-bottom:2px; }
+  body { margin: 0; padding: 18px; background: var(--md-sys-color-surface); font-family: var(--fx-font-ui); color: var(--md-sys-color-on-surface); }
+  .lbl { font-size: 10px; text-transform: uppercase; letter-spacing: .4px; color: var(--md-sys-color-on-surface-variant); margin-bottom: 8px; display: block; }
+  .hint { font-size: 11px; color: var(--md-sys-color-on-surface-variant); margin: 10px 0 4px; }
+  .hint b { color: var(--md-sys-color-primary); font-weight: 600; }
 </style>
 </head>
 <body>
@@ -19,24 +19,53 @@
 <script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
 <script src="../../_ds_bundle.js"></script>
 <script type="text/babel">
-const { FxListBox, FxGrid } = window.FxDesktopDS_cede2f;
-function Demo(){
-  const cols=[{id:'number',caption:'Order',width:80,mono:true},{id:'customer',caption:'Customer'},{id:'status',caption:'Status',width:110},{id:'approved',caption:'✓',width:52}];
-  const rows=[
-    {id:'o1',cells:{number:'1001',customer:'Omega SA',status:'Open',approved:true}},
-    {id:'o2',cells:{number:'1002',customer:'Gepard',status:'Confirmed',approved:false}},
-    {id:'o3',cells:{number:'1003',customer:'Cindy Crawford',status:'Draft',approved:false},enabled:false},
-    {id:'o4',cells:{number:'1004',customer:'Initech',status:'Open',approved:true}},
-  ];
-  const gcols=[{id:'field',caption:'Field',width:120},{id:'value',caption:'Value',editable:true},{id:'qty',caption:'Qty',type:'number',width:80,align:'right',editable:true},{id:'on',caption:'On',type:'boolean',width:60,editable:true}];
-  const grows=[{id:'g1',cells:{field:'Layout',value:'FlexLayout',qty:3,on:true}},{id:'g2',cells:{field:'Table',value:'ListBox',qty:12,on:false}},{id:'g3',cells:{field:'Ribbon',value:'Toolbar',qty:5,on:true}}];
-  const [sel,setSel]=React.useState(['o1']);
-  return (<div>
-    <div style={{marginBottom:16}}><span className="lbl">FxListBox · click headers to sort, rows to select</span>
-      <FxListBox columns={cols} rows={rows} selectedIds={sel} onSelectionChange={setSel} height={150} /></div>
-    <div><span className="lbl">FxGrid · double-click a cell to edit, click a checkbox to toggle</span>
-      <FxGrid columns={gcols} rows={grows} height={120} /></div>
-  </div>);
+const { FxListBox, FxSegmentedButton, FxIcon } = window.FxDesktopDS_cede2f;
+
+const columns = [
+  { id: 'order', caption: 'Order', width: 74, mono: true, editable: false, sortable: true },
+  { id: 'customer', caption: 'Customer', width: 140, editable: true, sortable: true },
+  { id: 'status', caption: 'Status', width: 116, type: 'choice', options: ['Open','Confirmed','Shipped','Draft'], editable: true },
+  { id: 'progress', caption: 'Progress', width: 96, editable: true },
+  { id: 'total', caption: 'Total ฿', width: 92, align: 'right', editable: true },
+  { id: 'approved', caption: '✓', width: 46, type: 'boolean', editable: true },
+  { id: 'note', caption: 'Note', width: 150, supportStyledText: true, lineWrap: true },
+];
+const baseRows = [
+  { id: 'o1', cells: { order: '1001', customer: 'Omega SA', status: 'Open', progress: '62%', total: '12,400', approved: true, note: '**Rush** delivery' } },
+  { id: 'o2', cells: { order: '1002', customer: 'Gepard GmbH', status: 'Confirmed', progress: '100%', total: '8,900', approved: false, note: 'Standard' } },
+  { id: 'o3', cells: { order: '1003', customer: 'Initech', status: 'Draft', progress: '20%', total: '', approved: false, note: '~check~ pricing' } },
+  { id: 'o4', cells: { order: '1004', customer: 'Wayne Ent.', status: 'Shipped', progress: '100%', total: '24,720', approved: true, note: 'Left dock, gate 3 — call ahead' } },
+  { id: 'o5', cells: { order: '1005', customer: 'Soylent Co', status: 'Open', progress: '45%', total: '5,600', approved: true, note: 'Standard' } },
+];
+
+function Demo() {
+  const [sel, setSel] = React.useState(['o1']);
+  const [state, setState] = React.useState('ready');
+  const [rows, setRows] = React.useState(baseRows);
+  return (
+    <div>
+      <div style={{ display:'flex', alignItems:'center', gap:10, marginBottom:8 }}>
+        <span className="lbl" style={{ margin:0 }}>Table state</span>
+        <FxSegmentedButton value={state} onChange={setState}
+          options={[{value:'ready',label:'Ready'},{value:'loading',label:'Loading'},{value:'empty',label:'Empty'},{value:'error',label:'Error'}]} />
+      </div>
+      <FxListBox
+        columns={columns}
+        rows={rows}
+        selectedIds={sel}
+        selectionMode="multi"
+        state={state}
+        height={210}
+        validationErrors={{ o3: { total: 'Total is required.' } }}
+        cellBackgroundColorBuilder={(rowId, colId, val) => colId === 'status' && val === 'Draft' ? 'color-mix(in srgb, var(--md-sys-color-warning) 12%, transparent)' : null}
+        onSelectionChange={setSel}
+        onCellEdited={(rowId, colId, v) => setRows(rs => rs.map(r => r.id===rowId ? {...r, cells:{...r.cells, [colId]:v}} : r))}
+      />
+      <div className="hint">
+        <b>Double-click</b> a cell to edit (Customer/Total = text, Status = dropdown) · <b>Tab</b> to next cell · click a row/cell to see the <b>crosshair</b> · <b>drag</b> a header edge to resize, <b>double-click</b> it to auto-fit · <b>⌘/Ctrl+C</b> copies selected rows · the Note column wraps &amp; renders <b>styled</b> text · Initech's Total shows a <b>validation</b> error.
+      </div>
+    </div>
+  );
 }
 ReactDOM.createRoot(document.getElementById('root')).render(<Demo/>);
 </script>

@@ -39,10 +39,10 @@
 6. Push to `main`.
 
 ## Status — WIP (do not treat as final)
-Complete now: token system (v1), ~30 React components (first pass), foundation cards, 4 UI kits (Explorer shell, data gallery, ribbon designer, component harness), 3 templates, research docs, SKILL.md/AGENTS.md/PLAN.md.
+Complete now: token system with **3-layer density model** (foundation + `[data-density=compact]` desktop / `[data-density=comfortable]` mobile-M3), **Noto Thai-first typography** (looped reading / headless UI / Roboto Mono, +25% Thai line-height), **dynamic-color tonal palettes** (`tokens/palettes.css`), ~30 React components (first pass), foundation cards, 4 UI kits, 3 templates, research docs, SKILL.md/AGENTS.md/PLAN.md.
 
 Not yet done (see PLAN.md phases — coming in later drops):
-- **Phase 1:** token split (foundation/mobile/desktop) + dynamic color + **Noto Thai-first fonts** (currently IBM Plex).
+- **Phase 1 (DONE):** token split + dynamic-color palettes + Noto Thai-first fonts.
 - **Phase 5:** upgrade components to full source option-sets (color-picker HSV dialog, slider range, ribbon 12 item-types + contextual tabs, ListBox crosshair/auto-fit/inline-edit/undo) + the **Kitchen Sink** harness.
 - **Phase 6:** restructure into `skills/material-3` (synced upstream) + `skills/fxdesktop` (ours) sibling-skill layout — until then the DS sits at repo root.
 - **Phases B/C:** skill reference docs + Flutter/Jaspr crosswalk; Flutter/Jaspr implementations.

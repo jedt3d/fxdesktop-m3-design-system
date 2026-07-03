@@ -71,7 +71,7 @@ Link `styles.css` (Jaspr: inject as a stylesheet; Web: `<link>`), then read `var
 
 ## Typography crosswalk
 
-Faces: **IBM Plex Sans Thai** (all UI text — covers Latin + Thai), **IBM Plex Mono** (data, numbers, hex, JSON, shortcuts). Binaries in `fonts/`.
+Faces (Noto, Thai-first — Google Fonts CDN): **Noto Sans Thai** (UI/headless) + **Noto Sans** (Latin) for UI/headers/display; **Noto Sans Thai Looped** (reading/“head”) for paragraphs with **+~25% line-height**; **Roboto Mono** (data/numbers/code — never complex-script body). Complex scripts (Thai/Vietnamese/Arabic/Tamil) need script-aware line-height; see `research/multiscript-typography.md`. Tokens: `--fx-font-ui`, `--fx-font-reading`, `--fx-font-mono`, `--fx-lh-ui`, `--fx-lh-reading`.
 
 | Scale (web token) | size / line-height / weight | Flutter `TextTheme` |
 |---|---|---|
@@ -83,7 +83,7 @@ Faces: **IBM Plex Sans Thai** (all UI text — covers Latin + Thai), **IBM Plex 
 | label-large | 13 / 18 / 500 | `labelLarge` |
 | label-small (headers) | 11 / 15 / 500 UPPER | `labelSmall` |
 
-Flutter: bundle the `fonts/` TTFs in `pubspec.yaml` (`fontFamily: 'IBM Plex Sans Thai'`, `'IBM Plex Mono'`) or use `google_fonts`.
+Flutter: use `google_fonts` for Noto Sans Thai Looped / Noto Sans Thai / Noto Sans / Roboto Mono, or bundle the TTFs in `pubspec.yaml`. Set `fontFamilyFallback` per script (Noto Sans Thai/JP/Devanagari/Arabic/Tamil). Apply the **reading** face + `--fx-lh-reading` to long Thai text; the **headless** face + `--fx-lh-ui` to UI.
 
 ---
 

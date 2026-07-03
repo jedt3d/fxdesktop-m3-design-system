@@ -8,8 +8,9 @@
 <style>
   body { margin: 0; padding: 18px; background: var(--md-sys-color-surface); font-family: var(--fx-font-ui); color: var(--md-sys-color-on-surface); }
   .row { display: flex; gap: 20px; flex-wrap: wrap; align-items: flex-start; margin-bottom: 18px; }
-  .stack { display: flex; flex-direction: column; gap: 8px; }
-  .lbl { font-size: 10px; text-transform: uppercase; letter-spacing: .4px; color: var(--md-sys-color-on-surface-variant); margin-bottom: 2px; }
+  .stack { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
+  .lbl { display: block; white-space: nowrap; font-size: 10px; text-transform: uppercase; letter-spacing: .4px; color: var(--md-sys-color-on-surface-variant); margin-bottom: 11px; }
+  .stack .lbl { margin-bottom: 0; }
 </style>
 </head>
 <body>
@@ -45,7 +46,7 @@ function Demo() {
       </div>
       <div class="row">
         <div style={{width:300}}><span class="lbl">Text area</span>
-          <FxTextArea label="Notes" value={note} helpText="Visible to operations." minLines={2} maxLines={4} onChange={setNote} /></div>
+          <FxTextArea label="Notes" value={note} helpText="Visible to operations." minLines={3} maxLines={5} onChange={setNote} /></div>
         <div class="stack"><span class="lbl">Checkbox states</span>
           <FxCheckBox label="Approved" value={a} onChange={setA} />
           <FxCheckBox label="Archived" value={b} onChange={setB} />

@@ -1,18 +1,21 @@
 import * as React from 'react';
 
 /**
- * Nullable color selector comparable to Xojo DesktopColorPicker with an explicit No-color action.
+ * Nullable color selector (Xojo DesktopColorPicker). Compact swatch button opens
+ * a full dialog: palette + Hue/Saturation/Value sliders + validated RGB hex input
+ * + preview + No color / Cancel / Apply.
  */
 export interface FxColorPickerProps {
-  /** label */
+  /** Field label shown beside the swatch. */
   label?: string;
-  /** Hex or null for no color */
+  /** Current color as #RRGGBB, or null for no color. */
   value?: string | null;
-  /** enabled */
+  /** Whether the picker can be opened. */
   enabled?: boolean;
-  /** onChange */
+  /** Fired as the selection changes / is applied (null = no color). */
   onChange?: (value: string | null) => void;
-  /** style */
+  /** Fired when a new color is committed via Apply. */
+  onCommit?: (value: string | null) => void;
   style?: React.CSSProperties;
 }
 

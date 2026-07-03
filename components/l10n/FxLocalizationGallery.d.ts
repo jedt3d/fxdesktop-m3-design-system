@@ -3,7 +3,7 @@ import * as React from 'react';
 /**
  * One-window localization proof surface, comparable to Xojo's FxLocalizationGallery.
  * Locale switcher (EN / TH / JA / NE) + a key × locale matrix with the active locale
- * column highlighted. Proves Thai and other scripts render in IBM Plex Sans Thai.
+ * column highlighted. Proves Thai and other scripts render in Noto Sans Thai.
  *
  * @startingPoint section="Localization" subtitle="Locale proof matrix (EN/TH/JA/NE)" viewport="720x360"
  */

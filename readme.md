@@ -18,7 +18,7 @@ This DS re-expresses those foundations and components as web tokens + React prim
 - **Flutter library codebase:** `FxDesktop/` (mounted) — token source of truth is `lib/src/fx_theme.dart` and `lib/src/fx_ribbon_theme.dart`; component inventory from `lib/src/fx_components.dart` (`fxComponentRegistry`); Explorer ribbon from `FxRibbonSamples.explorer()`; seed color + example theme from `fx-desktop-example/lib/main.dart`.
 - **GitHub:** <https://github.com/jedt3d/FxDesktop> — explore for exact widget behavior, Xojo mapping, ListBox/Grid depth, and ribbon schema.
 - **Material 3 skill (analyzed):** <https://github.com/jedt3d/material-3-skill> — the mobile/Compose-first MD3 skill this system adapts for desktop.
-- **Fonts:** IBM Plex Sans Thai + IBM Plex Mono (user-uploaded).
+- **Fonts:** Noto family (Thai-first), Google Fonts CDN — **Noto Sans Thai Looped** (reading/“head”), **Noto Sans Thai** (UI/headless), **Noto Sans** (Latin), **Roboto Mono** (data). See `research/multiscript-typography.md`. (Originally prototyped with the user's IBM Plex uploads.)
 
 > **Explore the repositories above** to build higher-fidelity FxDesktop designs — the Flutter source carries exact metrics, keyboard/mouse semantics, and Xojo mappings beyond what this DS captures.
 
@@ -53,7 +53,7 @@ FxDesktop copy is **terse, professional, and tool-like** — it reads like a des
 - **Person:** avoid "I"/"you". Address the object, not the user ("Paste from clipboard", "Move to").
 - **No emoji.** Iconography carries visual meaning; emoji are never used in product copy.
 - **Numbers & data** use the mono face: order numbers, totals, hex, timestamps.
-- **Localization is first-class.** Every command has EN/TH/JA/NE variants; Thai text (e.g. "หน้าหลัก", "คัดลอก") must render correctly — hence IBM Plex Sans Thai as the UI face. Repeated English words still get context-specific keys.
+- **Localization is first-class.** Every command has EN/TH/JA/NE variants; Thai text (e.g. "หน้าหลัก", "คัดลอก") must render correctly — hence **Noto Sans Thai** (headless) for UI and **Noto Sans Thai Looped** for reading. Repeated English words still get context-specific keys.
 - **Vibe:** precise, dense, dependable. A power-user tool that respects the operator's time and screen space.
 
 Examples from the source: buttons `Primary`, `Cancel`, `Save order`; ribbon commands `Pin to Quick access`, `Copy path`, `Paste shortcut`, `Invert selection`; helper `Comparable to DesktopTextField/WebTextField.`
@@ -63,7 +63,7 @@ Examples from the source: buttons `Primary`, `Cancel`, `Save order`; ribbon comm
 ## Visual foundations
 
 - **Color** — a Material 3 scheme generated around the FxDesktop seed **`#2563eb`** (brand blue = `primary`). Slate neutrals for `secondary`, teal `tertiary`, plus explicit `success #16a34a` / `warning #b45309` / `error #dc2626` for validation and cell state. Full light + dark schemes (`[data-theme="dark"]`). Surfaces are near-neutral tonal tiers, not colored. Imagery: none shipped — the system is chrome, not photography.
-- **Type** — **IBM Plex Sans Thai** for all UI text (covers Latin + Thai); **IBM Plex Mono** for data, numbers, hex, JSON, and keyboard shortcuts. M3 type scale, retuned tighter/smaller for density (body 13–14px).
+- **Type** — Thai-first, two intents by role: **Noto Sans Thai** (headless) + **Noto Sans** for UI/headers/display; **Noto Sans Thai Looped** (the Thai “head” aids reading like a Latin serif) for paragraphs/long text with **+~25% line-height**; **Roboto Mono** for data/numbers/hex/JSON/shortcuts (never complex-script body). Complex scripts (Thai/Vietnamese/Arabic/Tamil) stack marks vertically, so line-height is script-aware, never Latin-tuned. See `research/multiscript-typography.md`. M3 type scale, retuned tighter/smaller for density (body 13–14px).
 - **Spacing** — 8dp base with a **4px desktop sub-grid** that does most of the work (dense cells, ribbon padding). `FxTheme` control padding is 10px horizontal.
 - **Shape** — tight: **2px** ribbon controls, **4px** framed controls, 6px menus, 8px cards, `full` reserved for chips/badges/swatches only. Primary buttons are rectangular, not pill-shaped.
 - **Backgrounds** — flat tonal surfaces. App background `#f6f7f9`; control backgrounds white (`surface-container-lowest`). **No gradients, no textures, no illustration, no full-bleed imagery.**
@@ -91,7 +91,7 @@ Examples from the source: buttons `Primary`, `Cancel`, `Save order`; ribbon comm
 
 ## Brand / logo
 
-The FxDesktop source ships **no logo mark**. Where a mark would go, set the name in IBM Plex Sans Thai Bold with the **`Fx`** prefix in brand blue (`#2563eb`). Do **not** invent a logotype. See the "Wordmark" brand card.
+The FxDesktop source ships **no logo mark**. Where a mark would go, set the name in Noto Sans Thai Bold with the **`Fx`** prefix in brand blue (`#2563eb`). Do **not** invent a logotype. See the "Wordmark" brand card.
 
 ---
 
@@ -107,9 +107,9 @@ Everything else maps 1:1 to the `fxComponentRegistry`. Two additions, both flagg
 
 **Root**
 - `styles.css` — global entry (`@import` manifest; link this)
-- `tokens/` — `fonts.css`, `colors.css`, `typography.css`, `spacing.css`, `shape.css`, `elevation.css`, `density.css`
-- `fonts/` — IBM Plex Sans Thai + IBM Plex Mono (`.ttf`)
-- `guidelines/` — 12 foundation specimen cards (Colors / Type / Spacing / Shape / Brand)
+- `tokens/` — `fonts.css` (Noto CDN), `palettes.css` (tonal ramps), `colors.css`, `typography.css`, `spacing.css`, `shape.css`, `elevation.css`, `density.css` (compact/comfortable metric layers)
+- `fonts/` — original IBM Plex TTFs (superseded by Noto CDN; kept for optional offline bundling)
+- `guidelines/` — 16+ foundation specimen cards (Colors / Type / Spacing / Shape / Brand)
 - `components/` — React primitives (see below)
 - `ui_kits/` — full-screen product recreations
 - `SKILL.md` — Agent-Skills-compatible entry

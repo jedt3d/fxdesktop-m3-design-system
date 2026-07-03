@@ -22,7 +22,7 @@ const DEFAULT_ENTRIES = [
  * FxLocalizationGallery — one-window localization proof surface comparable to
  * Xojo's FxLocalizationGallery. A locale switcher plus a key × locale matrix
  * (EN / TH / JA / NE) with the active locale column highlighted — proves Thai and
- * other scripts render in IBM Plex Sans Thai.
+ * other scripts render in Noto Sans Thai.
  */
 export function FxLocalizationGallery({ entries = DEFAULT_ENTRIES, locale = 'en', onLocaleChange, style = {}, ...rest }) {
   const [active, setActive] = React.useState(locale);

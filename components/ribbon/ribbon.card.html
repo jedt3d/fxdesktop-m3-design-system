@@ -1,4 +1,4 @@
-<!-- @dsCard group="Components" viewport="700x200" name="Ribbon toolbar" subtitle="Explorer-style command ribbon" -->
+<!-- @dsCard group="Components" viewport="700x230" name="Ribbon toolbar" subtitle="12 item types · contextual tabs · keytips · split/dropdown menus" -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,9 +7,11 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
 <style>
   body { margin:0; padding:18px; background:var(--md-sys-color-surface); font-family:var(--fx-font-ui); color:var(--md-sys-color-on-surface); }
-  .row { display:flex; gap:20px; flex-wrap:wrap; align-items:flex-start; margin-bottom:16px; }
-  .stack { display:flex; flex-direction:column; gap:8px; }
-  .lbl { font-size:10px; text-transform:uppercase; letter-spacing:.4px; color:var(--md-sys-color-on-surface-variant); margin-bottom:2px; }
+  .lbl { font-size:10px; text-transform:uppercase; letter-spacing:.4px; color:var(--md-sys-color-on-surface-variant); }
+  .bar { display:flex; align-items:center; gap:12px; margin-bottom:10px; }
+  .toggle { display:inline-flex; align-items:center; gap:6px; font-size:12px; cursor:pointer; user-select:none; }
+  .hint { font-size:11px; color:var(--md-sys-color-on-surface-variant); margin-top:10px; }
+  .hint b { color:var(--md-sys-color-primary); font-weight:600; }
 </style>
 </head>
 <body>
@@ -21,8 +23,21 @@
 <script type="text/babel">
 const { FxRibbonToolbar } = window.FxDesktopDS_cede2f;
 function Demo(){
-  return (<div><span className="lbl">FxRibbonToolbar · Explorer sample — click tabs</span>
-    <div style={{marginTop:8}}><FxRibbonToolbar /></div></div>);
+  const [tab, setTab] = React.useState(2);
+  const [keys, setKeys] = React.useState(false);
+  return (
+    <div>
+      <div className="bar">
+        <span className="lbl">FxRibbonToolbar</span>
+        <label className="toggle"><input type="checkbox" checked={keys} onChange={e=>setKeys(e.target.checked)} /> Show keytips</label>
+        <span className="lbl" style={{marginLeft:'auto'}}>View tab shows checkbox · toggle · gallery · separator</span>
+      </div>
+      <FxRibbonToolbar activeTabIndex={tab} showKeyTips={keys} onTabChange={setTab} onEvent={()=>{}} />
+      <div className="hint">
+        All <b>12 item types</b>: large · medium · small · <b>dropdown</b> · <b>split</b> · medium dropdown/split · <b>gallery</b> · <b>toggle</b> · <b>checkbox</b> · separator · column-break. The <b>Picture Tools</b> tab is <b>contextual</b> (amber accent). Toggle keytips to see keyboard hints.
+      </div>
+    </div>
+  );
 }
 ReactDOM.createRoot(document.getElementById('root')).render(<Demo/>);
 </script>

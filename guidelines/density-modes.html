@@ -1,0 +1,33 @@
+<!-- @dsCard group="Spacing" viewport="700x220" name="Density modes — desktop vs mobile" subtitle="data-density compact (28/34/42) vs comfortable (40/48/56) on the same tokens" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; padding: 16px; background: var(--md-sys-color-surface); color: var(--md-sys-color-on-surface); font-family: var(--fx-font-ui); }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .col { border: var(--fx-border); border-radius: var(--fx-radius-card); padding: 14px; }
+  .hd { font-size: 10.5px; font-weight: 600; text-transform: uppercase; letter-spacing: .4px; color: var(--md-sys-color-on-surface-variant); margin-bottom: 10px; }
+  .ctl { display: flex; align-items: center; justify-content: center; height: var(--fx-control-h); padding: 0 var(--fx-pad-control-x); border: var(--fx-border-strong); border-radius: var(--fx-radius-control); background: var(--fx-control-bg); font-size: 13px; margin-bottom: 8px; }
+  .row { display: flex; align-items: center; padding: 0 10px; height: var(--fx-row-h); background: var(--fx-grid-header-bg); border-radius: 3px; font-size: 12px; }
+  .n { font-family: var(--fx-font-mono); font-size: 10px; color: var(--md-sys-color-on-surface-variant); margin-top: 6px; }
+</style>
+</head>
+<body>
+  <div class="grid">
+    <div class="col" data-density="compact">
+      <div class="hd">compact · desktop (mouse + keyboard)</div>
+      <div class="ctl">Regular control</div>
+      <div class="row">Table row</div>
+      <div class="n">control 34 · row 30 · radius 4 · hit-floor 24</div>
+    </div>
+    <div class="col" data-density="comfortable">
+      <div class="hd">comfortable · mobile Material 3 (touch)</div>
+      <div class="ctl">Regular control</div>
+      <div class="row">List row</div>
+      <div class="n">control 48 · row 48 · radius 8 · hit-floor 48</div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,4 +1,4 @@
-/* @ds-bundle: {"format":4,"namespace":"FxDesktopDS_cede2f","components":[{"name":"FxColorPicker","sourcePath":"components/choice/FxColorPicker.jsx"},{"name":"FxComboBox","sourcePath":"components/choice/FxComboBox.jsx"},{"name":"FxLookupComboBox","sourcePath":"components/choice/FxLookupComboBox.jsx"},{"name":"FxPopupMenu","sourcePath":"components/choice/FxPopupMenu.jsx"},{"name":"FxRadioButton","sourcePath":"components/choice/FxRadioButton.jsx"},{"name":"FxRadioGroup","sourcePath":"components/choice/FxRadioGroup.jsx"},{"name":"FxSlider","sourcePath":"components/choice/FxSlider.jsx"},{"name":"FxGroupBox","sourcePath":"components/containers/FxGroupBox.jsx"},{"name":"FxSeparator","sourcePath":"components/containers/FxSeparator.jsx"},{"name":"FxIcon","sourcePath":"components/core/FxIcon.jsx"},{"name":"FxGrid","sourcePath":"components/data/FxGrid.jsx"},{"name":"FxListBox","sourcePath":"components/data/FxListBox.jsx"},{"name":"FxDateTimePicker","sourcePath":"components/datetime/FxDateTimePicker.jsx"},{"name":"FxProgressBar","sourcePath":"components/feedback/FxProgressBar.jsx"},{"name":"FxProgressWheel","sourcePath":"components/feedback/FxProgressWheel.jsx"},{"name":"FxButton","sourcePath":"components/forms/FxButton.jsx"},{"name":"FxCheckBox","sourcePath":"components/forms/FxCheckBox.jsx"},{"name":"FxLabel","sourcePath":"components/forms/FxLabel.jsx"},{"name":"FxStyledLabel","sourcePath":"components/forms/FxStyledLabel.jsx"},{"name":"FxTextArea","sourcePath":"components/forms/FxTextArea.jsx"},{"name":"FxTextField","sourcePath":"components/forms/FxTextField.jsx"},{"name":"FxLocalizationGallery","sourcePath":"components/l10n/FxLocalizationGallery.jsx"},{"name":"FxFlexLayout","sourcePath":"components/layout/FxFlexLayout.jsx"},{"name":"FxFlexItem","sourcePath":"components/layout/FxFlexLayout.jsx"},{"name":"FxGridLayout","sourcePath":"components/layout/FxGridLayout.jsx"},{"name":"FxGridItem","sourcePath":"components/layout/FxGridLayout.jsx"},{"name":"FxCardContainer","sourcePath":"components/navigation/FxCardContainer.jsx"},{"name":"FxDisclosureTriangle","sourcePath":"components/navigation/FxDisclosureTriangle.jsx"},{"name":"FxPagePanel","sourcePath":"components/navigation/FxPagePanel.jsx"},{"name":"FxSegmentedButton","sourcePath":"components/navigation/FxSegmentedButton.jsx"},{"name":"FxTabPanel","sourcePath":"components/navigation/FxTabPanel.jsx"},{"name":"FxRibbonDesigner","sourcePath":"components/ribbon/FxRibbonDesigner.jsx"},{"name":"FxRibbonIconView","sourcePath":"components/ribbon/FxRibbonIconView.jsx"},{"name":"FxRibbonToolbar","sourcePath":"components/ribbon/FxRibbonToolbar.jsx"},{"name":"RIBBON_ICONS","sourcePath":"components/ribbon/samples.js"}],"sourceHashes":{"components/choice/FxColorPicker.jsx":"54ba6b25df6a","components/choice/FxComboBox.jsx":"101363bed497","components/choice/FxLookupComboBox.jsx":"d418d7c0a98d","components/choice/FxPopupMenu.jsx":"2ec25b7522b9","components/choice/FxRadioButton.jsx":"2d8740042c92","components/choice/FxRadioGroup.jsx":"267152f26c1c","components/choice/FxSlider.jsx":"5b5fe4ede367","components/containers/FxGroupBox.jsx":"c2a98ec93433","components/containers/FxSeparator.jsx":"20206fc2b5e5","components/core/FxIcon.jsx":"7f667ac29d86","components/data/FxGrid.jsx":"e6aba20435de","components/data/FxListBox.jsx":"3f4632ad0122","components/datetime/FxDateTimePicker.jsx":"5b77df834249","components/feedback/FxProgressBar.jsx":"dffdad1c1691","components/feedback/FxProgressWheel.jsx":"b1426f7b7f89","components/forms/FxButton.jsx":"6e04f7ff804e","components/forms/FxCheckBox.jsx":"561dae79d8d2","components/forms/FxLabel.jsx":"fbbb946f2684","components/forms/FxStyledLabel.jsx":"e7d0cf047889","components/forms/FxTextArea.jsx":"f180e19a4b2e","components/forms/FxTextField.jsx":"8574bbf4fe18","components/l10n/FxLocalizationGallery.jsx":"c4286a7346a0","components/layout/FxFlexLayout.jsx":"cfdda5605c14","components/layout/FxGridLayout.jsx":"94232d7d5b12","components/navigation/FxCardContainer.jsx":"35a51c90434c","components/navigation/FxDisclosureTriangle.jsx":"00ad97c84de3","components/navigation/FxPagePanel.jsx":"b2ac35efa4e6","components/navigation/FxSegmentedButton.jsx":"c7d8254af211","components/navigation/FxTabPanel.jsx":"8c7a27deb12e","components/ribbon/FxRibbonDesigner.jsx":"fcb78d2cec43","components/ribbon/FxRibbonIconView.jsx":"9ccff0260626","components/ribbon/FxRibbonToolbar.jsx":"6a79fa393242","components/ribbon/samples.js":"57b40b1daeef","ui_kits/component_harness/harness.jsx":"7132e857925e"},"inlinedExternals":[],"unexposedExports":[{"name":"explorerRibbon","sourcePath":"components/ribbon/samples.js"}]} */
+/* @ds-bundle: {"format":4,"namespace":"FxDesktopDS_cede2f","components":[{"name":"FxColorPicker","sourcePath":"components/choice/FxColorPicker.jsx"},{"name":"FxComboBox","sourcePath":"components/choice/FxComboBox.jsx"},{"name":"FxLookupComboBox","sourcePath":"components/choice/FxLookupComboBox.jsx"},{"name":"FxPopupMenu","sourcePath":"components/choice/FxPopupMenu.jsx"},{"name":"FxRadioButton","sourcePath":"components/choice/FxRadioButton.jsx"},{"name":"FxRadioGroup","sourcePath":"components/choice/FxRadioGroup.jsx"},{"name":"FxSlider","sourcePath":"components/choice/FxSlider.jsx"},{"name":"FxGroupBox","sourcePath":"components/containers/FxGroupBox.jsx"},{"name":"FxSeparator","sourcePath":"components/containers/FxSeparator.jsx"},{"name":"FxIcon","sourcePath":"components/core/FxIcon.jsx"},{"name":"FxGrid","sourcePath":"components/data/FxGrid.jsx"},{"name":"FxListBox","sourcePath":"components/data/FxListBox.jsx"},{"name":"FxDateTimePicker","sourcePath":"components/datetime/FxDateTimePicker.jsx"},{"name":"FxProgressBar","sourcePath":"components/feedback/FxProgressBar.jsx"},{"name":"FxProgressWheel","sourcePath":"components/feedback/FxProgressWheel.jsx"},{"name":"FxButton","sourcePath":"components/forms/FxButton.jsx"},{"name":"FxCheckBox","sourcePath":"components/forms/FxCheckBox.jsx"},{"name":"FxLabel","sourcePath":"components/forms/FxLabel.jsx"},{"name":"FxStyledLabel","sourcePath":"components/forms/FxStyledLabel.jsx"},{"name":"FxTextArea","sourcePath":"components/forms/FxTextArea.jsx"},{"name":"FxTextField","sourcePath":"components/forms/FxTextField.jsx"},{"name":"FxLocalizationGallery","sourcePath":"components/l10n/FxLocalizationGallery.jsx"},{"name":"FxFlexLayout","sourcePath":"components/layout/FxFlexLayout.jsx"},{"name":"FxFlexItem","sourcePath":"components/layout/FxFlexLayout.jsx"},{"name":"FxGridLayout","sourcePath":"components/layout/FxGridLayout.jsx"},{"name":"FxGridItem","sourcePath":"components/layout/FxGridLayout.jsx"},{"name":"FxCardContainer","sourcePath":"components/navigation/FxCardContainer.jsx"},{"name":"FxDisclosureTriangle","sourcePath":"components/navigation/FxDisclosureTriangle.jsx"},{"name":"FxPagePanel","sourcePath":"components/navigation/FxPagePanel.jsx"},{"name":"FxSegmentedButton","sourcePath":"components/navigation/FxSegmentedButton.jsx"},{"name":"FxTabPanel","sourcePath":"components/navigation/FxTabPanel.jsx"},{"name":"FxRibbonDesigner","sourcePath":"components/ribbon/FxRibbonDesigner.jsx"},{"name":"FxRibbonIconView","sourcePath":"components/ribbon/FxRibbonIconView.jsx"},{"name":"FxRibbonToolbar","sourcePath":"components/ribbon/FxRibbonToolbar.jsx"},{"name":"RIBBON_ICONS","sourcePath":"components/ribbon/samples.js"}],"sourceHashes":{"components/choice/FxColorPicker.jsx":"5bf9b8962e46","components/choice/FxComboBox.jsx":"101363bed497","components/choice/FxLookupComboBox.jsx":"d418d7c0a98d","components/choice/FxPopupMenu.jsx":"2ec25b7522b9","components/choice/FxRadioButton.jsx":"2d8740042c92","components/choice/FxRadioGroup.jsx":"267152f26c1c","components/choice/FxSlider.jsx":"9993af716c8c","components/containers/FxGroupBox.jsx":"c2a98ec93433","components/containers/FxSeparator.jsx":"20206fc2b5e5","components/core/FxIcon.jsx":"7f667ac29d86","components/data/FxGrid.jsx":"e6aba20435de","components/data/FxListBox.jsx":"056c2331adba","components/datetime/FxDateTimePicker.jsx":"5b77df834249","components/feedback/FxProgressBar.jsx":"dffdad1c1691","components/feedback/FxProgressWheel.jsx":"b1426f7b7f89","components/forms/FxButton.jsx":"6e04f7ff804e","components/forms/FxCheckBox.jsx":"561dae79d8d2","components/forms/FxLabel.jsx":"fbbb946f2684","components/forms/FxStyledLabel.jsx":"e7d0cf047889","components/forms/FxTextArea.jsx":"f180e19a4b2e","components/forms/FxTextField.jsx":"8574bbf4fe18","components/l10n/FxLocalizationGallery.jsx":"966411b58f9f","components/layout/FxFlexLayout.jsx":"cfdda5605c14","components/layout/FxGridLayout.jsx":"94232d7d5b12","components/navigation/FxCardContainer.jsx":"35a51c90434c","components/navigation/FxDisclosureTriangle.jsx":"00ad97c84de3","components/navigation/FxPagePanel.jsx":"b2ac35efa4e6","components/navigation/FxSegmentedButton.jsx":"c7d8254af211","components/navigation/FxTabPanel.jsx":"8c7a27deb12e","components/ribbon/FxRibbonDesigner.jsx":"fcb78d2cec43","components/ribbon/FxRibbonIconView.jsx":"9ccff0260626","components/ribbon/FxRibbonToolbar.jsx":"1a847eb784ed","components/ribbon/samples.js":"652a9ecff4fc","ui_kits/component_harness/harness.jsx":"7132e857925e"},"inlinedExternals":[],"unexposedExports":[{"name":"explorerRibbon","sourcePath":"components/ribbon/samples.js"}]} */
 
 (() => {
 
@@ -108,12 +108,17 @@ Object.assign(__ds_scope, { FxRadioGroup });
 // components/choice/FxSlider.jsx
 try { (() => {
 function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
+// build: phase5-range
+
 /**
- * FxSlider — numeric range input comparable to Xojo DesktopSlider.
- * Continuous or discrete (divisions). Optional trailing value label.
+ * FxSlider — numeric range input (Xojo DesktopSlider). Single value, or a
+ * two-thumb RANGE via the `range`/`rangeValue` props. Continuous or discrete
+ * (divisions/step), optional trailing value label, onChangeStart/onChangeEnd.
  */
 function FxSlider({
   value = 0,
+  range = false,
+  rangeValue = [20, 60],
   min = 0,
   max = 100,
   divisions,
@@ -121,15 +126,100 @@ function FxSlider({
   enabled = true,
   valueLabel,
   onChange,
+  onChangeStart,
   onChangeEnd,
+  onRangeChange,
   style = {},
   ...rest
 }) {
   const [val, setVal] = React.useState(value);
+  const [rng, setRng] = React.useState(rangeValue);
   React.useEffect(() => setVal(value), [value]);
+  React.useEffect(() => setRng(rangeValue), [rangeValue[0], rangeValue[1]]);
   const disabled = !enabled;
   const resolvedStep = step != null ? step : divisions ? (max - min) / divisions : 'any';
-  return /*#__PURE__*/React.createElement("div", {
+  const pctOf = v => (v - min) / (max - min) * 100;
+  if (range) {
+    const [lo, hi] = rng;
+    const setLo = v => {
+      const nv = Math.min(Number(v), hi);
+      const nr = [nv, hi];
+      setRng(nr);
+      onRangeChange && onRangeChange(nr);
+    };
+    const setHi = v => {
+      const nv = Math.max(Number(v), lo);
+      const nr = [lo, nv];
+      setRng(nr);
+      onRangeChange && onRangeChange(nr);
+    };
+    return /*#__PURE__*/React.createElement("div", {
+      style: {
+        display: 'flex',
+        alignItems: 'center',
+        gap: 10,
+        fontFamily: 'var(--md-sys-typescale-font-plain)',
+        ...style
+      }
+    }, /*#__PURE__*/React.createElement("style", null, `.fx-range::-webkit-slider-thumb{pointer-events:auto;-webkit-appearance:none;appearance:none;width:16px;height:16px;border-radius:50%;background:var(--md-sys-color-primary);cursor:pointer;border:2px solid var(--md-sys-color-surface-container-lowest)}.fx-range::-moz-range-thumb{pointer-events:auto;width:14px;height:14px;border-radius:50%;background:var(--md-sys-color-primary);cursor:pointer;border:2px solid var(--md-sys-color-surface-container-lowest)}.fx-range::-webkit-slider-runnable-track{background:transparent}.fx-range::-moz-range-track{background:transparent}`), /*#__PURE__*/React.createElement("div", {
+      style: {
+        position: 'relative',
+        flex: 1,
+        height: 20
+      }
+    }, /*#__PURE__*/React.createElement("div", {
+      style: {
+        position: 'absolute',
+        top: 8,
+        left: 0,
+        right: 0,
+        height: 4,
+        borderRadius: 2,
+        background: 'var(--md-sys-color-surface-container-highest)'
+      }
+    }), /*#__PURE__*/React.createElement("div", {
+      style: {
+        position: 'absolute',
+        top: 8,
+        height: 4,
+        borderRadius: 2,
+        left: pctOf(lo) + '%',
+        width: pctOf(hi) - pctOf(lo) + '%',
+        background: disabled ? 'var(--fx-control-disabled-fg)' : 'var(--md-sys-color-primary)'
+      }
+    }), /*#__PURE__*/React.createElement("input", {
+      type: "range",
+      className: "fx-range",
+      min: min,
+      max: max,
+      step: resolvedStep,
+      value: lo,
+      disabled: disabled,
+      onChange: e => setLo(e.target.value),
+      onMouseUp: e => onChangeEnd && onChangeEnd([Number(e.target.value), hi]),
+      style: rangeInput
+    }), /*#__PURE__*/React.createElement("input", {
+      type: "range",
+      className: "fx-range",
+      min: min,
+      max: max,
+      step: resolvedStep,
+      value: hi,
+      disabled: disabled,
+      onChange: e => setHi(e.target.value),
+      onMouseUp: e => onChangeEnd && onChangeEnd([lo, Number(e.target.value)]),
+      style: rangeInput
+    })), /*#__PURE__*/React.createElement("span", {
+      style: {
+        minWidth: 62,
+        textAlign: 'right',
+        fontSize: 'var(--md-sys-typescale-body-small-size)',
+        fontFamily: 'var(--fx-font-mono)',
+        color: 'var(--md-sys-color-on-surface-variant)'
+      }
+    }, valueLabel != null ? valueLabel : `${lo}–${hi}`));
+  }
+  return /*#__PURE__*/React.createElement("div", _extends({
     style: {
       display: 'flex',
       alignItems: 'center',
@@ -137,13 +227,14 @@ function FxSlider({
       fontFamily: 'var(--md-sys-typescale-font-plain)',
       ...style
     }
-  }, /*#__PURE__*/React.createElement("input", _extends({
+  }, rest), /*#__PURE__*/React.createElement("input", {
     type: "range",
     min: min,
     max: max,
     step: resolvedStep,
     value: val,
     disabled: disabled,
+    onMouseDown: () => onChangeStart && onChangeStart(val),
     onChange: e => {
       const v = Number(e.target.value);
       setVal(v);
@@ -157,7 +248,7 @@ function FxSlider({
       cursor: disabled ? 'default' : 'pointer',
       accentColor: disabled ? 'var(--fx-control-disabled-fg)' : 'var(--md-sys-color-primary)'
     }
-  }, rest)), valueLabel != null && /*#__PURE__*/React.createElement("span", {
+  }), valueLabel != null && /*#__PURE__*/React.createElement("span", {
     style: {
       minWidth: 40,
       textAlign: 'right',
@@ -167,6 +258,19 @@ function FxSlider({
     }
   }, valueLabel));
 }
+const rangeInput = {
+  position: 'absolute',
+  top: 0,
+  left: 0,
+  width: '100%',
+  height: 20,
+  margin: 0,
+  background: 'transparent',
+  pointerEvents: 'none',
+  accentColor: 'var(--md-sys-color-primary)',
+  WebkitAppearance: 'none',
+  appearance: 'none'
+};
 Object.assign(__ds_scope, { FxSlider });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/choice/FxSlider.jsx", error: String((e && e.message) || e) }); }
 
@@ -289,43 +393,173 @@ Object.assign(__ds_scope, { FxIcon });
 // components/choice/FxColorPicker.jsx
 try { (() => {
 function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
+// build: phase5-hsv
+
 const PALETTE = ['#000000', '#4b5563', '#ffffff', '#ef4444', '#f97316', '#eab308', '#22c55e', '#06b6d4', '#3b82f6', '#8b5cf6', '#ec4899', '#a855f7'];
 
+/* ---- HSV / hex helpers ---- */
+function hsvToRgb(h, s, v) {
+  h = (h % 360 + 360) % 360;
+  s = Math.max(0, Math.min(1, s));
+  v = Math.max(0, Math.min(1, v));
+  const c = v * s,
+    x = c * (1 - Math.abs(h / 60 % 2 - 1)),
+    m = v - c;
+  let r = 0,
+    g = 0,
+    b = 0;
+  if (h < 60) [r, g, b] = [c, x, 0];else if (h < 120) [r, g, b] = [x, c, 0];else if (h < 180) [r, g, b] = [0, c, x];else if (h < 240) [r, g, b] = [0, x, c];else if (h < 300) [r, g, b] = [x, 0, c];else [r, g, b] = [c, 0, x];
+  return {
+    r: Math.round((r + m) * 255),
+    g: Math.round((g + m) * 255),
+    b: Math.round((b + m) * 255)
+  };
+}
+function rgbToHsv(r, g, b) {
+  r /= 255;
+  g /= 255;
+  b /= 255;
+  const max = Math.max(r, g, b),
+    min = Math.min(r, g, b),
+    d = max - min;
+  let h = 0;
+  if (d) {
+    if (max === r) h = (g - b) / d % 6;else if (max === g) h = (b - r) / d + 2;else h = (r - g) / d + 4;
+    h *= 60;
+    if (h < 0) h += 360;
+  }
+  return {
+    h,
+    s: max ? d / max : 0,
+    v: max
+  };
+}
+const toHex = n => n.toString(16).padStart(2, '0');
+const rgbHex = ({
+  r,
+  g,
+  b
+}) => `#${toHex(r)}${toHex(g)}${toHex(b)}`.toUpperCase();
+function parseHex(s) {
+  const m = /^#?([0-9a-f]{6})$/i.exec(s.trim());
+  if (!m) return null;
+  const n = parseInt(m[1], 16);
+  return {
+    r: n >> 16 & 255,
+    g: n >> 8 & 255,
+    b: n & 255
+  };
+}
+function ColorSlider({
+  label,
+  value,
+  min,
+  max,
+  onChange,
+  gradient
+}) {
+  const pct = max === 1 ? Math.round(value * 100) : Math.round(value);
+  return /*#__PURE__*/React.createElement("div", {
+    style: {
+      display: 'flex',
+      alignItems: 'center',
+      gap: 8,
+      marginBottom: 8
+    }
+  }, /*#__PURE__*/React.createElement("span", {
+    style: {
+      width: 74,
+      fontSize: 12,
+      color: 'var(--md-sys-color-on-surface-variant)'
+    }
+  }, label), /*#__PURE__*/React.createElement("input", {
+    type: "range",
+    min: min,
+    max: max,
+    step: max === 1 ? 0.01 : 1,
+    value: value,
+    onChange: e => onChange(Number(e.target.value)),
+    style: {
+      flex: 1,
+      accentColor: 'var(--md-sys-color-primary)',
+      background: gradient,
+      height: 4,
+      borderRadius: 2
+    }
+  }), /*#__PURE__*/React.createElement("span", {
+    style: {
+      width: 34,
+      textAlign: 'right',
+      fontFamily: 'var(--fx-font-mono)',
+      fontSize: 11,
+      color: 'var(--md-sys-color-on-surface-variant)'
+    }
+  }, pct));
+}
+
 /**
- * FxColorPicker — nullable color selector comparable to Xojo DesktopColorPicker.
- * Compact swatch button; opens a palette popover with an explicit No-color action.
+ * FxColorPicker — nullable color selector (Xojo DesktopColorPicker). Compact swatch
+ * button opens a full dialog: palette + Hue/Saturation/Value sliders + validated
+ * RGB hex input + preview + No color / Cancel / Apply.
  */
 function FxColorPicker({
   label,
   value = null,
   enabled = true,
   onChange,
+  onCommit,
   style = {},
   ...rest
 }) {
   const [open, setOpen] = React.useState(false);
-  const ref = React.useRef(null);
+  const [hsv, setHsv] = React.useState({
+    h: 217,
+    s: 0.84,
+    v: 0.92
+  });
+  const [hex, setHex] = React.useState(value || '#3B82F6');
+  const [hexErr, setHexErr] = React.useState(false);
   const disabled = !enabled;
-  React.useEffect(() => {
-    const h = e => {
-      if (ref.current && !ref.current.contains(e.target)) setOpen(false);
-    };
-    document.addEventListener('mousedown', h);
-    return () => document.removeEventListener('mousedown', h);
-  }, []);
-  const hex = value ? value.toUpperCase() : 'No color';
-  return /*#__PURE__*/React.createElement("div", {
-    ref: ref,
+  const openDialog = () => {
+    const rgb = parseHex(value || '#3B82F6');
+    if (rgb) {
+      setHsv(rgbToHsv(rgb.r, rgb.g, rgb.b));
+      setHex(rgbHex(rgb));
+    }
+    setHexErr(false);
+    setOpen(true);
+  };
+  const cur = rgbHex(hsvToRgb(hsv.h, hsv.s, hsv.v));
+  const setFromHsv = next => {
+    setHsv(next);
+    setHex(rgbHex(hsvToRgb(next.h, next.s, next.v)));
+    setHexErr(false);
+  };
+  const setFromHex = s => {
+    setHex(s);
+    const rgb = parseHex(s);
+    if (rgb) {
+      setHsv(rgbToHsv(rgb.r, rgb.g, rgb.b));
+      setHexErr(false);
+    } else setHexErr(true);
+  };
+  const apply = c => {
+    onChange && onChange(c);
+    if (c !== value) onCommit && onCommit(c);
+    setOpen(false);
+  };
+  const swHex = value ? value.toUpperCase() : 'No color';
+  return /*#__PURE__*/React.createElement("div", _extends({
     style: {
       position: 'relative',
       display: 'inline-block',
       fontFamily: 'var(--md-sys-typescale-font-plain)',
       ...style
     }
-  }, /*#__PURE__*/React.createElement("button", _extends({
+  }, rest), /*#__PURE__*/React.createElement("button", {
     type: "button",
     disabled: disabled,
-    onClick: () => setOpen(o => !o),
+    onClick: openDialog,
     style: {
       display: 'inline-flex',
       alignItems: 'center',
@@ -341,12 +575,11 @@ function FxColorPicker({
       color: disabled ? 'var(--fx-control-disabled-fg)' : 'var(--md-sys-color-on-surface)',
       outline: 'none'
     }
-  }, rest), /*#__PURE__*/React.createElement("span", {
+  }, /*#__PURE__*/React.createElement("span", {
     style: {
       width: 16,
       height: 16,
       borderRadius: 'var(--fx-radius-swatch)',
-      flex: '0 0 auto',
       border: '1px solid var(--md-sys-color-outline)',
       background: value || 'transparent',
       display: 'flex',
@@ -361,71 +594,183 @@ function FxColorPicker({
     style: {
       fontFamily: 'var(--fx-font-mono)'
     }
-  }, hex))), open && /*#__PURE__*/React.createElement("div", {
+  }, swHex))), open && /*#__PURE__*/React.createElement("div", {
+    onClick: () => setOpen(false),
     style: {
-      position: 'absolute',
-      zIndex: 40,
-      top: 'calc(var(--fx-control-h) + 4px)',
-      left: 0,
+      position: 'fixed',
+      inset: 0,
+      background: 'color-mix(in srgb, var(--md-sys-color-scrim) 32%, transparent)',
+      zIndex: 100,
+      display: 'flex',
+      alignItems: 'center',
+      justifyContent: 'center'
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    onClick: e => e.stopPropagation(),
+    style: {
+      width: 380,
       background: 'var(--md-sys-color-surface-container-lowest)',
-      border: 'var(--fx-border)',
-      borderRadius: 'var(--fx-radius-menu)',
-      boxShadow: 'var(--fx-shadow-popover)',
-      padding: 10,
-      width: 200
+      borderRadius: 'var(--fx-radius-card)',
+      boxShadow: 'var(--fx-shadow-dialog)',
+      padding: 18,
+      border: 'var(--fx-border)'
     }
   }, /*#__PURE__*/React.createElement("div", {
     style: {
-      display: 'grid',
-      gridTemplateColumns: 'repeat(6, 1fr)',
-      gap: 8
+      fontSize: 16,
+      fontWeight: 600,
+      marginBottom: 14
     }
-  }, PALETTE.map(c => {
-    const sel = value && value.toLowerCase() === c.toLowerCase();
-    return /*#__PURE__*/React.createElement("button", {
-      key: c,
-      type: "button",
-      title: c.toUpperCase(),
-      onClick: () => {
-        onChange && onChange(c);
-        setOpen(false);
-      },
-      style: {
-        width: 24,
-        height: 24,
-        padding: 0,
-        borderRadius: 4,
-        cursor: 'pointer',
-        background: c,
-        border: sel ? '2px solid var(--md-sys-color-primary)' : '1px solid var(--md-sys-color-outline)'
-      }
-    });
-  })), /*#__PURE__*/React.createElement("button", {
+  }, label), /*#__PURE__*/React.createElement("div", {
+    style: {
+      display: 'flex',
+      flexWrap: 'wrap',
+      gap: 8,
+      marginBottom: 14
+    }
+  }, PALETTE.map(c => /*#__PURE__*/React.createElement("button", {
+    key: c,
     type: "button",
+    title: c.toUpperCase(),
     onClick: () => {
-      onChange && onChange(null);
-      setOpen(false);
+      const rgb = parseHex(c);
+      setHsv(rgbToHsv(rgb.r, rgb.g, rgb.b));
+      setHex(c.toUpperCase());
+      setHexErr(false);
     },
     style: {
-      marginTop: 10,
-      width: '100%',
-      display: 'flex',
-      alignItems: 'center',
-      gap: 6,
-      justifyContent: 'center',
-      height: 28,
+      width: 26,
+      height: 26,
+      padding: 0,
       borderRadius: 4,
       cursor: 'pointer',
-      border: 'var(--fx-border)',
-      background: 'var(--fx-control-bg)',
-      font: 'inherit',
-      fontSize: 12,
-      color: 'var(--md-sys-color-on-surface-variant)'
+      background: c,
+      border: cur.toLowerCase() === c.toLowerCase() ? '2px solid var(--md-sys-color-primary)' : '1px solid var(--md-sys-color-outline)'
     }
-  }, /*#__PURE__*/React.createElement(__ds_scope.FxIcon, {
-    name: "format_color_reset",
-    size: 16
-  }), " No color")));
+  }))), /*#__PURE__*/React.createElement("div", {
+    style: {
+      display: 'flex',
+      alignItems: 'center',
+      gap: 10,
+      marginBottom: 14
+    }
+  }, /*#__PURE__*/React.createElement("span", {
+    style: {
+      width: 40,
+      height: 40,
+      borderRadius: 6,
+      border: 'var(--fx-border)',
+      background: cur
+    }
+  }), /*#__PURE__*/React.createElement("span", {
+    style: {
+      fontFamily: 'var(--fx-font-mono)',
+      fontSize: 13
+    }
+  }, "Preview: ", cur)), /*#__PURE__*/React.createElement(ColorSlider, {
+    label: "Hue",
+    value: hsv.h,
+    min: 0,
+    max: 360,
+    onChange: h => setFromHsv({
+      ...hsv,
+      h
+    }),
+    gradient: "linear-gradient(90deg,red,#ff0,#0f0,#0ff,#00f,#f0f,red)"
+  }), /*#__PURE__*/React.createElement(ColorSlider, {
+    label: "Saturation",
+    value: hsv.s,
+    min: 0,
+    max: 1,
+    onChange: s => setFromHsv({
+      ...hsv,
+      s
+    })
+  }), /*#__PURE__*/React.createElement(ColorSlider, {
+    label: "Value",
+    value: hsv.v,
+    min: 0,
+    max: 1,
+    onChange: v => setFromHsv({
+      ...hsv,
+      v
+    })
+  }), /*#__PURE__*/React.createElement("div", {
+    style: {
+      marginTop: 6
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    style: {
+      fontSize: 10.5,
+      textTransform: 'uppercase',
+      letterSpacing: '.4px',
+      color: 'var(--md-sys-color-on-surface-variant)',
+      marginBottom: 3
+    }
+  }, "RGB #RRGGBB"), /*#__PURE__*/React.createElement("input", {
+    value: hex,
+    onChange: e => setFromHex(e.target.value),
+    style: {
+      width: 130,
+      height: 30,
+      padding: '0 8px',
+      fontFamily: 'var(--fx-font-mono)',
+      fontSize: 13,
+      borderRadius: 'var(--fx-radius-control)',
+      border: `1px solid ${hexErr ? 'var(--md-sys-color-error)' : 'var(--md-sys-color-outline)'}`,
+      background: 'var(--fx-control-bg)',
+      color: 'var(--md-sys-color-on-surface)',
+      outline: 'none'
+    }
+  }), hexErr && /*#__PURE__*/React.createElement("span", {
+    style: {
+      fontSize: 11,
+      color: 'var(--md-sys-color-error)',
+      marginLeft: 8
+    }
+  }, "Enter a color as #RRGGBB.")), /*#__PURE__*/React.createElement("div", {
+    style: {
+      display: 'flex',
+      justifyContent: 'flex-end',
+      gap: 8,
+      marginTop: 18
+    }
+  }, /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => apply(null),
+    style: btn('text')
+  }, "No color"), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => setOpen(false),
+    style: btn('text')
+  }, "Cancel"), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    disabled: hexErr,
+    onClick: () => apply(cur),
+    style: btn('filled')
+  }, "Apply")))));
+}
+function btn(kind) {
+  const base = {
+    height: 32,
+    padding: '0 14px',
+    borderRadius: 'var(--fx-radius-control)',
+    font: 'inherit',
+    fontSize: 13,
+    fontWeight: 500,
+    cursor: 'pointer',
+    border: '1px solid transparent'
+  };
+  if (kind === 'filled') return {
+    ...base,
+    background: 'var(--md-sys-color-primary)',
+    color: 'var(--md-sys-color-on-primary)'
+  };
+  return {
+    ...base,
+    background: 'transparent',
+    color: 'var(--md-sys-color-primary)'
+  };
 }
 Object.assign(__ds_scope, { FxColorPicker });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/choice/FxColorPicker.jsx", error: String((e && e.message) || e) }); }
@@ -1115,67 +1460,411 @@ Object.assign(__ds_scope, { FxGrid });
 // components/data/FxListBox.jsx
 try { (() => {
 function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
+/* ---------- helpers ---------- */
+
+// Inline styled text: <b>/<i>/<u> tags AND markdown **bold** *italic* ~underline~
+function renderStyled(text) {
+  if (text == null) return '';
+  const s = String(text);
+  if (!/[<*~]/.test(s)) return s;
+  const out = [];
+  let i = 0,
+    b = false,
+    it = false,
+    u = false,
+    buf = '';
+  const flush = () => {
+    if (!buf) return;
+    out.push(/*#__PURE__*/React.createElement("span", {
+      key: out.length,
+      style: {
+        fontWeight: b ? 600 : undefined,
+        fontStyle: it ? 'italic' : undefined,
+        textDecoration: u ? 'underline' : undefined
+      }
+    }, buf));
+    buf = '';
+  };
+  const starts = t => s.startsWith(t, i);
+  while (i < s.length) {
+    if (starts('<b>')) {
+      flush();
+      b = true;
+      i += 3;
+    } else if (starts('</b>')) {
+      flush();
+      b = false;
+      i += 4;
+    } else if (starts('<i>')) {
+      flush();
+      it = true;
+      i += 3;
+    } else if (starts('</i>')) {
+      flush();
+      it = false;
+      i += 4;
+    } else if (starts('<u>')) {
+      flush();
+      u = true;
+      i += 3;
+    } else if (starts('</u>')) {
+      flush();
+      u = false;
+      i += 4;
+    } else if (starts('**')) {
+      flush();
+      b = !b;
+      i += 2;
+    } else if (starts('~')) {
+      flush();
+      u = !u;
+      i += 1;
+    } else if (s[i] === '*') {
+      flush();
+      it = !it;
+      i += 1;
+    } else {
+      buf += s[i];
+      i += 1;
+    }
+  }
+  flush();
+  return out;
+}
+function parsePercentage(v) {
+  if (v == null) return null;
+  const s = String(v).trim();
+  if (!s.endsWith('%')) return null;
+  const n = parseFloat(s.slice(0, -1));
+  return isNaN(n) ? null : Math.max(0, Math.min(100, n));
+}
+function isImplicitCheckbox(v) {
+  if (typeof v === 'boolean') return true;
+  const s = String(v).trim().toLowerCase();
+  return s === 'true' || s === 'false';
+}
+const truthy = v => v === true || String(v).trim().toLowerCase() === 'true';
+function isNumericColumn(rows, colId) {
+  let has = false;
+  for (const r of rows) {
+    const v = r.cells[colId];
+    if (v == null || v === '' || typeof v === 'boolean') continue;
+    has = true;
+    const clean = String(v).replace(/[%,]/g, '').trim();
+    if (isNaN(Number(clean))) return false;
+  }
+  return has;
+}
+let _canvas;
+function measureText(text, weight) {
+  if (!_canvas) _canvas = document.createElement('canvas');
+  const ctx = _canvas.getContext('2d');
+  ctx.font = `${weight || 400} 13px "Noto Sans Thai","Noto Sans",system-ui,sans-serif`;
+  return ctx.measureText(String(text ?? '')).width;
+}
+
 /**
- * FxListBox — dense, row-oriented record table comparable to Xojo DesktopListBox.
- * columns: [{id, caption, width, align}]. rows: [{id, cells:{colId:val}, enabled}].
- * Row selection (single/multi), sortable headers, alternating rows, keyboard
- * arrow traversal, boolean cells rendered as checkmarks.
+ * FxListBox — dense, row-oriented record table (Xojo DesktopListBox), upgraded to
+ * the FxDesktop line-of-business behavior: sortable headers, single/multi selection,
+ * keyboard traversal, crosshair active-row/column highlight, column resize +
+ * double-click auto-fit (with 50%-cap → auto-wrap), inline cell editing
+ * (text / choice / boolean) with Tab-to-next-cell, TSV copy/paste, validation
+ * errors, conditional cell colors, percentage bars, implicit checkboxes, smart
+ * numeric alignment, styled cell text, and loading/empty/error states.
+ *
+ * Modeled-with-note (Flutter-only in source): app-level semantic undo (here a
+ * local edit history), DB lookup cell editor (here a choice editor), row drag
+ * reorder, input masks.
  */
 function FxListBox({
   columns = [],
   rows = [],
   selectedIds = [],
   selectionMode = 'single',
-  height = 220,
+  height = 260,
+  headerHeight = 30,
+  rowHeight = 30,
+  showGridLines = true,
+  sortedColumnId = null,
+  sortAscending = true,
+  onSortChanged,
+  onColumnResized,
   onSelectionChange,
+  onCellEdited,
+  validationErrors,
+  cellBackgroundColorBuilder,
+  state = 'ready',
+  errorText,
+  emptyText = 'No records to display',
   style = {},
   ...rest
 }) {
   const [sel, setSel] = React.useState(selectedIds);
   const [sort, setSort] = React.useState({
-    col: null,
-    asc: true
+    col: sortedColumnId,
+    asc: sortAscending
   });
-  const [active, setActive] = React.useState(0);
+  const [widths, setWidths] = React.useState({});
+  const [wrapOverride, setWrapOverride] = React.useState({});
+  const [hoverRow, setHoverRow] = React.useState(-1);
+  const [active, setActive] = React.useState({
+    row: 0,
+    col: 0
+  });
+  const [editing, setEditing] = React.useState(null); // {rowId, colId}
+  const [editVal, setEditVal] = React.useState('');
+  const [rowData, setRowData] = React.useState(rows);
+  const rootRef = React.useRef(null);
+  const resizing = React.useRef(null);
   React.useEffect(() => setSel(selectedIds), [selectedIds.join(',')]);
+  React.useEffect(() => setRowData(rows), [rows]);
+  const visibleCols = columns.filter(c => c.visible !== false);
+  const colWidth = c => widths[c.id] ?? c.width ?? 120;
+  const colWrap = c => wrapOverride[c.id] ?? c.lineWrap ?? false;
+  const anyWrap = visibleCols.some(colWrap);
   const sorted = React.useMemo(() => {
-    if (!sort.col) return rows;
-    const c = sort.col;
-    return [...rows].sort((a, b) => {
-      const av = a.cells[c],
-        bv = b.cells[c];
+    if (!sort.col) return rowData;
+    return [...rowData].sort((a, b) => {
+      const av = a.cells[sort.col],
+        bv = b.cells[sort.col];
       if (av === bv) return 0;
-      return (av > bv ? 1 : -1) * (sort.asc ? 1 : -1);
+      const na = Number(String(av).replace(/[%,]/g, '')),
+        nb = Number(String(bv).replace(/[%,]/g, ''));
+      const cmp = !isNaN(na) && !isNaN(nb) ? na - nb : String(av).localeCompare(String(bv));
+      return cmp * (sort.asc ? 1 : -1);
     });
-  }, [rows, sort]);
-  const commit = ids => {
+  }, [rowData, sort]);
+  const activeRowId = sel.length ? sel[sel.length - 1] : null;
+  const activeRowIndex = activeRowId == null ? -1 : sorted.findIndex(r => r.id === activeRowId);
+  const activeColIndex = active.col;
+  const commitSel = ids => {
     setSel(ids);
     onSelectionChange && onSelectionChange(ids);
   };
-  const pick = (row, e) => {
+  const pickRow = (row, ri, e) => {
     if (row.enabled === false) return;
+    setActive(a => ({
+      ...a,
+      row: ri
+    }));
     if (selectionMode === 'multi' && (e.ctrlKey || e.metaKey)) {
-      commit(sel.includes(row.id) ? sel.filter(x => x !== row.id) : [...sel, row.id]);
-    } else commit([row.id]);
+      commitSel(sel.includes(row.id) ? sel.filter(x => x !== row.id) : [...sel, row.id]);
+    } else if (selectionMode === 'multi' && e.shiftKey && sel.length) {
+      const last = sorted.findIndex(r => r.id === sel[sel.length - 1]);
+      const [lo, hi] = [Math.min(last, ri), Math.max(last, ri)];
+      const range = sorted.slice(lo, hi + 1).filter(r => r.enabled !== false).map(r => r.id);
+      commitSel(Array.from(new Set([...sel, ...range])));
+    } else commitSel([row.id]);
   };
-  const toggleSort = id => setSort(s => ({
-    col: id,
-    asc: s.col === id ? !s.asc : true
-  }));
-  const gridCols = columns.map(c => c.width ? c.width + 'px' : 'minmax(80px,1fr)').join(' ');
-  const onKey = e => {
-    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
-      e.preventDefault();
-      let n = active + (e.key === 'ArrowDown' ? 1 : -1);
-      n = Math.max(0, Math.min(sorted.length - 1, n));
-      setActive(n);
-      const r = sorted[n];
-      if (r && r.enabled !== false) commit([r.id]);
+  const toggleSort = c => {
+    if (c.sortable === false) return;
+    const next = {
+      col: c.id,
+      asc: sort.col === c.id ? !sort.asc : true
+    };
+    setSort(next);
+    onSortChanged && onSortChanged(next.col, next.asc);
+  };
+  const gridTemplate = visibleCols.map(c => colWidth(c) + 'px').join(' ');
+
+  /* ---- editing ---- */
+  const startEdit = (row, col, ci) => {
+    if (col.editable === false || row.enabled === false) return;
+    if (col.type === 'boolean') return;
+    setActive({
+      row: sorted.indexOf(row),
+      col: ci
+    });
+    setEditing({
+      rowId: row.id,
+      colId: col.id
+    });
+    setEditVal(String(row.cells[col.id] ?? ''));
+  };
+  const commitEdit = moveNext => {
+    if (!editing) return;
+    const {
+      rowId,
+      colId
+    } = editing;
+    const col = visibleCols.find(c => c.id === colId);
+    const value = col && col.type === 'number' ? editVal === '' ? '' : Number(editVal) : editVal;
+    setRowData(d => d.map(r => r.id === rowId ? {
+      ...r,
+      cells: {
+        ...r.cells,
+        [colId]: value
+      }
+    } : r));
+    onCellEdited && onCellEdited(rowId, colId, value);
+    setEditing(null);
+    if (moveNext) {
+      const row = sorted.find(r => r.id === rowId);
+      const ci = visibleCols.findIndex(c => c.id === colId);
+      for (let k = ci + 1; k < visibleCols.length; k++) {
+        const nc = visibleCols[k];
+        if (nc.editable !== false && nc.type !== 'boolean') {
+          startEdit(row, nc, k);
+          return;
+        }
+      }
     }
   };
+  const setCellBool = (row, col, val) => {
+    setRowData(d => d.map(r => r.id === row.id ? {
+      ...r,
+      cells: {
+        ...r.cells,
+        [col.id]: val
+      }
+    } : r));
+    onCellEdited && onCellEdited(row.id, col.id, val);
+  };
+
+  /* ---- resize + auto-fit ---- */
+  const onResizeDown = (c, e) => {
+    e.preventDefault();
+    e.stopPropagation();
+    resizing.current = {
+      id: c.id,
+      startX: e.clientX,
+      startW: colWidth(c),
+      min: c.minWidth ?? 48
+    };
+    const move = ev => {
+      const r = resizing.current;
+      if (!r) return;
+      const w = Math.max(r.min, r.startW + (ev.clientX - r.startX));
+      setWidths(prev => ({
+        ...prev,
+        [r.id]: w
+      }));
+    };
+    const up = () => {
+      const r = resizing.current;
+      if (r && onColumnResized) onColumnResized(r.id, widths[r.id] ?? r.startW);
+      resizing.current = null;
+      window.removeEventListener('mousemove', move);
+      window.removeEventListener('mouseup', up);
+    };
+    window.addEventListener('mousemove', move);
+    window.addEventListener('mouseup', up);
+  };
+  const autoFit = c => {
+    let max = measureText(c.caption, 600) + 16 + (c.sortable ? 20 : 0);
+    for (const r of sorted) {
+      const v = r.cells[c.id];
+      if (typeof v === 'boolean' || isImplicitCheckbox(v)) {
+        max = Math.max(max, 40);
+        continue;
+      }
+      max = Math.max(max, measureText(v, 400) + 16);
+    }
+    const total = rootRef.current ? rootRef.current.clientWidth : 800;
+    const cap = total * 0.5;
+    let w = Math.min(Math.max(max + 4, c.minWidth ?? 48), 1000),
+      wrap = false;
+    if (w > cap) {
+      w = Math.max(cap, c.minWidth ?? 48);
+      wrap = true;
+    }
+    setWidths(prev => ({
+      ...prev,
+      [c.id]: w
+    }));
+    setWrapOverride(prev => ({
+      ...prev,
+      [c.id]: wrap
+    }));
+    onColumnResized && onColumnResized(c.id, w);
+  };
+
+  /* ---- clipboard ---- */
+  const onKeyDown = e => {
+    const mod = e.ctrlKey || e.metaKey;
+    if (mod && e.key === 'c' && sel.length) {
+      const lines = sorted.filter(r => sel.includes(r.id)).map(r => visibleCols.map(c => r.cells[c.id] ?? '').join('\t'));
+      navigator.clipboard && navigator.clipboard.writeText(lines.join('\n'));
+      e.preventDefault();
+      return;
+    }
+    if (editing) return;
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+      e.preventDefault();
+      let n = active.row + (e.key === 'ArrowDown' ? 1 : -1);
+      n = Math.max(0, Math.min(sorted.length - 1, n));
+      setActive(a => ({
+        ...a,
+        row: n
+      }));
+      const r = sorted[n];
+      if (r && r.enabled !== false) commitSel([r.id]);
+    } else if (e.key === 'Enter' && activeRowIndex >= 0) {
+      const row = sorted[active.row];
+      const ci = visibleCols.findIndex(c => c.editable !== false && c.type !== 'boolean');
+      if (row && ci >= 0) startEdit(row, visibleCols[ci], ci);
+    }
+  };
+
+  /* ---- cell background (crosshair) ---- */
+  const cellBg = (row, ri, ci, selected, hovered) => {
+    const custom = cellBackgroundColorBuilder && cellBackgroundColorBuilder(row.id, visibleCols[ci].id, row.cells[visibleCols[ci].id]);
+    if (selected) return 'var(--fx-grid-selection-bg)';
+    const base = custom || (hovered ? 'var(--md-sys-color-surface-container)' : ri % 2 ? 'var(--fx-grid-row-alt-bg)' : 'var(--md-sys-color-surface-container-lowest)');
+    const isCross = activeRowIndex !== -1 && ri === activeRowIndex || activeColIndex !== -1 && ci === activeColIndex;
+    if (isCross && !hovered) return `color-mix(in srgb, var(--md-sys-color-primary) 8%, ${base})`;
+    return base;
+  };
+
+  /* ---- state views ---- */
+  if (state !== 'ready') {
+    return /*#__PURE__*/React.createElement("div", _extends({
+      ref: rootRef,
+      style: {
+        height,
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'center',
+        border: '1px solid var(--fx-grid-line)',
+        borderRadius: 'var(--fx-radius-control)',
+        background: 'var(--md-sys-color-surface-container-lowest)',
+        fontFamily: 'var(--md-sys-typescale-font-plain)',
+        ...style
+      }
+    }, rest), state === 'loading' && /*#__PURE__*/React.createElement(__ds_scope.FxIcon, {
+      name: "progress_activity",
+      size: 28,
+      color: "var(--md-sys-color-primary)",
+      style: {
+        animation: 'fxspin 0.9s linear infinite'
+      }
+    }), state === 'empty' && /*#__PURE__*/React.createElement("span", {
+      style: {
+        fontSize: 13,
+        color: 'var(--md-sys-color-on-surface-variant)'
+      }
+    }, emptyText), state === 'error' && /*#__PURE__*/React.createElement("div", {
+      style: {
+        textAlign: 'center',
+        color: 'var(--md-sys-color-error)'
+      }
+    }, /*#__PURE__*/React.createElement(__ds_scope.FxIcon, {
+      name: "error",
+      size: 28,
+      filled: true,
+      color: "var(--md-sys-color-error)"
+    }), /*#__PURE__*/React.createElement("div", {
+      style: {
+        fontSize: 13,
+        marginTop: 6
+      }
+    }, errorText || 'An error occurred loading data')), /*#__PURE__*/React.createElement("style", null, `@keyframes fxspin{to{transform:rotate(360deg)}}`));
+  }
+  const rowH = anyWrap ? undefined : rowHeight;
   return /*#__PURE__*/React.createElement("div", _extends({
+    ref: rootRef,
     tabIndex: 0,
-    onKeyDown: onKey,
+    onKeyDown: onKeyDown,
     style: {
       height,
       display: 'flex',
@@ -1183,51 +1872,77 @@ function FxListBox({
       border: '1px solid var(--fx-grid-line)',
       borderRadius: 'var(--fx-radius-control)',
       overflow: 'hidden',
-      fontFamily: 'var(--md-sys-typescale-font-plain)',
-      fontSize: 'var(--md-sys-typescale-body-medium-size)',
       outline: 'none',
       background: 'var(--md-sys-color-surface-container-lowest)',
+      fontFamily: 'var(--md-sys-typescale-font-plain)',
+      fontSize: 'var(--md-sys-typescale-body-medium-size)',
       ...style
+    },
+    onFocus: e => {
+      e.currentTarget.style.borderColor = 'var(--md-sys-color-primary)';
+    },
+    onBlur: e => {
+      e.currentTarget.style.borderColor = 'var(--fx-grid-line)';
     }
   }, rest), /*#__PURE__*/React.createElement("div", {
     style: {
       display: 'grid',
-      gridTemplateColumns: gridCols,
+      gridTemplateColumns: gridTemplate,
       background: 'var(--fx-grid-header-bg)',
       borderBottom: '1px solid var(--fx-grid-line)',
       flex: 'none'
     }
-  }, columns.map(c => /*#__PURE__*/React.createElement("div", {
-    key: c.id,
-    onClick: () => toggleSort(c.id),
+  }, visibleCols.map((c, ci) => {
+    const numeric = c.align === 'right' || c.align == null && isNumericColumn(sorted, c.id);
+    return /*#__PURE__*/React.createElement("div", {
+      key: c.id,
+      style: {
+        position: 'relative',
+        height: headerHeight,
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: numeric ? 'flex-end' : 'flex-start',
+        gap: 4,
+        padding: '0 10px',
+        borderRight: showGridLines ? '1px solid var(--fx-grid-line)' : 'none',
+        cursor: c.sortable === false ? 'default' : 'pointer',
+        fontSize: 11,
+        fontWeight: 600,
+        letterSpacing: '.3px',
+        textTransform: 'uppercase',
+        color: 'var(--md-sys-color-on-surface-variant)',
+        userSelect: 'none'
+      },
+      onClick: () => toggleSort(c)
+    }, /*#__PURE__*/React.createElement("span", {
+      style: {
+        overflow: 'hidden',
+        textOverflow: 'ellipsis',
+        whiteSpace: 'nowrap'
+      }
+    }, c.caption), sort.col === c.id && /*#__PURE__*/React.createElement(__ds_scope.FxIcon, {
+      name: sort.asc ? 'keyboard_arrow_up' : 'keyboard_arrow_down',
+      size: 14
+    }), /*#__PURE__*/React.createElement("div", {
+      onMouseDown: e => onResizeDown(c, e),
+      onDoubleClick: e => {
+        e.stopPropagation();
+        autoFit(c);
+      },
+      title: "Drag to resize \xB7 double-click to auto-fit",
+      style: {
+        position: 'absolute',
+        top: 0,
+        bottom: 0,
+        right: -3,
+        width: 8,
+        cursor: 'col-resize',
+        zIndex: 2
+      }
+    }));
+  })), /*#__PURE__*/React.createElement("div", {
     style: {
-      display: 'flex',
-      alignItems: 'center',
-      justifyContent: c.align === 'right' ? 'flex-end' : 'space-between',
-      gap: 4,
-      padding: '0 10px',
-      height: 'var(--fx-header-h)',
-      cursor: 'pointer',
-      fontSize: 11,
-      fontWeight: 600,
-      letterSpacing: '.3px',
-      textTransform: 'uppercase',
-      color: 'var(--md-sys-color-on-surface-variant)',
-      borderRight: '1px solid var(--fx-grid-line)',
-      userSelect: 'none'
-    }
-  }, /*#__PURE__*/React.createElement("span", {
-    style: {
-      overflow: 'hidden',
-      textOverflow: 'ellipsis',
-      whiteSpace: 'nowrap'
-    }
-  }, c.caption), sort.col === c.id && /*#__PURE__*/React.createElement(__ds_scope.FxIcon, {
-    name: sort.asc ? 'arrow_upward' : 'arrow_downward',
-    size: 13
-  })))), /*#__PURE__*/React.createElement("div", {
-    style: {
-      overflowY: 'auto',
+      overflow: 'auto',
       flex: 1
     }
   }, sorted.map((row, ri) => {
@@ -1235,40 +1950,131 @@ function FxListBox({
     const dis = row.enabled === false;
     return /*#__PURE__*/React.createElement("div", {
       key: row.id,
-      onClick: e => pick(row, e),
-      onMouseEnter: () => setActive(ri),
+      onMouseEnter: () => setHoverRow(ri),
+      onMouseLeave: () => setHoverRow(-1),
       style: {
         display: 'grid',
-        gridTemplateColumns: gridCols,
-        background: selected ? 'var(--fx-grid-selection-bg)' : ri % 2 ? 'var(--fx-grid-row-alt-bg)' : 'transparent',
-        color: dis ? 'var(--fx-control-disabled-fg)' : selected ? 'var(--fx-grid-selection-fg)' : 'var(--md-sys-color-on-surface)',
-        cursor: dis ? 'default' : 'pointer',
+        gridTemplateColumns: gridTemplate,
         borderBottom: '1px solid var(--fx-grid-line)',
-        outline: active === ri ? '1px solid var(--md-sys-color-primary)' : 'none',
-        outlineOffset: -1
+        minHeight: rowHeight
       }
-    }, columns.map(c => {
+    }, visibleCols.map((c, ci) => {
       const v = row.cells[c.id];
-      const isBool = typeof v === 'boolean';
+      const isBool = c.type === 'boolean' || isImplicitCheckbox(v);
+      const numeric = c.align === 'right' || c.align == null && isNumericColumn(sorted, c.id);
+      const wrap = colWrap(c);
+      const isEditing = editing && editing.rowId === row.id && editing.colId === c.id;
+      const err = validationErrors && validationErrors[row.id] && validationErrors[row.id][c.id];
+      const pct = parsePercentage(v);
+      const bg = cellBg(row, ri, ci, selected, ri === hoverRow);
       return /*#__PURE__*/React.createElement("div", {
         key: c.id,
+        title: err || undefined,
+        onClick: e => {
+          setActive({
+            row: ri,
+            col: ci
+          });
+          if (isBool && c.editable !== false && !dis) setCellBool(row, c, !truthy(v));else pickRow(row, ri, e);
+        },
+        onDoubleClick: () => !isBool && startEdit(row, c, ci),
         style: {
+          position: 'relative',
+          height: rowH,
+          minHeight: rowHeight,
           display: 'flex',
-          alignItems: 'center',
-          justifyContent: isBool ? 'center' : c.align === 'right' ? 'flex-end' : 'flex-start',
-          padding: '0 10px',
-          height: 'var(--fx-row-h)',
+          alignItems: wrap ? 'flex-start' : 'center',
+          justifyContent: isBool ? 'center' : numeric ? 'flex-end' : 'flex-start',
+          padding: isEditing ? 0 : '5px 10px',
+          boxSizing: 'border-box',
+          borderRight: showGridLines ? '1px solid var(--fx-grid-line)' : 'none',
+          background: bg,
+          color: dis ? 'var(--fx-control-disabled-fg)' : selected ? 'var(--fx-grid-selection-fg)' : 'var(--md-sys-color-on-surface)',
+          cursor: dis ? 'default' : c.editable !== false ? 'cell' : 'pointer',
+          whiteSpace: wrap ? 'normal' : 'nowrap',
           overflow: 'hidden',
-          whiteSpace: 'nowrap',
           textOverflow: 'ellipsis',
-          borderRight: '1px solid var(--fx-grid-line)',
-          fontFamily: typeof v === 'number' || c.mono ? 'var(--fx-font-mono)' : 'inherit'
+          wordBreak: wrap ? 'break-word' : 'normal',
+          fontFamily: numeric || c.mono ? 'var(--fx-font-mono)' : 'inherit',
+          outline: err ? '1.5px solid var(--md-sys-color-error)' : 'none',
+          outlineOffset: -1
         }
-      }, isBool ? v ? /*#__PURE__*/React.createElement(__ds_scope.FxIcon, {
-        name: "check",
-        size: 16,
-        color: "var(--md-sys-color-primary)"
-      }) : '' : v);
+      }, isEditing ? c.type === 'choice' ? /*#__PURE__*/React.createElement("select", {
+        autoFocus: true,
+        value: editVal,
+        onChange: e => {
+          setEditVal(e.target.value);
+        },
+        onBlur: () => commitEdit(false),
+        onKeyDown: e => {
+          if (e.key === 'Enter') commitEdit(false);
+          if (e.key === 'Escape') setEditing(null);
+          if (e.key === 'Tab') {
+            e.preventDefault();
+            commitEdit(true);
+          }
+        },
+        style: {
+          width: '100%',
+          height: '100%',
+          border: '2px solid var(--md-sys-color-primary)',
+          font: 'inherit',
+          fontSize: 13,
+          padding: '0 6px',
+          background: 'var(--fx-control-bg)',
+          color: 'var(--md-sys-color-on-surface)'
+        }
+      }, (c.options || []).map(o => /*#__PURE__*/React.createElement("option", {
+        key: o,
+        value: o
+      }, o))) : /*#__PURE__*/React.createElement("input", {
+        autoFocus: true,
+        value: editVal,
+        onChange: e => setEditVal(e.target.value),
+        onBlur: () => commitEdit(false),
+        onKeyDown: e => {
+          if (e.key === 'Enter') commitEdit(false);
+          if (e.key === 'Escape') setEditing(null);
+          if (e.key === 'Tab') {
+            e.preventDefault();
+            commitEdit(true);
+          }
+        },
+        style: {
+          width: '100%',
+          height: '100%',
+          border: '2px solid var(--md-sys-color-primary)',
+          outline: 'none',
+          font: 'inherit',
+          fontSize: 13,
+          padding: '0 8px',
+          background: 'var(--fx-control-bg)',
+          color: 'var(--md-sys-color-on-surface)',
+          boxSizing: 'border-box'
+        }
+      }) : isBool ? /*#__PURE__*/React.createElement(__ds_scope.FxIcon, {
+        name: truthy(v) ? 'check_box' : 'check_box_outline_blank',
+        size: 17,
+        color: truthy(v) ? 'var(--md-sys-color-primary)' : 'var(--md-sys-color-outline)'
+      }) : c.supportStyledText ? renderStyled(v) : v ?? '', err && /*#__PURE__*/React.createElement(__ds_scope.FxIcon, {
+        name: "error",
+        size: 13,
+        color: "var(--md-sys-color-error)",
+        style: {
+          position: 'absolute',
+          right: 2,
+          top: 2
+        }
+      }), pct != null && /*#__PURE__*/React.createElement("div", {
+        style: {
+          position: 'absolute',
+          left: 0,
+          bottom: 0,
+          height: 4,
+          width: pct + '%',
+          background: 'color-mix(in srgb, var(--md-sys-color-primary) 70%, transparent)'
+        }
+      }));
     }));
   })));
 }
@@ -2076,7 +2882,7 @@ const DEFAULT_ENTRIES = [{
  * FxLocalizationGallery — one-window localization proof surface comparable to
  * Xojo's FxLocalizationGallery. A locale switcher plus a key × locale matrix
  * (EN / TH / JA / NE) with the active locale column highlighted — proves Thai and
- * other scripts render in IBM Plex Sans Thai.
+ * other scripts render in Noto Sans Thai.
  */
 function FxLocalizationGallery({
   entries = DEFAULT_ENTRIES,
@@ -2935,36 +3741,113 @@ const explorerRibbon = {
           caption: 'Choose columns…',
           tag: 'view.columns.choose'
         }]
+      }, {
+        kind: 'columnBreak'
+      }, {
+        kind: 'gallery',
+        caption: 'Panes',
+        tag: 'view.panes',
+        selectedTag: 'view.panes.details',
+        items: [{
+          caption: 'Nav',
+          tag: 'view.panes.nav',
+          color: 'var(--md-sys-color-primary-container)'
+        }, {
+          caption: 'Prev',
+          tag: 'view.panes.preview',
+          color: 'var(--md-sys-color-tertiary-container)'
+        }, {
+          caption: 'Details',
+          tag: 'view.panes.details',
+          color: 'var(--md-sys-color-secondary-container)'
+        }]
       }]
     }, {
       caption: 'Show/hide',
       items: [{
-        kind: 'small',
+        kind: 'checkbox',
         caption: 'Item checkboxes',
-        icon: 'select_all',
-        tag: 'view.checkboxes'
+        tag: 'view.checkboxes',
+        active: true
       }, {
-        kind: 'small',
-        caption: 'File extensions',
-        icon: 'edit',
-        tag: 'view.extensions'
+        kind: 'checkbox',
+        caption: 'File name extensions',
+        tag: 'view.extensions',
+        active: false
       }, {
-        kind: 'small',
+        kind: 'checkbox',
         caption: 'Hidden items',
-        icon: 'history',
-        tag: 'view.hidden'
+        tag: 'view.hidden',
+        active: false
+      }, {
+        kind: 'separator'
+      }, {
+        kind: 'toggle',
+        caption: 'Preview pane',
+        icon: 'view_layout',
+        tag: 'view.preview',
+        active: false
       }]
-    }, {
-      caption: '',
+    }]
+  }, {
+    caption: 'Picture Tools',
+    keyTip: 'P',
+    contextual: true,
+    contextGroup: 'Picture',
+    accentColor: '#b45309',
+    groups: [{
+      caption: 'Adjust',
       items: [{
         kind: 'large',
-        caption: 'Options',
-        icon: 'options',
+        caption: 'Rotate',
+        icon: 'invert_selection',
         dropdown: true,
-        tag: 'view.options',
+        tag: 'pic.rotate',
         menuItems: [{
-          caption: 'Change folder and search options',
-          tag: 'view.options.folder'
+          caption: 'Rotate right',
+          tag: 'pic.rotate.r'
+        }, {
+          caption: 'Rotate left',
+          tag: 'pic.rotate.l'
+        }, {
+          caption: 'Flip horizontal',
+          tag: 'pic.rotate.fh'
+        }]
+      }, {
+        kind: 'medium',
+        caption: 'Crop',
+        icon: 'edit',
+        tag: 'pic.crop'
+      }, {
+        kind: 'toggle',
+        caption: 'Grayscale',
+        icon: 'view_layout',
+        tag: 'pic.grayscale',
+        active: false
+      }, {
+        kind: 'checkbox',
+        caption: 'Lock aspect',
+        tag: 'pic.lock',
+        active: true
+      }]
+    }, {
+      caption: 'Styles',
+      items: [{
+        kind: 'gallery',
+        caption: 'Frames',
+        tag: 'pic.frames',
+        selectedTag: 'pic.frames.soft',
+        items: [{
+          caption: 'None',
+          tag: 'pic.frames.none'
+        }, {
+          caption: 'Soft',
+          tag: 'pic.frames.soft',
+          color: 'var(--md-sys-color-primary-container)'
+        }, {
+          caption: 'Bevel',
+          tag: 'pic.frames.bevel',
+          color: 'var(--md-sys-color-secondary-container)'
         }]
       }]
     }]
@@ -3002,6 +3885,8 @@ Object.assign(__ds_scope, { FxRibbonIconView });
 // components/ribbon/FxRibbonToolbar.jsx
 try { (() => {
 function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
+// build: phase5-ribbon12
+
 const TOOLTIP = {
   position: 'absolute',
   top: 'calc(100% + 5px)',
@@ -3018,6 +3903,27 @@ const TOOLTIP = {
   pointerEvents: 'none',
   boxShadow: 'var(--fx-shadow-popover)'
 };
+const KEYTIP = {
+  position: 'absolute',
+  bottom: 2,
+  right: 2,
+  background: 'var(--fx-keytip-bg)',
+  color: 'var(--fx-keytip-fg)',
+  fontFamily: 'var(--fx-font-mono)',
+  fontSize: 9,
+  lineHeight: '12px',
+  padding: '0 3px',
+  borderRadius: 2,
+  zIndex: 5
+};
+
+// item kind helpers (supports the 12 FxRibbonItemType values + legacy dropdown/split flags)
+const menuKinds = ['dropdown', 'splitbutton', 'mediumdropdown', 'mediumsplitbutton', 'gallery'];
+const splitKinds = ['splitbutton', 'mediumsplitbutton'];
+const kindOf = it => (it.kind || 'small').toLowerCase();
+const hasMenu = it => menuKinds.includes(kindOf(it)) || it.dropdown || it.split;
+const isSplit = it => splitKinds.includes(kindOf(it)) || it.split;
+const isMedium = it => kindOf(it).startsWith('medium') || kindOf(it) === 'medium';
 function useMenu() {
   const [open, setOpen] = React.useState(false);
   const ref = React.useRef(null);
@@ -3051,8 +3957,8 @@ function RibbonMenu({
     const a = anchorRef.current,
       m = ref.current;
     if (!a || !m) return;
-    const ar = a.getBoundingClientRect();
-    const mr = m.getBoundingClientRect();
+    const ar = a.getBoundingClientRect(),
+      mr = m.getBoundingClientRect();
     let left = ar.left;
     if (left + mr.width > window.innerWidth - 8) left = Math.max(8, ar.right - mr.width);
     let top = ar.bottom + 3;
@@ -3063,6 +3969,11 @@ function RibbonMenu({
       ready: true
     });
   }, []);
+  const list = items && items.length ? items : [{
+    caption: 'No menu items',
+    tag: '',
+    _empty: true
+  }];
   return /*#__PURE__*/React.createElement("div", {
     ref: ref,
     style: {
@@ -3079,9 +3990,17 @@ function RibbonMenu({
       padding: 4,
       fontFamily: 'var(--md-sys-typescale-font-plain)'
     }
-  }, items.map((mi, i) => /*#__PURE__*/React.createElement("div", {
+  }, list.map((mi, i) => mi.separator ? /*#__PURE__*/React.createElement("div", {
+    key: i,
+    style: {
+      height: 1,
+      background: 'var(--fx-ribbon-divider)',
+      margin: '4px 6px'
+    }
+  }) : /*#__PURE__*/React.createElement("div", {
     key: i,
     onClick: e => {
+      if (mi._empty) return;
       e.stopPropagation();
       onEvent && onEvent(mi.tag);
       onClose();
@@ -3090,17 +4009,20 @@ function RibbonMenu({
       padding: '6px 10px',
       fontSize: 12.5,
       borderRadius: 4,
-      cursor: 'pointer',
+      cursor: mi._empty ? 'default' : 'pointer',
       whiteSpace: 'nowrap',
-      color: 'var(--md-sys-color-on-surface)'
+      color: mi._empty ? 'var(--md-sys-color-on-surface-variant)' : 'var(--md-sys-color-on-surface)'
     },
-    onMouseEnter: e => e.currentTarget.style.background = 'var(--fx-state-hover)',
+    onMouseEnter: e => {
+      if (!mi._empty) e.currentTarget.style.background = 'var(--fx-state-hover)';
+    },
     onMouseLeave: e => e.currentTarget.style.background = 'transparent'
   }, mi.caption)));
 }
 function LargeCommand({
   item,
-  onEvent
+  onEvent,
+  showKeyTips
 }) {
   const [h, setH] = React.useState(false);
   const {
@@ -3109,7 +4031,7 @@ function LargeCommand({
     ref
   } = useMenu();
   const btnRef = React.useRef(null);
-  const hasMenu = (item.dropdown || item.split) && item.menuItems && item.menuItems.length;
+  const menu = hasMenu(item);
   const full = (item.caption || '').replace(/\n/g, ' ');
   return /*#__PURE__*/React.createElement("div", {
     ref: ref,
@@ -3121,7 +4043,7 @@ function LargeCommand({
     title: full,
     ref: btnRef,
     onClick: () => {
-      if (hasMenu) setOpen(o => !o);else onEvent && onEvent(item.tag);
+      if (menu) setOpen(o => !o);else onEvent && onEvent(item.tag);
     },
     onMouseEnter: () => setH(true),
     onMouseLeave: () => setH(false),
@@ -3131,7 +4053,7 @@ function LargeCommand({
       alignItems: 'center',
       justifyContent: 'flex-start',
       gap: 5,
-      width: 62,
+      width: 64,
       minHeight: 74,
       padding: '6px 4px 4px',
       border: 'none',
@@ -3139,7 +4061,8 @@ function LargeCommand({
       background: h || open ? 'var(--fx-state-hover)' : 'transparent',
       cursor: 'pointer',
       fontFamily: 'var(--md-sys-typescale-font-plain)',
-      color: 'var(--md-sys-color-on-surface)'
+      color: 'var(--md-sys-color-on-surface)',
+      position: 'relative'
     }
   }, /*#__PURE__*/React.createElement(__ds_scope.FxRibbonIconView, {
     iconKey: item.icon,
@@ -3157,25 +4080,30 @@ function LargeCommand({
       WebkitLineClamp: 2,
       WebkitBoxOrient: 'vertical'
     }
-  }, item.caption), (item.dropdown || item.split) && /*#__PURE__*/React.createElement(__ds_scope.FxIcon, {
+  }, item.caption), menu && /*#__PURE__*/React.createElement(__ds_scope.FxIcon, {
     name: "arrow_drop_down",
     size: 16,
     color: "var(--md-sys-color-on-surface-variant)",
     style: {
       marginTop: -3
     }
-  }), h && !open && /*#__PURE__*/React.createElement("span", {
+  }), showKeyTips && item.keyTip && /*#__PURE__*/React.createElement("span", {
+    style: KEYTIP
+  }, item.keyTip), h && !open && /*#__PURE__*/React.createElement("span", {
     style: TOOLTIP
-  }, full)), open && hasMenu && /*#__PURE__*/React.createElement(RibbonMenu, {
+  }, item.tooltip || full)), open && menu && /*#__PURE__*/React.createElement(RibbonMenu, {
     items: item.menuItems,
     onEvent: onEvent,
     onClose: () => setOpen(false),
     anchorRef: btnRef
   }));
 }
-function SmallCommand({
+
+// Small / medium / dropdown / split / toggle / checkbox
+function RowCommand({
   item,
-  onEvent
+  onEvent,
+  showKeyTips
 }) {
   const [h, setH] = React.useState(false);
   const {
@@ -3183,98 +4111,215 @@ function SmallCommand({
     setOpen,
     ref
   } = useMenu();
-  const btnRef = React.useRef(null);
-  const hasMenu = (item.dropdown || item.split) && item.menuItems && item.menuItems.length;
+  const bodyRef = React.useRef(null);
+  const kind = kindOf(item);
+  const menu = hasMenu(item);
+  const split = isSplit(item);
+  const toggle = kind === 'toggle';
+  const checkbox = kind === 'checkbox';
+  const [on, setOn] = React.useState(!!item.active);
+  const active = toggle || checkbox ? on : false;
+  const iconSize = isMedium(item) ? 18 : 16;
+  const h1 = isMedium(item) ? 24 : 22;
+  const fire = () => {
+    if (toggle || checkbox) {
+      setOn(v => !v);
+      onEvent && onEvent(item.tag);
+    } else if (menu && !split) setOpen(o => !o);else onEvent && onEvent(item.tag);
+  };
   return /*#__PURE__*/React.createElement("div", {
     ref: ref,
     style: {
-      position: 'relative'
+      position: 'relative',
+      display: 'flex',
+      width: '100%'
     }
   }, /*#__PURE__*/React.createElement("button", {
     type: "button",
     title: item.caption,
-    ref: btnRef,
-    onClick: () => {
-      if (hasMenu) setOpen(o => !o);else onEvent && onEvent(item.tag);
-    },
+    ref: bodyRef,
+    onClick: fire,
     onMouseEnter: () => setH(true),
     onMouseLeave: () => setH(false),
     style: {
       display: 'flex',
       alignItems: 'center',
       gap: 6,
-      height: 22,
+      height: h1,
       padding: '0 6px',
-      width: '100%',
+      flex: 1,
+      minWidth: 0,
       border: 'none',
       borderRadius: 'var(--fx-radius-ribbon)',
-      background: h || open ? 'var(--fx-state-hover)' : 'transparent',
+      background: active ? 'var(--fx-state-selected)' : h || open ? 'var(--fx-state-hover)' : 'transparent',
       cursor: 'pointer',
       fontFamily: 'var(--md-sys-typescale-font-plain)',
       color: 'var(--md-sys-color-on-surface)',
       fontSize: 12,
       textAlign: 'left',
-      whiteSpace: 'nowrap'
+      whiteSpace: 'nowrap',
+      position: 'relative'
     }
-  }, /*#__PURE__*/React.createElement(__ds_scope.FxRibbonIconView, {
-    iconKey: item.icon,
+  }, checkbox ? /*#__PURE__*/React.createElement(__ds_scope.FxIcon, {
+    name: active ? 'check_box' : 'check_box_outline_blank',
     size: 16,
-    color: "var(--md-sys-color-on-surface-variant)"
+    color: active ? 'var(--md-sys-color-primary)' : 'var(--md-sys-color-on-surface-variant)'
+  }) : /*#__PURE__*/React.createElement(__ds_scope.FxRibbonIconView, {
+    iconKey: item.icon,
+    size: iconSize,
+    color: active ? 'var(--md-sys-color-primary)' : 'var(--md-sys-color-on-surface-variant)'
   }), /*#__PURE__*/React.createElement("span", {
     style: {
       flex: 1,
       overflow: 'hidden',
       textOverflow: 'ellipsis'
     }
-  }, item.caption), (item.dropdown || item.split) && /*#__PURE__*/React.createElement(__ds_scope.FxIcon, {
+  }, item.caption), menu && !split && /*#__PURE__*/React.createElement(__ds_scope.FxIcon, {
     name: "arrow_drop_down",
     size: 14,
     color: "var(--md-sys-color-on-surface-variant)"
-  }), h && !open && /*#__PURE__*/React.createElement("span", {
+  }), showKeyTips && item.keyTip && /*#__PURE__*/React.createElement("span", {
+    style: {
+      ...KEYTIP,
+      position: 'static',
+      marginLeft: 4
+    }
+  }, item.keyTip), h && !open && /*#__PURE__*/React.createElement("span", {
     style: {
       ...TOOLTIP,
       left: 8,
       transform: 'none'
     }
-  }, item.caption)), open && hasMenu && /*#__PURE__*/React.createElement(RibbonMenu, {
+  }, item.tooltip || item.caption)), menu && split && /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    title: "Open menu",
+    onClick: () => setOpen(o => !o),
+    style: {
+      display: 'flex',
+      alignItems: 'center',
+      height: h1,
+      padding: '0 2px',
+      border: 'none',
+      borderLeft: '1px solid var(--fx-ribbon-divider)',
+      borderRadius: 'var(--fx-radius-ribbon)',
+      background: open ? 'var(--fx-state-hover)' : 'transparent',
+      cursor: 'pointer'
+    }
+  }, /*#__PURE__*/React.createElement(__ds_scope.FxIcon, {
+    name: "arrow_drop_down",
+    size: 14,
+    color: "var(--md-sys-color-on-surface-variant)"
+  })), open && menu && /*#__PURE__*/React.createElement(RibbonMenu, {
     items: item.menuItems,
     onEvent: onEvent,
     onClose: () => setOpen(false),
-    anchorRef: btnRef
+    anchorRef: bodyRef
   }));
 }
-function buildColumns(items) {
+function Gallery({
+  item,
+  onEvent
+}) {
+  const [sel, setSel] = React.useState(item.selectedTag);
+  return /*#__PURE__*/React.createElement("div", {
+    style: {
+      display: 'flex',
+      flexDirection: 'column',
+      height: 74,
+      justifyContent: 'center',
+      padding: '0 4px'
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    style: {
+      display: 'flex',
+      gap: 4,
+      alignItems: 'center',
+      border: 'var(--fx-border)',
+      borderRadius: 'var(--fx-radius-ribbon)',
+      padding: 4,
+      background: 'var(--md-sys-color-surface-container-lowest)',
+      maxWidth: 220,
+      overflowX: 'auto'
+    }
+  }, (item.items || []).map((g, i) => /*#__PURE__*/React.createElement("button", {
+    key: i,
+    type: "button",
+    title: g.caption,
+    onClick: () => {
+      setSel(g.tag);
+      onEvent && onEvent(g.tag);
+    },
+    style: {
+      flex: 'none',
+      width: 40,
+      height: 46,
+      border: sel === g.tag ? '2px solid var(--md-sys-color-primary)' : 'var(--fx-border)',
+      borderRadius: 4,
+      background: g.color || 'var(--md-sys-color-surface-container)',
+      cursor: 'pointer',
+      display: 'flex',
+      alignItems: 'flex-end',
+      justifyContent: 'center',
+      padding: 2,
+      fontSize: 9,
+      color: 'var(--md-sys-color-on-surface-variant)'
+    }
+  }, g.caption))));
+}
+function layoutGroup(items) {
   const cols = [];
   let cur = [];
-  for (const it of items) {
-    if (it.kind === 'columnBreak') {
-      if (cur.length) cols.push(cur);
+  const flush = () => {
+    if (cur.length) {
+      cols.push({
+        type: 'stack',
+        items: cur
+      });
       cur = [];
+    }
+  };
+  for (const it of items) {
+    const k = kindOf(it);
+    if (k === 'columnbreak') {
+      flush();
       continue;
     }
-    if (it.kind === 'large') {
-      if (cur.length) {
-        cols.push(cur);
-        cur = [];
-      }
-      cols.push([it]);
+    if (k === 'separator') {
+      flush();
+      cols.push({
+        type: 'separator'
+      });
+      continue;
+    }
+    if (k === 'large') {
+      flush();
+      cols.push({
+        type: 'large',
+        item: it
+      });
+      continue;
+    }
+    if (k === 'gallery') {
+      flush();
+      cols.push({
+        type: 'gallery',
+        item: it
+      });
       continue;
     }
     cur.push(it);
-    if (cur.length === 3) {
-      cols.push(cur);
-      cur = [];
-    }
+    if (cur.length === 3) flush();
   }
-  if (cur.length) cols.push(cur);
+  flush();
   return cols;
 }
 function Group({
   group,
   onEvent,
-  last
+  last,
+  showKeyTips
 }) {
-  const cols = buildColumns(group.items);
+  const cols = layoutGroup(group.items);
   return /*#__PURE__*/React.createElement("div", {
     style: {
       display: 'flex',
@@ -3293,24 +4338,44 @@ function Group({
       alignItems: 'flex-start',
       gap: 2
     }
-  }, cols.map((col, ci) => /*#__PURE__*/React.createElement("div", {
-    key: ci,
-    style: {
-      display: 'flex',
-      flexDirection: 'column',
-      justifyContent: 'center',
-      gap: 1,
-      height: 74
-    }
-  }, col.map((it, ii) => it.kind === 'large' ? /*#__PURE__*/React.createElement(LargeCommand, {
-    key: ii,
-    item: it,
-    onEvent: onEvent
-  }) : /*#__PURE__*/React.createElement(SmallCommand, {
-    key: ii,
-    item: it,
-    onEvent: onEvent
-  }))))), /*#__PURE__*/React.createElement("div", {
+  }, cols.map((col, ci) => {
+    if (col.type === 'separator') return /*#__PURE__*/React.createElement("div", {
+      key: ci,
+      style: {
+        width: 1,
+        alignSelf: 'stretch',
+        background: 'var(--fx-ribbon-divider)',
+        margin: '4px 4px'
+      }
+    });
+    if (col.type === 'large') return /*#__PURE__*/React.createElement(LargeCommand, {
+      key: ci,
+      item: col.item,
+      onEvent: onEvent,
+      showKeyTips: showKeyTips
+    });
+    if (col.type === 'gallery') return /*#__PURE__*/React.createElement(Gallery, {
+      key: ci,
+      item: col.item,
+      onEvent: onEvent
+    });
+    return /*#__PURE__*/React.createElement("div", {
+      key: ci,
+      style: {
+        display: 'flex',
+        flexDirection: 'column',
+        justifyContent: 'center',
+        gap: 1,
+        height: 74,
+        minWidth: 96
+      }
+    }, col.items.map((it, ii) => /*#__PURE__*/React.createElement(RowCommand, {
+      key: ii,
+      item: it,
+      onEvent: onEvent,
+      showKeyTips: showKeyTips
+    })));
+  })), /*#__PURE__*/React.createElement("div", {
     style: {
       textAlign: 'center',
       fontSize: 10.5,
@@ -3328,15 +4393,17 @@ function Group({
 }
 
 /**
- * FxRibbonToolbar — Flutter-native Office/Explorer-style ribbon comparable to
- * FxRibbonToolbar. Application button + tab strip + flat command band with
- * large/medium/small commands, split/dropdown affordances, column breaks, and
- * divider-separated groups. Data-driven via `definition`.
+ * FxRibbonToolbar — Office/Explorer-style ribbon (FxRibbonToolbar). Application
+ * button + tab strip (incl. contextual tabs with accent color) + flat command band
+ * with all 12 item types: large / medium / small / dropdown / split / medium
+ * dropdown+split / gallery / toggle / checkbox / separator / column-break.
+ * Optional keytips. Data-driven via `definition`; collapsible band.
  */
 function FxRibbonToolbar({
   definition = __ds_scope.explorerRibbon,
   activeTabIndex = 0,
   collapsed = false,
+  showKeyTips = false,
   onEvent,
   onTabChange,
   style = {},
@@ -3345,6 +4412,7 @@ function FxRibbonToolbar({
   const [tab, setTab] = React.useState(activeTabIndex);
   React.useEffect(() => setTab(activeTabIndex), [activeTabIndex]);
   const activeTab = definition.tabs[tab] || definition.tabs[0];
+  const accent = activeTab && activeTab.accentColor;
   return /*#__PURE__*/React.createElement("div", _extends({
     style: {
       background: 'var(--fx-ribbon-bg)',
@@ -3380,30 +4448,50 @@ function FxRibbonToolbar({
     }
   }, definition.applicationButtonLabel || 'File'), definition.tabs.map((t, i) => {
     const sel = i === tab;
-    return /*#__PURE__*/React.createElement("button", {
+    const acc = t.accentColor;
+    return /*#__PURE__*/React.createElement("div", {
       key: i,
+      style: {
+        position: 'relative',
+        display: 'flex',
+        flexDirection: 'column'
+      }
+    }, t.contextual && /*#__PURE__*/React.createElement("div", {
+      style: {
+        height: 3,
+        background: acc || 'var(--md-sys-color-tertiary)'
+      }
+    }), /*#__PURE__*/React.createElement("button", {
       type: "button",
       onClick: () => {
         setTab(i);
         onTabChange && onTabChange(i);
       },
       style: {
+        flex: 1,
         padding: '0 14px',
         border: 'none',
         cursor: 'pointer',
         fontSize: 12,
         fontWeight: sel ? 600 : 400,
         background: sel ? 'var(--fx-ribbon-bg)' : 'transparent',
-        color: sel ? 'var(--md-sys-color-primary)' : 'var(--md-sys-color-on-surface)',
-        borderBottom: sel ? '2px solid var(--md-sys-color-primary)' : '2px solid transparent'
+        color: sel ? acc || 'var(--md-sys-color-primary)' : t.contextual ? acc || 'var(--md-sys-color-tertiary)' : 'var(--md-sys-color-on-surface)',
+        borderBottom: sel ? `2px solid ${acc || 'var(--md-sys-color-primary)'}` : '2px solid transparent',
+        position: 'relative'
       }
-    }, t.caption);
+    }, t.caption, showKeyTips && t.keyTip && /*#__PURE__*/React.createElement("span", {
+      style: {
+        ...KEYTIP,
+        bottom: 1
+      }
+    }, t.keyTip)));
   })), !collapsed && /*#__PURE__*/React.createElement("div", {
     style: {
       display: 'flex',
       alignItems: 'stretch',
       minHeight: 92,
       background: 'var(--fx-ribbon-bg)',
+      borderBottom: accent ? `2px solid ${accent}` : 'none',
       borderBottomLeftRadius: 'var(--fx-radius-control)',
       borderBottomRightRadius: 'var(--fx-radius-control)'
     }
@@ -3411,7 +4499,8 @@ function FxRibbonToolbar({
     key: gi,
     group: g,
     onEvent: onEvent,
-    last: gi === activeTab.groups.length - 1
+    last: gi === activeTab.groups.length - 1,
+    showKeyTips: showKeyTips
   }))));
 }
 Object.assign(__ds_scope, { FxRibbonToolbar });

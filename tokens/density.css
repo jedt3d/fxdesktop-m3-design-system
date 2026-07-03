@@ -58,3 +58,52 @@
   --fx-transition-control: 120ms var(--md-sys-motion-easing-standard);
   --fx-transition-overlay: 160ms var(--md-sys-motion-easing-emphasized-decelerate);
 }
+
+/* =====================================================================
+   THREE-LAYER METRIC MODEL (see PLAN.md)
+   :root above = the shared defaults + DESKTOP metrics (Layer 3, the default,
+   because this is FxDesktop). The blocks below make the metric layer switchable
+   without overriding the foundation — set data-density on any container.
+
+   - [data-density="compact"]     → desktop (mouse+keyboard): 28/34/42, radius 4,
+                                     24px hit floor. (Same as :root defaults;
+                                     re-declared so it wins inside a comfortable parent.)
+   - [data-density="comfortable"] → mobile Material 3 (touch): 40/48/56, radius 8,
+                                     48dp hit floor, roomier padding. Layer 2, kept
+                                     intact so mobile audits pass. Nothing is
+                                     destructively overridden — this is additive.
+   ===================================================================== */
+
+[data-density="compact"] {
+  --fx-control-h-compact: 28px;
+  --fx-control-h-regular: 34px;
+  --fx-control-h-large: 42px;
+  --fx-control-h: var(--fx-control-h-regular);
+  --fx-row-h-compact: 26px;
+  --fx-row-h-regular: 30px;
+  --fx-row-h: var(--fx-row-h-regular);
+  --fx-header-h: 30px;
+  --fx-icon-md: 18px;
+  --fx-min-hit: 24px;
+  --fx-radius-control: 4px;
+  --fx-pad-control-x: 10px;
+  --fx-gap-control: 8px;
+}
+
+[data-density="comfortable"] {
+  /* Mobile Material 3 touch metrics — Layer 2 (pristine M3). */
+  --fx-control-h-compact: 40px;
+  --fx-control-h-regular: 48px;   /* M3 default touch target */
+  --fx-control-h-large: 56px;
+  --fx-control-h: var(--fx-control-h-regular);
+  --fx-row-h-compact: 44px;
+  --fx-row-h-regular: 48px;
+  --fx-row-h: var(--fx-row-h-regular);
+  --fx-header-h: 44px;
+  --fx-icon-md: 24px;             /* M3 default icon */
+  --fx-min-hit: 48px;            /* M3 minimum touch target */
+  --fx-radius-control: 8px;       /* rounder, friendlier touch shapes */
+  --fx-pad-control-x: 16px;
+  --fx-gap-control: 12px;
+}
+

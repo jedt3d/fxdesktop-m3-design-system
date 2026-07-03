@@ -1,0 +1,74 @@
+/* FxDesktop DS — Tonal palettes (dynamic-color foundation)
+   Material 3 generates color from a seed via HCT tonal palettes: each key color
+   yields tones 0–100 (0=black … 100=white). Light/dark ROLES then map to tones
+   (e.g. light primary = primary-40, primary-container = primary-90).
+
+   These ramps are derived from the FxDesktop seed #2563EB. In Flutter this is
+   `ColorScheme.fromSeed(seedColor: Color(0xFF2563EB))` at runtime (Material You).
+   On the web/Jaspr these tokens are the equivalent foundation: re-seed by
+   swapping a ramp and the roles that reference it re-skin. See
+   research/multiscript-typography.md's sibling doc + PLAN.md (dynamic color).
+
+   NOTE: role tokens in colors.css currently ship as literals for a proven look;
+   they are being migrated to reference these tones (primary family first) so the
+   Kitchen Sink seed-picker can reskin live. Values approximate M3 HCT tones. */
+
+:root {
+  /* Primary — from seed #2563EB */
+  --fx-tone-primary-0: #000000;
+  --fx-tone-primary-10: #001945;
+  --fx-tone-primary-20: #0f2d6b;   /* on-primary-container (light) */
+  --fx-tone-primary-30: #1c437f;   /* primary-container (dark) */
+  --fx-tone-primary-40: #2563eb;   /* primary (light) */
+  --fx-tone-primary-50: #4079ff;
+  --fx-tone-primary-60: #6f9bff;
+  --fx-tone-primary-70: #97b8ff;
+  --fx-tone-primary-80: #a9c7ff;   /* primary (dark) */
+  --fx-tone-primary-90: #dbeafe;   /* primary-container (light) */
+  --fx-tone-primary-95: #edf3ff;
+  --fx-tone-primary-100: #ffffff;
+
+  /* Secondary — slate neutral-chroma */
+  --fx-tone-secondary-10: #111a26;
+  --fx-tone-secondary-20: #1e293b;
+  --fx-tone-secondary-30: #33415a;
+  --fx-tone-secondary-40: #475569;
+  --fx-tone-secondary-80: #bcc7dc;
+  --fx-tone-secondary-90: #e2e8f0;
+  --fx-tone-secondary-100: #ffffff;
+
+  /* Tertiary — teal */
+  --fx-tone-tertiary-10: #00201c;
+  --fx-tone-tertiary-20: #134e4a;
+  --fx-tone-tertiary-40: #0f766e;
+  --fx-tone-tertiary-80: #5ed4c4;
+  --fx-tone-tertiary-90: #ccfbf1;
+  --fx-tone-tertiary-100: #ffffff;
+
+  /* Error */
+  --fx-tone-error-10: #410002;
+  --fx-tone-error-20: #7f1d1d;
+  --fx-tone-error-40: #dc2626;
+  --fx-tone-error-80: #ffb4ab;
+  --fx-tone-error-90: #fee2e2;
+  --fx-tone-error-100: #ffffff;
+
+  /* Neutral — surfaces & text (near-grey) */
+  --fx-tone-neutral-0: #000000;
+  --fx-tone-neutral-4: #0c0e13;
+  --fx-tone-neutral-6: #111318;
+  --fx-tone-neutral-10: #1a1c1e;
+  --fx-tone-neutral-20: #2e3135;
+  --fx-tone-neutral-90: #e2e4e8;
+  --fx-tone-neutral-94: #eef0f2;
+  --fx-tone-neutral-96: #f3f4f6;
+  --fx-tone-neutral-98: #fbfcfd;
+  --fx-tone-neutral-100: #ffffff;
+
+  /* Neutral-variant — outlines */
+  --fx-tone-neutral-variant-30: #43474e;
+  --fx-tone-neutral-variant-50: #73777f;
+  --fx-tone-neutral-variant-60: #8d9199;
+  --fx-tone-neutral-variant-80: #c3c6cf;
+  --fx-tone-neutral-variant-90: #d1d5db;
+}

@@ -102,20 +102,46 @@ export const explorerRibbon = {
             { kind: 'large', caption: 'Layout', icon: 'view_layout', dropdown: true, tag: 'view.layout', menuItems: [{ caption: 'Extra large icons', tag: 'view.layout.xl' }, { caption: 'Large icons', tag: 'view.layout.lg' }, { caption: 'Medium icons', tag: 'view.layout.md' }, { caption: 'List', tag: 'view.layout.list' }, { caption: 'Details', tag: 'view.layout.details' }] },
             { kind: 'medium', caption: 'Sort by', icon: 'sort', dropdown: true, tag: 'view.sort', menuItems: [{ caption: 'Name', tag: 'view.sort.name' }, { caption: 'Date modified', tag: 'view.sort.date' }, { caption: 'Type', tag: 'view.sort.type' }, { caption: 'Size', tag: 'view.sort.size' }] },
             { kind: 'medium', caption: 'Columns', icon: 'columns', dropdown: true, tag: 'view.columns', menuItems: [{ caption: 'Name', tag: 'view.columns.name' }, { caption: 'Date', tag: 'view.columns.date' }, { caption: 'Choose columns…', tag: 'view.columns.choose' }] },
+            { kind: 'columnBreak' },
+            { kind: 'gallery', caption: 'Panes', tag: 'view.panes', selectedTag: 'view.panes.details', items: [
+              { caption: 'Nav', tag: 'view.panes.nav', color: 'var(--md-sys-color-primary-container)' },
+              { caption: 'Prev', tag: 'view.panes.preview', color: 'var(--md-sys-color-tertiary-container)' },
+              { caption: 'Details', tag: 'view.panes.details', color: 'var(--md-sys-color-secondary-container)' },
+            ] },
           ],
         },
         {
           caption: 'Show/hide',
           items: [
-            { kind: 'small', caption: 'Item checkboxes', icon: 'select_all', tag: 'view.checkboxes' },
-            { kind: 'small', caption: 'File extensions', icon: 'edit', tag: 'view.extensions' },
-            { kind: 'small', caption: 'Hidden items', icon: 'history', tag: 'view.hidden' },
+            { kind: 'checkbox', caption: 'Item checkboxes', tag: 'view.checkboxes', active: true },
+            { kind: 'checkbox', caption: 'File name extensions', tag: 'view.extensions', active: false },
+            { kind: 'checkbox', caption: 'Hidden items', tag: 'view.hidden', active: false },
+            { kind: 'separator' },
+            { kind: 'toggle', caption: 'Preview pane', icon: 'view_layout', tag: 'view.preview', active: false },
+          ],
+        },
+      ],
+    },
+    {
+      caption: 'Picture Tools', keyTip: 'P', contextual: true, contextGroup: 'Picture', accentColor: '#b45309',
+      groups: [
+        {
+          caption: 'Adjust',
+          items: [
+            { kind: 'large', caption: 'Rotate', icon: 'invert_selection', dropdown: true, tag: 'pic.rotate', menuItems: [{ caption: 'Rotate right', tag: 'pic.rotate.r' }, { caption: 'Rotate left', tag: 'pic.rotate.l' }, { caption: 'Flip horizontal', tag: 'pic.rotate.fh' }] },
+            { kind: 'medium', caption: 'Crop', icon: 'edit', tag: 'pic.crop' },
+            { kind: 'toggle', caption: 'Grayscale', icon: 'view_layout', tag: 'pic.grayscale', active: false },
+            { kind: 'checkbox', caption: 'Lock aspect', tag: 'pic.lock', active: true },
           ],
         },
         {
-          caption: '',
+          caption: 'Styles',
           items: [
-            { kind: 'large', caption: 'Options', icon: 'options', dropdown: true, tag: 'view.options', menuItems: [{ caption: 'Change folder and search options', tag: 'view.options.folder' }] },
+            { kind: 'gallery', caption: 'Frames', tag: 'pic.frames', selectedTag: 'pic.frames.soft', items: [
+              { caption: 'None', tag: 'pic.frames.none' },
+              { caption: 'Soft', tag: 'pic.frames.soft', color: 'var(--md-sys-color-primary-container)' },
+              { caption: 'Bevel', tag: 'pic.frames.bevel', color: 'var(--md-sys-color-secondary-container)' },
+            ] },
           ],
         },
       ],
