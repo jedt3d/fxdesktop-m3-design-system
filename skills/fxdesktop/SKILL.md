@@ -32,6 +32,8 @@ If invoked with no other guidance, ask what to build, ask a few questions, then 
 6. **readme.md** — the design guide (context, content + visual foundations, iconography).
 
 ## Platform priority & routing
+This skill **builds on the `material-3` base skill** (vendored read-only at `skills/material-3/`, synced upstream). The base is the strict mobile/Compose-first Material 3 authority; **fxdesktop** is the desktop profile on the same M3 foundation. Route by target: **mobile → the `material-3` base skill; desktop → this fxdesktop profile.** Keep mobile audits strict-M3 against the base; treat desktop as an opt-in profile.
+
 Order of importance: **Flutter Mobile → Flutter FxDesktop → Jaspr → Web/CSS-JS.** When guidance conflicts, the higher-priority platform's idiom wins.
 
 Routing rule:

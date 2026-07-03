@@ -1,0 +1,27 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "fxdesktop-m3-design-system",
+  "description": "Material 3 design system as coexisting agent skills: the mobile/Compose-first material-3 base (vendored upstream) plus the FxDesktop desktop profile — desktop-first, Thai-first, multi-script.",
+  "owner": {
+    "name": "jedt3d",
+    "url": "https://github.com/jedt3d"
+  },
+  "plugins": [
+    {
+      "name": "material-3",
+      "description": "Implement Google's Material Design 3 (Material You) UI system: design tokens, 30+ components, adaptive layout, dynamic color theming, M3 Expressive, and accessibility. Primary focus Jetpack Compose; also Flutter and limited web. Vendored read-only from jedt3d/material-3-skill via git subtree.",
+      "author": { "name": "Ivan Morgillo" },
+      "category": "development",
+      "source": "./skills/material-3/skills/material-3",
+      "tags": ["material-design", "material3", "jetpack-compose", "flutter", "android", "ui", "agent-skill"]
+    },
+    {
+      "name": "fxdesktop",
+      "description": "Generate well-branded Material 3 interfaces and assets for FxDesktop — desktop-first (mouse + keyboard), Thai-first, multi-script. Builds on the material-3 base; routes mobile to the base and desktop to this profile. Carries tokens, typography, components, a live harness, and a per-platform implementation guide.",
+      "author": { "name": "jedt3d", "url": "https://github.com/jedt3d" },
+      "category": "development",
+      "source": "./skills/fxdesktop",
+      "tags": ["material-design", "material3", "desktop", "flutter", "jaspr", "thai", "multi-script", "ui", "agent-skill"]
+    }
+  ]
+}

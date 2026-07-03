@@ -12,15 +12,18 @@ This repo ships **one plugin with two skills** (see `.claude-plugin/marketplace.
 Pre-built here (net-new packaging): `.claude-plugin/marketplace.json`,
 `skills/fxdesktop/.claude-plugin/plugin.json`, this file.
 
-Remaining git steps — done in the repo by Claude Code (they can't run inside the live
+Git steps — DONE in the repo by Claude Code (they can't run inside the live
 design-system tool without breaking its compiler; see `PHASE6_RESTRUCTURE.md`):
-1. `git subtree add --prefix skills/material-3 https://github.com/jedt3d/material-3-skill master --squash`
-2. `git mv` the design-system artifacts (currently at repo root — `SKILL.md`, `AGENTS.md`,
-   `readme.md`, `PLAN.md`, `references/`, `research/`, `styles.css`, `tokens/`, `components/`,
-   `ui_kits/`, `templates/`, `guidelines/`, `fonts/`, `_ds_bundle.js`) into `skills/fxdesktop/`.
-   Keep card asset paths relative (`../../_ds_bundle.js`).
-3. Confirm `skills/fxdesktop/SKILL.md` opens correctly and its routing header points at
-   `skills/material-3` as the base.
+1. ✅ `git subtree add --prefix skills/material-3 https://github.com/jedt3d/material-3-skill master --squash`.
+   Note: the upstream is a full plugin repo, so its skill lands nested at
+   `skills/material-3/skills/material-3/` — kept intact (unedited) for clean `subtree pull`.
+2. ✅ `git mv` the design-system artifacts (`SKILL.md`, `AGENTS.md`, `readme.md`, `PLAN.md`,
+   `references/`, `research/`, `styles.css`, `tokens/`, `components/`, `ui_kits/`, `templates/`,
+   `guidelines/`, `fonts/`, `_ds_bundle.js`) into `skills/fxdesktop/`. Card asset paths stayed
+   relative (`../../_ds_bundle.js`, `base='../..'`) and resolve unchanged after the move.
+3. ✅ `skills/fxdesktop/SKILL.md` routing header now states it builds on `skills/material-3`
+   and routes mobile → base, desktop → fxdesktop profile.
+4. ✅ Root `.claude-plugin/marketplace.json` lists both plugins (material-3 + fxdesktop).
 
 ## Sync-clean rule
 - Upstream: `git subtree pull --prefix skills/material-3 <remote> master --squash` (fast-forwards
